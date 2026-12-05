@@ -48,10 +48,14 @@ Git and the versioned project files are authoritative for requirements, decision
 At the beginning of each new session:
 
 - Verify shell initialization under the mandatory workspace security policy. Read root AGENTS.md and ROADMAP.md, then run `git status --short --branch`.
-- Read the applicable book configuration and production status. Load the requirements, references and source files relevant to the assignment, including any adjacent pages required by the publishing and review policies.
+- For a requested page or spread, map its number or title to the applicable production unit. Read the book-level AGENTS.md, edition, Book Bible, unit brief, illustration prompt, reference inventory, tracker and decision history. Load the repository workflow explicitly and use the actual master character artwork and latest documented candidate or reference where applicable. Include required adjacent pages.
+- For studio management, read [STUDIO_MANAGEMENT.md](STUDIO_MANAGEMENT.md) and follow its repository map. Start a fresh management conversation with [the management startup prompt](management/startup-prompt.txt). A prior conversation is never required to initialize.
+- Resume from the documented state. Ask the owner only for information or essential creative decisions the repository does not resolve. Report any specific missing file or permission that blocks the work. Resolve essential creative decisions before creating artwork.
 - Treat repository files as authoritative over historical conversation content. Recover approved requirements from the repository. Avoid loading unrelated books, spreads and large binary assets.
 
-At the end of each major assignment, update the roadmap and applicable production tracker, record consequential decisions, document blockers and outstanding work, and leave a concise handover. A fresh session must be able to continue from the repository and its current assignment.
+After every material management change, follow [management writeback](STUDIO_MANAGEMENT.md#management-writeback). Preserve the request and consequential follow-ups, decisions and rationale, verification, and unresolved matters. Update the authoritative records, history, roadmap and management index. Historical requests are evidence and confer no present authorization.
+
+At the end of each major assignment, update the roadmap and applicable production tracker, record consequential decisions, document blockers and outstanding work, and leave a concise handover. A fresh session must be able to continue from the repository and its current assignment. For material production changes, regenerate and verify the canonical dashboard under the [dashboard workflow](standards/production_workflow.md#dashboard-updates).
 
 # Execution Efficiency and Local Tool Usage
 

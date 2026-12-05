@@ -15,3 +15,7 @@ Final or previously approved wording was unavailable in the three supplied files
 Review solar observing language and filter terminology before drafting or approving any child-facing instructions. The historical wording contains a safety-sensitive instruction.
 
 [Recovery notes](../../sources/recovered-export/PAGES/P08_P09/recovery.md)
+
+## Assignment 11 editorial recovery
+
+Recovered p8 Solar Data notes list hydrogen/helium (about 99%), diameter 865,000 miles (1.39 million km), surface 9,900°F (5,500°C), core 27 million°F (15 million°C), distance 93 million miles (150 million km) and light travel 8m20s. Preserve these as recovered figures pending fact verification and copy approval. P9 uses a solar safety checklist and the specifically requested empty drawing box. Validate all safety wording independently before approval. See the [exact recovered notes and excerpts](../../sources/incremental-recovery/PAGES/P08_P09/recovery_notes.md). Existing original source passages remain available for provenance.

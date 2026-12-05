@@ -11,5 +11,6 @@
     "6": "left",
     "7": "right"
   },
-  "legacyEvidence": "legacy PDF"
+  "legacyEvidence": "Recovered raster and proof references; exact editable element bounds unverified.",
+  "incrementalReference": "references/README.md#assignment-11-historical-evidence"
 }

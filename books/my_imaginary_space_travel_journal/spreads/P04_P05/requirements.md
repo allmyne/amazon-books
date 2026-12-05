@@ -29,3 +29,7 @@ Trial expressive lettering in the illustration for the approved decorative title
 ## Revision 03 owner direction
 
 The owner accepted the revision 02 page 4 visual direction. Preserve its illustration and equipment graphics. Render “Communications” as one word, and place the original gold star clear of the Crew & Cargo tag. On page 5 restore the three illustrated rows “3 — Check the rocket!”, “2 — Buckle up!”, and “1 — Blast off!” as an imaginary launch activity. Preserve “First stop: Earth orbit!” Use the recovered page 5 as the visual benchmark for shuttle prominence, playful artistic lettering, dimensional panels and the lift-off ornament. Keep essential objects inside the established safe areas and preserve the panorama at the fold. Use the [studio draft mode](../../../../standards/production_workflow.md#quality-modes) for visual review.
+
+## Assignment 11 applicable recovery
+
+Recovered launch images are comparison evidence for the earlier hangar and countdown direction. Preserve the existing pilot v03 and all its approval statuses. The original panoramic master already in the repository is reused by SHA-256. See the [earlier recovery index](../../sources/incremental-recovery/README.md) and [historical artwork inventory](references/README.md#assignment-11-historical-evidence). The existing status of each exact candidate remains unchanged.

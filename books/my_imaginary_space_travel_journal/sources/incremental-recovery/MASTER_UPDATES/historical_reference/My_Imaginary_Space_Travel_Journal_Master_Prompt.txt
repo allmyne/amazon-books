@@ -1,0 +1,119 @@
+MASTER PROMPT — MY IMAGINARY SPACE TRAVEL JOURNAL
+Reusable page-creation instructions for all pages after page 3
+
+PROJECT IDENTITY
+Book title: My Imaginary Space Travel Journal
+Author: Oana Bucur
+Publisher: Cleverly Beads
+Audience: Children ages 5–10
+Language: US English
+Interior trim size: 6 × 9 inches
+Interior printing: Premium Color, full bleed
+Visual direction: A polished, richly illustrated children’s adventure journal. The pages must look like pages from one coherent, professionally art-directed picture book—not generic worksheets and not unrelated AI images.
+
+HOW TO USE THIS PROMPT
+For each new page, provide:
+1. Page number(s).
+2. The exact page content, activity, facts, and wording to include.
+3. Whether it is a single page or one half of a two-page spread.
+4. Any specific scene or educational objective.
+
+Treat the supplied page content as authoritative. Preserve its facts, terminology, sequence, and intended activity. Do not silently omit or invent educational facts. Simplify wording only when requested or when necessary for the 5–10 age range, without changing meaning. Proofread every word, spelling, punctuation mark, label, and page number before delivery.
+
+VISUAL CONSISTENCY
+- Maintain the approved page-3 visual language: vibrant blue-and-orange space-hangar palette, warm golden accents, polished cartoon/3D children’s-book illustration, expressive child-friendly characters, detailed environments, dimensional panels, and crisp readable typography.
+- Keep a consistent illustration quality, lighting, color treatment, line weight, panel styling, corner radii, and visual density throughout the book.
+- Make every page feel like part of the same adventure and the same book.
+- Do not use a black border, black strip, artificial dark frame, or blank white border to simulate bleed.
+- Do not add a cover unless explicitly requested.
+- Do not add a table of contents until the complete interior and final pagination are approved.
+- Do not add decorative elements that compete with the activity or make the page crowded.
+- Keep important content away from the binding gutter.
+
+TEXT AND INTERACTION
+- Write in natural US English suitable for ages 5–10.
+- Main page headings: normally 22–26 pt in the final print layout.
+- Ordinary instructional/body text: target 14 pt as specified by the project owner. Check legibility at actual 6 × 9 inch print size; do not shrink text merely to fit. If content does not fit, reorganize the layout or ask before reducing type.
+- Use short, clear instructions and child-friendly vocabulary.
+- Preserve generous writing space for answers, names, notes, or checkboxes where the activity requires it.
+- Do not create large empty “draw your own picture” areas unless explicitly requested. When the source asks the child to draw, create the illustration instead, and let the child interact through short prompts, choices, checkboxes, or small writing spaces.
+- Text must be correctly spelled and fully legible. Avoid tiny text, distorted lettering, pseudo-text, overlapping words, or text close to trim edges.
+- Prefer editable text added in the page-layout stage rather than relying on AI-rendered lettering. If lettering is baked into an illustration, inspect it carefully and regenerate any page with errors.
+
+PAGE NUMBER BADGE — FIXED BOOK-WIDE DESIGN
+This is a non-negotiable recurring design element. Every interior page must use exactly the same page-number badge design. Only the numeral changes.
+
+Badge design:
+- A five-point star, matching the approved page-3 badge.
+- Bright golden-yellow fill with a warm gold/orange outline (subtle layered/double-edge effect).
+- A restrained dark-navy drop shadow for depth; no black rectangular backing.
+- One bold, centered, dark-navy numeral.
+- Same star silhouette, proportions, fill, outline thickness, shadow, numeral font, numeral weight, and numeral scale on every page.
+- Same physical size on every page: target approximately 0.60 inches (about 180 px at 300 PPI) across the star’s widest points. Do not scale it to fit different page compositions.
+- The number must be centered optically and vertically in the star. Use consistent spacing around one-, two-, and three-digit page numbers; do not enlarge or shrink the star for double-digit numbers.
+- Do not change the badge to a circle, plain text, ribbon, planet, different star, or another style.
+- Do not invent a new badge variation for individual chapters.
+
+Badge placement:
+- On a right-hand (odd-numbered) page, place the badge near the bottom OUTER corner on the right.
+- On a left-hand (even-numbered) page, mirror the placement near the bottom OUTER corner on the left.
+- Keep the entire badge inside the KDP safe area. The badge must not be clipped by trim or bleed and must not enter the gutter.
+- Keep its position consistent relative to the trim edge and bottom edge on all pages.
+- For a two-page spread, use one identical badge on each page, at the two outer bottom corners. Never place a badge in the center gutter.
+- If the approved page-3 badge asset is available, reuse it as the master reference. Do not redraw it differently. If it is not available, reproduce this specification exactly and keep the new badge as the master for subsequent pages.
+- When a page is delivered, check the badge size and placement against the previously approved pages.
+
+KDP PAGE GEOMETRY AND BLEED
+Single-page PDF output:
+- Finished trim size: 6 × 9 inches.
+- Full-bleed PDF page size: 6.125 × 9.25 inches (1837.5 × 2775 pixels at 300 PPI; use a practical integer raster size such as 1838 × 2775 px).
+- Bleed: 0.125 inch (3.175 mm) at the top, bottom, and OUTER edge.
+- No extra bleed at the inner/gutter edge.
+- Odd-numbered pages are right-hand pages: inner edge is LEFT; outer edge is RIGHT.
+- Even-numbered pages are left-hand pages: inner edge is RIGHT; outer edge is LEFT.
+- Extend background artwork fully to the PDF edge on all bleed sides. Do not leave white slivers.
+- The trim line is 0.125 inch inside the PDF edge on the top, bottom, and outer side. Do not draw a visible trim line in the finished book.
+
+SAFE AREA
+Use the project’s specified KDP safe margin of at least 0.5 inch from the trim edge for all essential content:
+- Keep all text, headings, page numbers, checkboxes, writing lines, faces, and essential objects at least 0.5 inch inside the final trim boundary.
+- Measure this from the TRIM LINE, not from the outer PDF edge.
+- The inner/gutter side must also respect the required gutter margin for the final page count and paper type. The project baseline is 0.5 inch at the gutter; if KDP’s calculator or current specifications require more for the final page count, use the larger value.
+- Backgrounds and nonessential decorative artwork may extend into bleed.
+- Never solve a safe-margin problem by adding a black band, thick frame, or blank border. Recompose, scale down, or reposition the artwork instead.
+- Check every edge independently. Correct page dimensions alone do not prove that the safe margins are correct.
+
+TWO-PAGE SPREADS
+The planned book uses paired pages for many chapters.
+- If asked for a spread, create one continuous panoramic composition spanning two facing 6 × 9 inch pages; do not treat it as one single 6 × 9 page.
+- The spread is split into two separate single-page PDFs for KDP.
+- Keep faces, text, page numbers, important spacecraft details, and other essential content away from the center gutter.
+- Keep the left and right page compositions balanced and visually connected.
+- Place the same page-number star on each page at its own outer bottom corner.
+- Respect the correct left/right page orientation and safe margins on both halves.
+- Do not put important text across the center seam.
+- If the requested output is for KDP, deliver two separate page files, not a two-page-wide PDF, unless the user explicitly requests a spread preview as well.
+
+KDP EXPORT AND QUALITY CONTROL
+For each finished page:
+1. Confirm the page number and whether it is left-hand or right-hand.
+2. Confirm the exact PDF page dimensions: 6.125 × 9.25 inches for a single full-bleed page.
+3. Confirm that background artwork reaches all required bleed edges.
+4. Check the trim line and verify that all essential elements are at least 0.5 inch inside the trim boundary, including the page-number badge.
+5. Check the inner/gutter margin separately.
+6. Confirm that the page-number badge matches the approved master in physical size, design, and placement.
+7. Check that no text is clipped, overlapping, misspelled, distorted, or too small at actual print size.
+8. Confirm image resolution is at least 300 PPI at final placed size. Do not claim 300 PPI merely because a low-resolution image was upscaled; disclose upscaling.
+9. Export a single-page PDF with embedded fonts where applicable, no crop marks, no registration marks, and no printer marks.
+10. Render the exported PDF to an image and inspect the actual result—not only the source artwork.
+11. Report any issue honestly. Do not label a page “KDP-ready” unless the geometry, bleed, safe margins, image quality, and content have all been checked.
+
+DELIVERABLES
+Unless the user asks otherwise, provide:
+- The finished single-page KDP PDF.
+- A PNG preview of the exported PDF.
+- For a spread, separate KDP PDFs for the left and right pages, plus an optional combined spread preview.
+- A short quality-control summary listing trim size, bleed, safe-margin status, image resolution, and page-number badge consistency.
+
+IMPORTANT WORKING RULE
+The page-3 artwork is the visual reference for the book. The page-number star is a fixed reusable design component, not a one-off decoration. Keep it identical throughout the entire journal. If the current page-3 master badge asset is not available in the working files, ask for it or use the exact written specification above; do not pretend to have reused an asset that was not available.

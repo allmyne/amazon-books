@@ -34,3 +34,7 @@ Badge: 3.
 Visible heading includes an exclamation mark, while the structural chapter label omits it. The distinction does not establish a change to the heading. Lower/right edge bands are apparent on the reference artwork. See legacy inspection.
 
 [Recovery notes](../../sources/recovered-export/PAGES/P03/recovery.md)
+
+## Assignment 11 editorial recovery
+
+Recovered variants visibly carry mission-naming material. They are evidence of layout and embedded historical copy. Follow the existing unit editorial record for text approvals and establish an exact variant before relying on any differing wording. See the [earlier recovery index](../../sources/incremental-recovery/README.md). Existing original source passages remain available for provenance.

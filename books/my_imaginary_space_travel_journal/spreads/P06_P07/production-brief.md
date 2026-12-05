@@ -12,7 +12,7 @@ Use [unit requirements](requirements.md), [copy evidence and source passages](co
 
 ## Proposed copy for owner review
 
-Keep the historical transcription as provenance. Proposed replacement for the gravity explanation: We float because our spacecraft and everything inside it are falling around Earth together. Keep the existing observation and sunrise question for owner review; consider “hook-and-loop strips” for the routine.
+The named panorama adds embedded evidence for the station-routine and orbit observation activities and an orbital sunrise prompt. Select copy against the existing editorial evidence and verify science and intended wording before technical review.
 
 ## Activity
 
@@ -20,7 +20,7 @@ Four routine checkboxes on p6. On p7, name a continent or ocean and fill the sun
 
 ## Illustration concept and proposed generation prompt
 
-Build a continuous station cabin with floating astronaut and wall-mounted sleeping bag left. Make Earth prominent through a large right viewport with drifting food close to the observation panel.
+Use station interior, astronaut likeness and orbit observation from the approved-scope brief. The named panorama shows a space-station routine checklist and Earth observation with sunrise prompt. Compare separate portrait and panorama variants. Use natural full bleed with safe folios and checklist panels. Keep physical orbit conditions scientifically accurate when drafting editable text.
 
 Follow the [book art framework](../../book_bible/master_art_prompt.md) and [shared benchmarks](../../book_bible/references/README.md). Use the character reference for likeness wherever the astronaut appears. Keep recurring helmet, suit and equipment cues consistent with the newest accepted neighboring design. Compose polished dimensional 3D cartoon artwork with child-friendly scale, blue and orange lighting and warm golden highlights where suitable. Integrate illustrated panels and decorative elements as part of the finished scene. Keep body copy and write-in controls editable where practical and reserve fitted space for them in the composition. Record exact generator instructions and reference revisions when production is authorized. See [historical prompt evidence](illustration_prompt.md).
 
@@ -40,10 +40,20 @@ Verify the free-fall explanation, station exercise details and frequency of sunr
 
 ## Owner decisions
 
-Approve the microgravity wording, sunrise hint, routine labels and which original cabin features should carry into the regenerated panorama.
+Confirm the original orbit variant to use and the exact log wording. Check which variant, if any, can be tied to the historical design approval.
 
 ## Acceptance criteria
 
 Use both recovered PDF pages as historical comparators. No heading, line or complete folio touches the fold or outer margin. Check the clean and technical package at matched scale. The candidate must preserve required visuals and approved wording, pass applicable technical checks and receive exact-candidate independent review and separate owner sign-off before publishing.
 
 [Startup prompt](startup-prompt.txt) · [Local instructions](AGENTS.md) · [Layout record](layout.json) · [Versions](versions/) · [Reviews](reviews/) · [Approved outputs](approved/)
+
+## Assignment 11 recovery links
+
+[Recovered artwork, proof disposition and contact sheets](references/README.md#assignment-11-historical-evidence) · [earlier recovery index](../../sources/incremental-recovery/README.md). Historical orbit artwork and a named panorama recovered.
+
+## Earlier compatible draft wording
+
+The setup brief retained this proposal for owner review. Reconcile it with the incremental copy evidence above before using it.
+
+Keep the historical transcription as provenance. Proposed replacement for the gravity explanation: We float because our spacecraft and everything inside it are falling around Earth together. Keep the existing observation and sunrise question for owner review; consider “hook-and-loop strips” for the routine.

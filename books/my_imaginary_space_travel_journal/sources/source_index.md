@@ -42,3 +42,7 @@ Recovered-export Markdown is archived byte for byte. Its links may describe path
 | Shared | Previously named WebP badge versions and former Assignment 02 draft-repository ZIP | Original gold-star PNGs and all files in the local handoff are available. |
 
 No verbatim original generation or correction prompt specific to any unit was recovered. Exact-copy gaps block production approval for the affected units when reached. Missing historic visual files limit verification of earlier outputs. They can be deferred for new work when the unit’s requirements, approved applicable references and adjacent-page evidence are available under the review policy.
+
+## Assignment 11 incremental recovery
+
+See the [incremental source index](incremental-recovery/README.md) for the 13 ZIP records, byte-exact mapped members, approval and uncertainty notes and contact sheets. The missing-material table above documents the initial import. The incremental records identify what subsequently became available.

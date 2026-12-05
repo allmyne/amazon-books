@@ -7,3 +7,5 @@ The imaginary journey covers the eight planets in order and includes the Sun, Mo
 Use short responses, choices, checkboxes and small writing spaces where supported. The original source includes sketch and passport prompts. The original master calls for illustrated scenes and limits large blank drawing areas to explicitly requested cases. Resolve meaningful adaptations when their units enter editorial production. The active 42-page plan includes no table of contents.
 
 Sources — [Original master standard](../sources/original-documents/My_Imaginary_Space_Travel_Journal_Master_Project_Document.txt), [owner migration requirements](../sources/assignment-02-text-retrieval.txt) and [active story plan](../story_plan.md).
+
+Assignment 11 recovered an owner convention for US customary units first with metric equivalents in parentheses where useful. The Moon weight activity uses pounds only and separates weight from mass. The Solar Flyby recovery documents an explicitly requested empty drawing box on page 9. Use the affected unit’s recovery notes to check each exception and verify the resulting facts, language and activities before approval.

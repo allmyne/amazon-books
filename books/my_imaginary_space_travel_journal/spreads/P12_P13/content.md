@@ -15,3 +15,7 @@ No matching source-logbook section is assigned to this production unit. New brid
 Final title lettering, feelings prompt, transition wording and exact belt treatment remain unverified. Prior faded margins and lower duplicate Earth were reported. No corrected export recovered.
 
 [Recovery notes](../../sources/recovered-export/PAGES/P12_P13/recovery.md)
+
+## Assignment 11 editorial recovery
+
+The archive includes verbatim Romanian instruction excerpts about composition, labels, the asteroid belt and corrections. A single feelings check panel can use happy, excited, afraid and additional choices subject to final text approval. Retain the transition to Mercury and verify the planet labels and order. The exact final embedded text remains unresolved. See the [exact recovered notes and excerpts](../../sources/incremental-recovery/PAGES/P12_P13/recovery_notes.md). Existing original source passages remain available for provenance.

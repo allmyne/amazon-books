@@ -5,3 +5,5 @@ Use the [original page 3 artwork](references/character/Meet_Your_Mission_Page03_
 Compare hair shape and color, face, eyes, age, body proportions, suit and patches, accessory continuity and rendering style before review. Verify likeness against the actual reference. Its supplied 1024 × 1536 raster is the identity benchmark, and its print limitations are recorded in the [legacy inspection](../sources/legacy_asset_report.md).
 
 Sources — [Original master standard](../sources/original-documents/My_Imaginary_Space_Travel_Journal_Master_Project_Document.txt) and [owner migration requirements](../sources/assignment-02-text-retrieval.txt).
+
+Assignment 11 confirms the same actual page 3 reference. Check the likeness by comparing the shape and volume of the curls, facial proportions and apparent age, costume, patches and emblems directly against the source artwork. The [recovered Venus variants](../spreads/P16_P17/references/README.md#assignment-11-historical-evidence) document character drift and a requested correction. The latest corrected portrait remains unapproved.

@@ -12,6 +12,7 @@ This repository is the shared source of truth for producing illustrated children
 | [templates/](templates/) | Reserved for reusable production and review templates. |
 | [tools/](tools/README.md) | Offline production engine, command reference and synthetic tests. |
 | [workflows/skills/](workflows/skills/) | Repository-local produce-spread, review-spread and review-book instructions. |
+| [STUDIO_MANAGEMENT.md](STUDIO_MANAGEMENT.md) | Management startup, current status, and historical assignments. |
 | [ROADMAP.md](ROADMAP.md) | Milestones and pending owner decisions. |
 
 ## Requirements and responsibilities

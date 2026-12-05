@@ -12,7 +12,7 @@ Use [unit requirements](requirements.md), [copy evidence and source passages](co
 
 ## Proposed copy for owner review
 
-Mercury is the smallest planet and the closest one to the Sun. One trip around the Sun makes a Mercury year. Its rocky surface has many craters. Ice can hide in some craters where sunlight never reaches.
+The archive preserves proposed Mercury landing, rocky surface, data, temperature-equipment choices, 176 Earth days sunrise-to-sunrise example, and the day/night/dawn choice with Why. The text is proposed, not exact owner-approved copy. Verify the values, educational language and fiction framing before production approval.
 
 ## Activity
 
@@ -20,7 +20,7 @@ Circle or point to a crater, then write what you think made it. A compact warm-v
 
 ## Illustration concept and proposed generation prompt
 
-Compose one rocky, cratered horizon fading continuously into space. Place the orbital craft away from the craters used for the activity. Use side lighting to show day-night contrast without suggesting one permanent dark hemisphere.
+Use a continuous rocky surface from page 14 to 15. Use the white-suited master boy and one Mercury title on the left. Place Mercury Data, Extreme Temperature Challenge, Super Long Day and one discovery log in clear page-safe regions with unchecked options and two Why lines. Remove any moon-like background planet, restore the master hair and shift panels, titles and stars safely inward. Do not repeat the expanded or blurred border treatment.
 
 Follow the [book art framework](../../book_bible/master_art_prompt.md) and [shared benchmarks](../../book_bible/references/README.md). Use the character reference for likeness wherever the astronaut appears. Keep recurring helmet, suit and equipment cues consistent with the newest accepted neighboring design. Compose polished dimensional 3D cartoon artwork with child-friendly scale, blue and orange lighting and warm golden highlights where suitable. Integrate illustrated panels and decorative elements as part of the finished scene. Keep body copy and write-in controls editable where practical and reserve fitted space for them in the composition. Record exact generator instructions and reference revisions when production is authorized. See [historical prompt evidence](illustration_prompt.md).
 
@@ -40,10 +40,20 @@ Verify short-year value if used, polar ice wording and temperature ranges. Revie
 
 ## Owner decisions
 
-Confirm display title, temperature detail and treatment of the questioned background object; propose omitting it until identified.
+Choose the exact historical landscape if one is to be carried forward. Confirm wording, upper margin and complete star clearances. The recovered author display instruction uses “Mercury”; the tracker retains its descriptive chapter title.
 
 ## Acceptance criteria
 
 The scene is recognizably Mercury, with no unexplained background planet and all panels and stars safely placed. Check the clean and technical package at matched scale. The candidate must preserve required visuals and approved wording, pass applicable technical checks and receive exact-candidate independent review and separate owner sign-off before publishing.
 
 [Startup prompt](startup-prompt.txt) · [Local instructions](AGENTS.md) · [Layout record](layout.json) · [Versions](versions/) · [Reviews](reviews/) · [Approved outputs](approved/)
+
+## Assignment 11 recovery links
+
+[Recovered artwork, proof disposition and contact sheets](references/README.md#assignment-11-historical-evidence) · [exact recovered notes and excerpts](../../sources/incremental-recovery/PAGES/P14_P15/recovery_notes.md). Continuous Mercury direction recovered; exact selected artwork unresolved.
+
+## Earlier compatible draft wording
+
+The setup brief retained this proposal for owner review. Reconcile it with the incremental copy evidence above before using it.
+
+Mercury is the smallest planet and the closest one to the Sun. One trip around the Sun makes a Mercury year. Its rocky surface has many craters. Ice can hide in some craters where sunlight never reaches.

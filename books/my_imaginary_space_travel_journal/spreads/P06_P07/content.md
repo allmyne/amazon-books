@@ -43,3 +43,7 @@ Badge: 7.
 Visible “0 gravity (Zero Gravity)” conflicts with the original free-fall explanation. Preserve it as evidence. Verify conditions for the up-to-16 observation, review brand styling for “Velcro,” and obtain editorial approval before replacing copy. Both legacy folios and headings have safety concerns.
 
 [Recovery notes](../../sources/recovered-export/PAGES/P06_P07/recovery.md)
+
+## Assignment 11 editorial recovery
+
+The named panorama adds embedded evidence for the station-routine and orbit observation activities and an orbital sunrise prompt. Select copy against the existing editorial evidence and verify science and intended wording before technical review. See the [earlier recovery index](../../sources/incremental-recovery/README.md). Existing original source passages remain available for provenance.

@@ -12,15 +12,15 @@ Use [unit requirements](requirements.md), [copy evidence and source passages](co
 
 ## Proposed copy for owner review
 
-The Sun and the eight planets are part of our solar system. From the Sun outward: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune. How do you feel as you look out at all these worlds? Next stop: Mercury!
+The archive includes verbatim Romanian instruction excerpts about composition, labels, the asteroid belt and corrections. A single feelings check panel can use happy, excited, afraid and additional choices subject to final text approval. Retain the transition to Mercury and verify the planet labels and order. The exact final embedded text remains unresolved.
 
 ## Activity
 
-One feelings response only, with a large enough writing area.
+Use one feelings activity with unchecked choices and space for Other.
 
 ## Illustration concept and proposed generation prompt
 
-On p12 show part of the ship and the suited child in the foreground. Keep title fully left, the Sun and inner planets low enough for top safety, and the outer planets on p13. Let only background stars cross between Mars and Jupiter.
+Compose a single continuous star-field panorama and set the astronaut and craft left. Arrange the eight planets around the Sun in order with each fully readable label outside the center safety zone. Bend the asteroid background along the Sun-centered orbit, removing stray off-orbit belt treatment. Keep the whole title left, lower essential material for top safety and keep both complete gold stars inside the outer safe areas. Include one feelings checklist and Mercury transition. Eliminate duplicate Earth, standalone not-to-scale box and artificial bands.
 
 Follow the [book art framework](../../book_bible/master_art_prompt.md) and [shared benchmarks](../../book_bible/references/README.md). Use the character reference for likeness wherever the astronaut appears. Keep recurring helmet, suit and equipment cues consistent with the newest accepted neighboring design. Compose polished dimensional 3D cartoon artwork with child-friendly scale, blue and orange lighting and warm golden highlights where suitable. Integrate illustrated panels and decorative elements as part of the finished scene. Keep body copy and write-in controls editable where practical and reserve fitted space for them in the composition. Record exact generator instructions and reference revisions when production is authorized. See [historical prompt evidence](illustration_prompt.md).
 
@@ -40,10 +40,20 @@ Verify order and distinctive visual cues against [NASA’s planet overview](http
 
 ## Owner decisions
 
-Approve title lettering, feelings copy, Mercury transition and whether a subtle belt motif is wanted without crowding the gutter.
+Confirm exact feelings choices and Mercury wording, select the artwork variant that best matches the accepted curved belt, and verify both stars and labels against the wider center and outer safety zones.
 
 ## Acceptance criteria
 
-Count one Earth and eight labels, inspect the clear one-inch center band between Mars and Jupiter, and confirm continuous unfaded full bleed. Check the clean and technical package at matched scale. The candidate must preserve required visuals and approved wording, pass applicable technical checks and receive exact-candidate independent review and separate owner sign-off before publishing.
+Count one Earth and eight labels, inspect the protected center between Mars and Jupiter under the recovered 15% composition guidance, and confirm continuous unfaded full bleed. Check the clean and technical package at matched scale. The candidate must preserve required visuals and approved wording, pass applicable technical checks and receive exact-candidate independent review and separate owner sign-off before publishing.
 
 [Startup prompt](startup-prompt.txt) · [Local instructions](AGENTS.md) · [Layout record](layout.json) · [Versions](versions/) · [Reviews](reviews/) · [Approved outputs](approved/)
+
+## Assignment 11 recovery links
+
+[Recovered artwork, proof disposition and contact sheets](references/README.md#assignment-11-historical-evidence) · [exact recovered notes and excerpts](../../sources/incremental-recovery/PAGES/P12_P13/recovery_notes.md). Curved belt direction accepted; continuous proof remains historical.
+
+## Earlier compatible draft wording
+
+The setup brief retained this proposal for owner review. Reconcile it with the incremental copy evidence above before using it.
+
+The Sun and the eight planets are part of our solar system. From the Sun outward: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune. How do you feel as you look out at all these worlds? Next stop: Mercury!

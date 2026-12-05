@@ -1,0 +1,2 @@
+# Revision history
+Chronological sequences are recorded in each page recovery_notes.md. Original artwork filenames are retained; alphabetical inventory order is NOT generation order. Earlier turns are partially unavailable and file timestamps are uniform mount timestamps, not reliable revision dates. Do not infer chronology from filenames. Three Venus generation IDs are directly recovered. Earlier Moon ID is from conversation summary only. No historical prompt text has been fabricated.

@@ -15,3 +15,7 @@ Final or previously approved wording was unavailable in the three supplied files
 Check the distinction between lunar orbital and phase-cycle periods, the simplified jump multiplier and the footprint longevity claim.
 
 [Recovery notes](../../sources/recovered-export/PAGES/P10_P11/recovery.md)
+
+## Assignment 11 editorial recovery
+
+Recovered exact-looking copy is transcribed from an earlier conversation summary, without a verified approval transcript. Preserve the original wording in the source notes. P10 landed-on-the-Moon paragraph, Lunar Data, bring-back prompt and two lines. P11 discoveries, how to move choices, one-sixth weight illustration in pounds and distinction between mass and weight. No kg in the weight example. Check facts and exact wording before draft approval. See the [exact recovered notes and excerpts](../../sources/incremental-recovery/PAGES/P10_P11/recovery_notes.md). Existing original source passages remain available for provenance.

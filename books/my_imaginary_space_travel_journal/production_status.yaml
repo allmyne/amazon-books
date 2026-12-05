@@ -43,7 +43,9 @@
       "reference_inventory": "spreads/P01/references/README.md",
       "setup": "brief_and_startup_ready",
       "creative_approval": "pending",
-      "technical_validation": "not_run"
+      "technical_validation": "not_run",
+      "last_material_update": "2026-12-05",
+      "last_material_update_note": "Startup instructions updated"
     },
     "P02": {
       "pages": [
@@ -63,7 +65,9 @@
       "reference_inventory": "spreads/P02/references/README.md",
       "setup": "brief_and_startup_ready",
       "creative_approval": "pending",
-      "technical_validation": "not_run"
+      "technical_validation": "not_run",
+      "last_material_update": "2026-12-05",
+      "last_material_update_note": "Startup instructions updated"
     },
     "P03": {
       "pages": [
@@ -75,7 +79,7 @@
       "legacy_file_reconciliation": "recovered_partial",
       "independent_review": "BLOCKED",
       "owner_approval": "pending",
-      "legacy_visual": "approved_character_benchmark",
+      "legacy_visual": "Additional Meet Your Mission artwork recovered; exact variant sequence unresolved",
       "legacy_pdf": "unavailable",
       "copy": "visible_transcription_final_status_unverified",
       "legacy_technical": "inspected_issues_documented",
@@ -84,7 +88,12 @@
       "setup": "brief_and_startup_ready",
       "creative_approval": "pending",
       "technical_validation": "not_run",
-      "historical_comparison_inputs": "spreads/P03/references/visual-review.json"
+      "historical_comparison_inputs": "spreads/P03/references/visual-review.json",
+      "incremental_history": "spreads/P03/references/README.md#assignment-11-historical-evidence",
+      "recovered_artwork_disposition": "Recovered portrait variants, visually assigned by title; exact recency and approvals unresolved. The canonical page 3 master remains identified in the Book Bible.",
+      "outstanding_corrections": "Compare variant placement and legibility against the designated page 3 reference. Preserve exact approved wording and safe writing fields.",
+      "last_material_update": "2026-12-05",
+      "last_material_update_note": "Startup instructions updated"
     },
     "P04_P05": {
       "pages": [
@@ -119,7 +128,16 @@
       "setup": "brief_and_startup_ready",
       "creative_approval": "v03_pending_owner_feedback",
       "technical_validation": "draft_preflight_pass_final_print_pending",
-      "historical_comparison_inputs": "spreads/P04_P05/references/visual-review.json"
+      "historical_comparison_inputs": "spreads/P04_P05/references/visual-review.json",
+      "incremental_history": "spreads/P04_P05/references/README.md#assignment-11-historical-evidence",
+      "recovered_artwork_disposition": "Variants added to historical reference inventory. Active candidate is still v03. Historical deskewing, layout and replacement records remain intact.",
+      "outstanding_corrections": "Review page 5 balance and expressive lettering, folio separation, and native print detail in the exact v03 draft.",
+      "resume_prompt": "spreads/P04_P05/resume-prompt.txt",
+      "last_material_update": "2026-12-05",
+      "last_material_update_note": "Startup instructions updated",
+      "latest_revision": "v03 · creative draft",
+      "current_editorial_text": "spreads/P04_P05/versions/v03/content.json",
+      "owner_feedback": "spreads/P04_P05/versions/v03/handover.md"
     },
     "P06_P07": {
       "pages": [
@@ -132,7 +150,7 @@
       "legacy_file_reconciliation": "recovered_partial",
       "independent_review": "BLOCKED",
       "owner_approval": "pending",
-      "legacy_visual": "historical_visual_approval_reported",
+      "legacy_visual": "Historical orbit artwork and a named panorama recovered",
       "legacy_pdf": "exact_approval_unverified",
       "copy": "visible_transcription_final_status_unverified",
       "legacy_technical": "inspected_issues_documented",
@@ -141,7 +159,13 @@
       "setup": "brief_and_startup_ready",
       "creative_approval": "pending",
       "technical_validation": "not_run",
-      "historical_comparison_inputs": "spreads/P06_P07/references/visual-review.json"
+      "historical_comparison_inputs": "spreads/P06_P07/references/visual-review.json",
+      "incremental_history": "spreads/P06_P07/references/README.md#assignment-11-historical-evidence",
+      "recovered_artwork_disposition": "Named orbit panorama recovered; portrait, continuous and unlettered orbit motif variants retain uncertain sequence.",
+      "identifiable_historical_reference": "sources/incremental-recovery/PAGES/EARLIER_RECOVERY/historical_files/Pages_06-07_Final_Approved_Artwork.png",
+      "outstanding_corrections": "Confirm intended orbit reference and exact log wording. Check safe folios and checklist panels.",
+      "last_material_update": "2026-12-05",
+      "last_material_update_note": "Startup instructions updated"
     },
     "P08_P09": {
       "pages": [
@@ -154,7 +178,7 @@
       "legacy_file_reconciliation": "source_notes_only",
       "independent_review": "BLOCKED",
       "owner_approval": "pending",
-      "legacy_visual": "missing",
+      "legacy_visual": "Earlier portrait direction accepted; exact artwork and margins unresolved",
       "legacy_pdf": "unavailable",
       "copy": "exact_text_pending",
       "legacy_technical": "no_local_visual",
@@ -162,7 +186,13 @@
       "reference_inventory": "spreads/P08_P09/references/README.md",
       "setup": "brief_and_startup_ready",
       "creative_approval": "pending",
-      "technical_validation": "not_run"
+      "technical_validation": "not_run",
+      "incremental_history": "spreads/P08_P09/references/README.md#assignment-11-historical-evidence",
+      "recovered_artwork_disposition": "Portrait proof candidates Page_08_The_Sun.pdf and Page_09_Solar_Flyby.pdf link below. Exact approval-to-file association and latest file remain unresolved. Mirrored extensions and margin issues are recorded as historical findings.",
+      "identifiable_historical_reference": "sources/incremental-recovery/PAGES/P08_P09/historical_files/Pages_08-09_Latest_Artwork_KDP.pdf",
+      "outstanding_corrections": "Resolve portrait versus panorama, exclude mirrored margins, verify solar safety wording and check complete panel and folio placement.",
+      "last_material_update": "2026-12-05",
+      "last_material_update_note": "Startup instructions updated"
     },
     "P10_P11": {
       "pages": [
@@ -175,7 +205,7 @@
       "legacy_file_reconciliation": "source_notes_only",
       "independent_review": "BLOCKED",
       "owner_approval": "pending",
-      "legacy_visual": "missing",
+      "legacy_visual": "Preferred lunar panorama discussed; preferred generation-to-file association unresolved",
       "legacy_pdf": "unavailable",
       "copy": "exact_text_pending",
       "legacy_technical": "no_local_visual",
@@ -183,7 +213,13 @@
       "reference_inventory": "spreads/P10_P11/references/README.md",
       "setup": "brief_and_startup_ready",
       "creative_approval": "pending",
-      "technical_validation": "not_run"
+      "technical_validation": "not_run",
+      "incremental_history": "spreads/P10_P11/references/README.md#assignment-11-historical-evidence",
+      "recovered_artwork_disposition": "Recovered inset and layout proofs, panorama and guide. Preferred generation ID 88516f06-9d91-4bef-a74a-b798ae16b027 is recorded in recovery notes; exact filename and final approval are unresolved.",
+      "identifiable_historical_reference": "sources/incremental-recovery/PAGES/P10_P11/historical_files/Moon_10-11_Panoramic_Proof.png",
+      "outstanding_corrections": "Keep phases and the drawing box out of the revised composition. Move the complete gravity panel out of the center zone and verify the pounds-only example.",
+      "last_material_update": "2026-12-05",
+      "last_material_update_note": "Startup instructions updated"
     },
     "P12_P13": {
       "pages": [
@@ -196,7 +232,7 @@
       "legacy_file_reconciliation": "source_notes_only",
       "independent_review": "BLOCKED",
       "owner_approval": "pending",
-      "legacy_visual": "missing",
+      "legacy_visual": "Curved belt direction accepted; continuous proof remains historical",
       "legacy_pdf": "unavailable",
       "copy": "exact_text_pending",
       "legacy_technical": "no_local_visual",
@@ -204,7 +240,13 @@
       "reference_inventory": "spreads/P12_P13/references/README.md",
       "setup": "brief_and_startup_ready",
       "creative_approval": "pending",
-      "technical_validation": "not_run"
+      "technical_validation": "not_run",
+      "incremental_history": "spreads/P12_P13/references/README.md#assignment-11-historical-evidence",
+      "recovered_artwork_disposition": "Solar_12-13_Continuous.png and its named Continuous KDP proof are reference evidence, not an approved artwork/PDF pairing. Solar_12-13_Print_Proof.pdf is recorded as rejected for blurred bands.",
+      "identifiable_historical_reference": "sources/incremental-recovery/PAGES/P12_P13/historical_files/Solar_12-13_Continuous.png",
+      "outstanding_corrections": "Verify complete labels and folios outside the protected areas, retain the curved belt as scenery, and avoid blurred edge bands.",
+      "last_material_update": "2026-12-05",
+      "last_material_update_note": "Startup instructions updated"
     },
     "P14_P15": {
       "pages": [
@@ -217,7 +259,7 @@
       "legacy_file_reconciliation": "source_notes_only",
       "independent_review": "BLOCKED",
       "owner_approval": "pending",
-      "legacy_visual": "missing",
+      "legacy_visual": "Continuous Mercury direction recovered; exact selected artwork unresolved",
       "legacy_pdf": "unavailable",
       "copy": "exact_text_pending",
       "legacy_technical": "no_local_visual",
@@ -225,7 +267,13 @@
       "reference_inventory": "spreads/P14_P15/references/README.md",
       "setup": "brief_and_startup_ready",
       "creative_approval": "pending",
-      "technical_validation": "not_run"
+      "technical_validation": "not_run",
+      "incremental_history": "spreads/P14_P15/references/README.md#assignment-11-historical-evidence",
+      "recovered_artwork_disposition": "Mercury_14-15_Proof.pdf and named proof PNG recovered. The proof is historical. Direction and corrections are recorded, but no exact final image approval is identified.",
+      "identifiable_historical_reference": "sources/incremental-recovery/PAGES/P14_P15/historical_files/Mercury_14-15_Proof.png",
+      "outstanding_corrections": "Restore the master hairstyle, remove the extraneous moon-like object and move complete title, panels and stars safely inward.",
+      "last_material_update": "2026-12-05",
+      "last_material_update_note": "Startup instructions updated"
     },
     "P16_P17": {
       "pages": [
@@ -238,7 +286,7 @@
       "legacy_file_reconciliation": "source_notes_only",
       "independent_review": "BLOCKED",
       "owner_approval": "pending",
-      "legacy_visual": "missing",
+      "legacy_visual": "Latest corrected page 16 illustration recovered; unapproved; page 17 missing",
       "legacy_pdf": "unavailable",
       "copy": "exact_text_pending",
       "legacy_technical": "no_local_visual",
@@ -246,7 +294,18 @@
       "reference_inventory": "spreads/P16_P17/references/README.md",
       "setup": "brief_and_startup_ready",
       "creative_approval": "pending",
-      "technical_validation": "not_run"
+      "technical_validation": "not_run",
+      "incremental_history": "spreads/P16_P17/references/README.md#assignment-11-historical-evidence",
+      "recovered_artwork_disposition": "Latest identifiable corrected page 16 art is a_vibrant_polished_highly_detailed_cartoon_educa.png, generation 9d4a1e2c-cde9-4632-bd85-ed2350a6846a (export evidence). It is unapproved. No corresponding PDF or page 17 artwork/proof identified. Venus_Page_16_KDP_Proof.pdf has rejected edge bands. Venus_16_Full_Bleed.pdf is an earlier proof with reported compression, not the latest character revision.",
+      "identifiable_historical_reference": "sources/incremental-recovery/PAGES/P16_P17/original_artwork/a_vibrant_polished_highly_detailed_cartoon_educa.png",
+      "latest_identifiable_illustration": "sources/incremental-recovery/PAGES/P16_P17/original_artwork/a_vibrant_polished_highly_detailed_cartoon_educa.png",
+      "latest_illustration_label": "Corrected page 16 illustration · awaiting artistic approval",
+      "outstanding_corrections": "Review the corrected likeness against page 3, keep Venus at the intended size, resolve bleed and print detail, and confirm page 17 scope. No matching PDF for the corrected illustration.",
+      "resume_prompt": "spreads/P16_P17/resume-prompt.txt",
+      "last_material_update": "2026-12-05",
+      "last_material_update_note": "Startup instructions updated",
+      "latest_revision": "Corrected page 16 illustration · 9d4a1e2c",
+      "owner_feedback": "sources/incremental-recovery/PAGES/P16_P17/recovery_notes.md"
     },
     "P18_P19": {
       "pages": [
@@ -267,7 +326,9 @@
       "reference_inventory": "spreads/P18_P19/references/README.md",
       "setup": "brief_and_startup_ready",
       "creative_approval": "pending",
-      "technical_validation": "not_run"
+      "technical_validation": "not_run",
+      "last_material_update": "2026-12-05",
+      "last_material_update_note": "Startup instructions updated"
     },
     "P20_P21": {
       "pages": [
@@ -288,7 +349,9 @@
       "reference_inventory": "spreads/P20_P21/references/README.md",
       "setup": "brief_and_startup_ready",
       "creative_approval": "pending",
-      "technical_validation": "not_run"
+      "technical_validation": "not_run",
+      "last_material_update": "2026-12-05",
+      "last_material_update_note": "Startup instructions updated"
     },
     "P22_P23": {
       "pages": [
@@ -309,7 +372,9 @@
       "reference_inventory": "spreads/P22_P23/references/README.md",
       "setup": "brief_and_startup_ready",
       "creative_approval": "pending",
-      "technical_validation": "not_run"
+      "technical_validation": "not_run",
+      "last_material_update": "2026-12-05",
+      "last_material_update_note": "Startup instructions updated"
     },
     "P24_P25": {
       "pages": [
@@ -330,7 +395,9 @@
       "reference_inventory": "spreads/P24_P25/references/README.md",
       "setup": "brief_and_startup_ready",
       "creative_approval": "pending",
-      "technical_validation": "not_run"
+      "technical_validation": "not_run",
+      "last_material_update": "2026-12-05",
+      "last_material_update_note": "Startup instructions updated"
     },
     "P26_P27": {
       "pages": [
@@ -351,7 +418,9 @@
       "reference_inventory": "spreads/P26_P27/references/README.md",
       "setup": "brief_and_startup_ready",
       "creative_approval": "pending",
-      "technical_validation": "not_run"
+      "technical_validation": "not_run",
+      "last_material_update": "2026-12-05",
+      "last_material_update_note": "Startup instructions updated"
     },
     "P28_P29": {
       "pages": [
@@ -372,7 +441,9 @@
       "reference_inventory": "spreads/P28_P29/references/README.md",
       "setup": "brief_and_startup_ready",
       "creative_approval": "pending",
-      "technical_validation": "not_run"
+      "technical_validation": "not_run",
+      "last_material_update": "2026-12-05",
+      "last_material_update_note": "Startup instructions updated"
     },
     "P30_P31": {
       "pages": [
@@ -393,7 +464,9 @@
       "reference_inventory": "spreads/P30_P31/references/README.md",
       "setup": "brief_and_startup_ready",
       "creative_approval": "pending",
-      "technical_validation": "not_run"
+      "technical_validation": "not_run",
+      "last_material_update": "2026-12-05",
+      "last_material_update_note": "Startup instructions updated"
     },
     "P32_P33": {
       "pages": [
@@ -414,7 +487,9 @@
       "reference_inventory": "spreads/P32_P33/references/README.md",
       "setup": "brief_and_startup_ready",
       "creative_approval": "pending",
-      "technical_validation": "not_run"
+      "technical_validation": "not_run",
+      "last_material_update": "2026-12-05",
+      "last_material_update_note": "Startup instructions updated"
     },
     "P34_P35": {
       "pages": [
@@ -435,7 +510,9 @@
       "reference_inventory": "spreads/P34_P35/references/README.md",
       "setup": "brief_and_startup_ready",
       "creative_approval": "pending",
-      "technical_validation": "not_run"
+      "technical_validation": "not_run",
+      "last_material_update": "2026-12-05",
+      "last_material_update_note": "Startup instructions updated"
     },
     "P36_P37": {
       "pages": [
@@ -456,7 +533,9 @@
       "reference_inventory": "spreads/P36_P37/references/README.md",
       "setup": "brief_and_startup_ready",
       "creative_approval": "pending",
-      "technical_validation": "not_run"
+      "technical_validation": "not_run",
+      "last_material_update": "2026-12-05",
+      "last_material_update_note": "Startup instructions updated"
     },
     "P38_P39": {
       "pages": [
@@ -477,7 +556,9 @@
       "reference_inventory": "spreads/P38_P39/references/README.md",
       "setup": "brief_and_startup_ready",
       "creative_approval": "pending",
-      "technical_validation": "not_run"
+      "technical_validation": "not_run",
+      "last_material_update": "2026-12-05",
+      "last_material_update_note": "Startup instructions updated"
     },
     "P40_P41": {
       "pages": [
@@ -498,7 +579,9 @@
       "reference_inventory": "spreads/P40_P41/references/README.md",
       "setup": "brief_and_startup_ready",
       "creative_approval": "pending",
-      "technical_validation": "not_run"
+      "technical_validation": "not_run",
+      "last_material_update": "2026-12-05",
+      "last_material_update_note": "Startup instructions updated"
     },
     "P42": {
       "pages": [
@@ -518,7 +601,9 @@
       "reference_inventory": "spreads/P42/references/README.md",
       "setup": "brief_and_startup_ready",
       "creative_approval": "pending",
-      "technical_validation": "not_run"
+      "technical_validation": "not_run",
+      "last_material_update": "2026-12-05",
+      "last_material_update_note": "Startup instructions updated"
     }
   },
   "pilot_readiness": "revision_03_lightweight_draft_ready_for_owner_feedback",
@@ -540,5 +625,12 @@
     "dashboard": "production-dashboard.html",
     "handover": "assignment_09_10_handover.md",
     "final_housekeeping": "final_housekeeping_handover.md"
+  },
+  "incremental_recovery": {
+    "assignment": 11,
+    "inventory": "sources/incremental-recovery/README.md",
+    "handover": "assignment_11_handover.md",
+    "state": "historical_material_imported_needs_unit_review",
+    "asset_inventory": "sources/incremental-recovery/import-inventory.csv"
   }
 }

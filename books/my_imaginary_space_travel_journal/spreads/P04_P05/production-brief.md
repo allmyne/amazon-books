@@ -22,7 +22,7 @@ Retain four equipment checkboxes on p4, two Crew & Cargo responses, and the p5 i
 
 ## Illustration concept and proposed generation prompt
 
-Start from v03 for the next creative review. Keep p4’s astronaut, plush, helmet and illuminated equipment clipboard. Assess the larger lifting shuttle, dimensional countdown, lift-off burst and quiet gutter on p5 at the same scale as the recovered original.
+Start from v03 for the next creative review. Keep p4’s astronaut, plush, helmet and illuminated equipment clipboard. Assess the larger lifting shuttle, dimensional countdown, lift-off burst and quiet gutter on p5 at the same scale as the recovered original. Use the existing pilot brief and owner correction record as the active instructions. Use recovered illustrated countdown and hangar variants to compare visual balance, title placement and spacecraft context only where relevant. Variants identified as motif-only carry no composition approval.
 
 Follow the [book art framework](../../book_bible/master_art_prompt.md) and [shared benchmarks](../../book_bible/references/README.md). Use the character reference for likeness wherever the astronaut appears. Keep recurring helmet, suit and equipment cues consistent with the newest accepted neighboring design. Compose polished dimensional 3D cartoon artwork with child-friendly scale, blue and orange lighting and warm golden highlights where suitable. Integrate illustrated panels and decorative elements as part of the finished scene. Keep body copy and write-in controls editable where practical and reserve fitted space for them in the composition. Record exact generator instructions and reference revisions when production is authorized. See [historical prompt evidence](illustration_prompt.md).
 
@@ -42,10 +42,14 @@ Check that the 3–2–1 activity reads as imaginary and that the transition is 
 
 ## Owner decisions
 
-Review v03 visually when the owner opens this unit. Confirm page 5 balance and expressive lettering, folio separation, and later the path to genuine print detail. No pilot iteration was authorized during setup.
+Review v03 visually when the owner opens this unit. Confirm page 5 balance and expressive lettering, folio separation, and later the path to genuine print detail. No pilot iteration was authorized during setup. Review the existing v03 exact draft first. Choose any additional launch comparison during the scheduled creative review, and retain the existing print-resolution decision.
 
 ## Acceptance criteria
 
 Check both pages independently and together, preserve accepted p4 pixels where practical and keep both complete stars clear of content and margins. Check the clean and technical package at matched scale. The candidate must preserve required visuals and approved wording, pass applicable technical checks and receive exact-candidate independent review and separate owner sign-off before publishing.
 
 [Startup prompt](startup-prompt.txt) · [Local instructions](AGENTS.md) · [Layout record](layout.json) · [Versions](versions/) · [Reviews](reviews/) · [Approved outputs](approved/)
+
+## Assignment 11 recovery links
+
+[Recovered artwork, proof disposition and contact sheets](references/README.md#assignment-11-historical-evidence) · [earlier recovery index](../../sources/incremental-recovery/README.md). Historical launch layouts recovered; v03 remains the current unapproved draft.

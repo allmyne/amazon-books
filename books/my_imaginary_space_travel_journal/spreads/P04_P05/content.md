@@ -42,3 +42,7 @@ Badge: 5.
 Legacy page 4 checklist copy and both complete stars exceed active safety bounds. Verify source escape-speed framing versus the intended Earth-orbit mission and the vehicle-specific countdown sequence before any educational additions.
 
 [Recovery notes](../../sources/recovered-export/PAGES/P04_P05/recovery.md)
+
+## Assignment 11 editorial recovery
+
+Earlier launch titles and countdown illustrations provide visual or embedded-text evidence. Use the existing pilot editorial evidence and current draft. Do not recover new approved wording by assumption from a variant. See the [earlier recovery index](../../sources/incremental-recovery/README.md). Existing original source passages remain available for provenance.

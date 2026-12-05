@@ -12,7 +12,7 @@ Use [unit requirements](requirements.md), [copy evidence and source passages](co
 
 ## Proposed copy for owner review
 
-Use the recovered transcription as the editorial baseline pending exact approval. Retain the three mission identity fields and three goal labels. If shorter introduction is needed, propose: You’re the commander of a mission to explore our solar system! Plan your trip, make discoveries, and write down what you see.
+Recovered variants visibly carry mission-naming material. They are evidence of layout and embedded historical copy. Follow the existing unit editorial record for text approvals and establish an exact variant before relying on any differing wording.
 
 ## Activity
 
@@ -20,7 +20,7 @@ Write an astronaut name, a call sign and a spacecraft name. Tick the three missi
 
 ## Illustration concept and proposed generation prompt
 
-Stage the benchmark astronaut against a blue-lit hangar. Put the full-body figure on one side and stack an illuminated identity panel and cream goals clipboard on the other. Continue the floor lighting through the bleed.
+Keep the master face, brown curls, apparent age, white suit, blue/orange accents and patches. Retain the Hangar / Meet Your Mission composition and comfortable writing fields. Compare recovered portrait variants for placement and legibility. Keep whole titles, fields and folios inside the safe area.
 
 Follow the [book art framework](../../book_bible/master_art_prompt.md) and [shared benchmarks](../../book_bible/references/README.md). Use the character reference for likeness wherever the astronaut appears. Keep recurring helmet, suit and equipment cues consistent with the newest accepted neighboring design. Compose polished dimensional 3D cartoon artwork with child-friendly scale, blue and orange lighting and warm golden highlights where suitable. Integrate illustrated panels and decorative elements as part of the finished scene. Keep body copy and write-in controls editable where practical and reserve fitted space for them in the composition. Record exact generator instructions and reference revisions when production is authorized. See [historical prompt evidence](illustration_prompt.md).
 
@@ -40,10 +40,20 @@ Confirm fictional framing, exact reproduced strings, and consistency of the thre
 
 ## Owner decisions
 
-Confirm exact title punctuation, introduction and labels. Resolve whether the legacy lower and right bands were unintended and clear them in the draft.
+Choose any historical portrait variant useful for recovering layout or exact copy. The currently designated character master remains the likeness reference.
 
 ## Acceptance criteria
 
 Match the designated character reference, preserve usability of all six controls and clear the bottom and outer safety areas. Check the clean and technical package at matched scale. The candidate must preserve required visuals and approved wording, pass applicable technical checks and receive exact-candidate independent review and separate owner sign-off before publishing.
 
 [Startup prompt](startup-prompt.txt) · [Local instructions](AGENTS.md) · [Layout record](layout.json) · [Versions](versions/) · [Reviews](reviews/) · [Approved outputs](approved/)
+
+## Assignment 11 recovery links
+
+[Recovered artwork, proof disposition and contact sheets](references/README.md#assignment-11-historical-evidence) · [earlier recovery index](../../sources/incremental-recovery/README.md). Additional Meet Your Mission artwork recovered; exact variant sequence unresolved.
+
+## Earlier compatible draft wording
+
+The setup brief retained this proposal for owner review. Reconcile it with the incremental copy evidence above before using it.
+
+Use the recovered transcription as the editorial baseline pending exact approval. Retain the three mission identity fields and three goal labels. If shorter introduction is needed, propose: You’re the commander of a mission to explore our solar system! Plan your trip, make discoveries, and write down what you see.

@@ -1,0 +1,114 @@
+{
+  "archives": [
+    {
+      "archive_bytes": 71583925,
+      "entries": 27,
+      "expanded_bytes": 72615451,
+      "path": "incoming/incoming_incremental/Space_Journal_Incremental_EARLIER_RECOVERY_1.zip",
+      "sha256": "c4ad0b18920e9f940f30ccf45be513f96df86563e877e41d8a2d390bb01c5176"
+    },
+    {
+      "archive_bytes": 72571294,
+      "entries": 29,
+      "expanded_bytes": 73681873,
+      "path": "incoming/incoming_incremental/Space_Journal_Incremental_EARLIER_RECOVERY_2.zip",
+      "sha256": "dcd0c682967a9171088979cd8ebefd159cc2deaea375b72a56675226e236de21"
+    },
+    {
+      "archive_bytes": 245216,
+      "entries": 15,
+      "expanded_bytes": 335002,
+      "path": "incoming/incoming_incremental/Space_Journal_Incremental_MASTER_MANIFEST_1.zip",
+      "sha256": "0bad8f7297491105afe78f496aa48fa796905b057e7b8929de67526b87918140"
+    },
+    {
+      "archive_bytes": 48386898,
+      "entries": 16,
+      "expanded_bytes": 57035272,
+      "path": "incoming/incoming_incremental/Space_Journal_Incremental_P08_P09_1.zip",
+      "sha256": "274669d47ad2b90c0602e5c03b8499794be2d21724b16151cf47d1af769cedf5"
+    },
+    {
+      "archive_bytes": 69038124,
+      "entries": 29,
+      "expanded_bytes": 74654868,
+      "path": "incoming/incoming_incremental/Space_Journal_Incremental_P08_P09_2.zip",
+      "sha256": "4fa1a10068d3cf921c3db9a28059193ca0ec4c0aad43fc66cbeb8e370df67d6e"
+    },
+    {
+      "archive_bytes": 72785622,
+      "entries": 30,
+      "expanded_bytes": 74110623,
+      "path": "incoming/incoming_incremental/Space_Journal_Incremental_P08_P09_3.zip",
+      "sha256": "8342c11901c02180ee6b6af51a4a365d62ab361ae892da80783bed40d1efd06d"
+    },
+    {
+      "archive_bytes": 9948424,
+      "entries": 5,
+      "expanded_bytes": 10128567,
+      "path": "incoming/incoming_incremental/Space_Journal_Incremental_P08_P09_4.zip",
+      "sha256": "7ebee2ed2cbf5868171f69b03bace1565638fca9b99c511aa7e493a7e02c27e1"
+    },
+    {
+      "archive_bytes": 68689723,
+      "entries": 17,
+      "expanded_bytes": 74232103,
+      "path": "incoming/incoming_incremental/Space_Journal_Incremental_P10_P11_1.zip",
+      "sha256": "f7a5774729d38a587cef0cd4094d2d8ec63f1201612f76e05728eaaf6bc506ac"
+    },
+    {
+      "archive_bytes": 13472044,
+      "entries": 6,
+      "expanded_bytes": 13725014,
+      "path": "incoming/incoming_incremental/Space_Journal_Incremental_P10_P11_2.zip",
+      "sha256": "25cd038635c1a94eda6ea4a45fcd0c6f8dad396615e694d6a99a4699252f7865"
+    },
+    {
+      "archive_bytes": 68175276,
+      "entries": 22,
+      "expanded_bytes": 73004889,
+      "path": "incoming/incoming_incremental/Space_Journal_Incremental_P12_P13_1.zip",
+      "sha256": "8109b942dbb5f8c8023be456d5361f9766e1b0050c5bb369afe03bf12bb0b98b"
+    },
+    {
+      "archive_bytes": 4798816,
+      "entries": 3,
+      "expanded_bytes": 4864812,
+      "path": "incoming/incoming_incremental/Space_Journal_Incremental_P12_P13_2.zip",
+      "sha256": "dc66f28fa6040749657aaf58347261dcd3738d3ea55d8110cbaae03734b037a2"
+    },
+    {
+      "archive_bytes": 21566118,
+      "entries": 8,
+      "expanded_bytes": 22731402,
+      "path": "incoming/incoming_incremental/Space_Journal_Incremental_P14_P15_1.zip",
+      "sha256": "be50581575e21bb25d9f58cd19f8f978e15238ebffd12e3102e753bc4adc1d30"
+    },
+    {
+      "archive_bytes": 32736609,
+      "entries": 11,
+      "expanded_bytes": 36036353,
+      "path": "incoming/incoming_incremental/Space_Journal_Incremental_P16_P17_1.zip",
+      "sha256": "91335d6bf28a63b0bd1adbb13c8c496a317ee5dbfdf4153dfa16f0c3f5776b50"
+    }
+  ],
+  "checksum_excluded": [
+    "MANIFEST/checksums.sha256"
+  ],
+  "inventory_excluded": [
+    "MANIFEST/approval_status.md",
+    "MANIFEST/asset_inventory.csv",
+    "MANIFEST/checksums.sha256",
+    "MANIFEST/missing_materials.md",
+    "MANIFEST/revision_history.md",
+    "MASTER_UPDATES/new_decisions.md",
+    "MASTER_UPDATES/updated_requirements.md",
+    "PAGES/P08_P09/recovery_notes.md",
+    "PAGES/P10_P11/recovery_notes.md",
+    "PAGES/P12_P13/recovery_notes.md",
+    "PAGES/P14_P15/recovery_notes.md",
+    "PAGES/P16_P17/recovery_notes.md"
+  ],
+  "inventory_rows": 206,
+  "supplied_checksums": 217
+}
