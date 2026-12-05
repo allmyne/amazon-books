@@ -6,6 +6,10 @@ raster_target_ppi_at_placement: 300
 bleed_in: {top: 0.125, bottom: 0.125, outer: 0.125, inner: 0}
 essential_content_safe_from_trim_in: 0.5
 essential_content_min_combined_center_exclusion_in: 1
+safe_area_composition:
+  requirements: style_guide.md#safe-area-composition
+  additional_clearance: visually_confirmed_inside_safe_rectangle
+  verification: [composition_plan, automated_preflight, independent_visual_review]
 export: two_single_pdf_pages_per_spread
 geometry_sources: [../../../standards/amazon_kdp_checks.yaml, ../sources/assignment-02-text-retrieval.txt]
 coordinates:
@@ -21,6 +25,6 @@ page_badge:
   placement: {odd: bottom_right_outer, even: bottom_left_outer}
   whole_badge_inside_safe_area: true
   numeral_separate: true
-  numeral_workflow: hybrid_pilot_only
+  numeral_workflow: separate_when_practical
   assets: references/README.md
   exceptions: pending_owner

@@ -6,6 +6,7 @@ from .assembly import load_candidate
 from .configuration import load_profile
 from .layout import valid_pages
 from .preflight import inspect_pdf
+from .quality import recorded_quality
 from .review_artifacts import previews
 from .workspace import Sources, components, digest, field, json_bytes, path, require, write_output
 
@@ -47,6 +48,7 @@ def build(sources, spec, where, *, current_preflight=None):
     manifest, raw = load_candidate(sources, directory, verify_sources=True)
     require(spec["unit"] == manifest.get("unit"), "handoff.unit", where,
             spec["unit"], manifest.get("unit"), "BLOCKED")
+    quality = recorded_quality(sources, manifest, directory)
     status = manifest.get("validation_status")
     require(status in {"PASS", "WARNING"}, "handoff.preflight", where, status, "PASS or WARNING", "BLOCKED")
     profile = load_profile(sources, spec["config"], spec.get("book_layout"), spec.get("typography"))
@@ -65,7 +67,8 @@ def build(sources, spec, where, *, current_preflight=None):
             "all recorded PDF-derived previews", "BLOCKED")
     if current_preflight is None:
         evidence_by_page = {int(page): data for page, data in manifest["evidence"].items()}
-        current_preflight = inspect_pdf(raw, f"{directory}/candidate.pdf", profile, pages, evidence_by_page).result()["status"]
+        current_preflight = inspect_pdf(raw, f"{directory}/candidate.pdf", profile, pages,
+                                       evidence_by_page, quality=quality).result()["status"]
     require(current_preflight in {"PASS", "WARNING"}, "handoff.pdf_validation", directory,
             current_preflight, "current technical checks pass")
     require(current_preflight == status, "handoff.stale_preflight", directory,

@@ -81,3 +81,35 @@ The proposed operational default is at most two correction attempts in an autono
 ## Portability
 
 Use the same authorized repository files, exact artifact revisions, licensed fonts and compatible local engine dependencies. Check the physical checkout, run the engine environment command and synthetic tests on a different laptop, and verify hashes after moving files. The [engine guide](../tools/README.md) records its supported profiles. Avoid loading unrelated books or high-resolution art when the relevant actual preview plus source inventory provides sufficient evidence. Inspect originals when needed to resolve a visual question.
+
+## Quality modes
+
+The engine reads [the studio quality settings](production_quality.json). The draft and detailed-review PPI are downsampling caps and comparison targets. Work below them retains its existing pixel count. Compression affects review raster content only, with live text and vector controls retained in the candidate PDF. Comparison sheets use matching page proportions and display scales. They use compressed raster previews of both versions, with vector annotations and technical guides.
+
+| Mode | Default settings | Use |
+|---|---|---|
+| Draft | 120 PPI and JPEG quality 85. Comparison target 1–3 MB. | Creative development and routine revisions. |
+| Detailed review | 180 PPI and JPEG quality 93. Comparison target 3–8 MB. | Closer visual inspection if needed. |
+| Final print | Native-quality raster retained. Apply the edition and KDP minimum density and geometry. | After creative approval, with complete technical validation and independent review. |
+
+Comparison sizes are configurable targets, and native detail is recorded separately from working and embedded raster pixels. The manifest and PDF metadata identify the mode. Publishing assembly requires an explicit final-print bundle and reruns the print checks. Historical unclassified bundles remain available for visual comparison and require a verified final-print rerender for publication.
+
+In hybrid work, inventory illustration, fixed display lettering, live wording, independently rendered controls and reusable visuals. Resolve changes in the relevant layer and record visual checks for baked-in type. Preserve the original creative asset and previous candidates.
+
+## Creative review
+
+Before generation, inventory essential artwork, optional ornament, integrated display type, editable reading copy, interactive elements and reusable graphical components. Plan panels around the established safe areas, fold and space needed for child handwriting. Embedded display copy requires exact recorded text and a reading-scale visual and safety check. Use local edits for live text, layout and separate components when they achieve the requested result. If one page is accepted, keep its art and accepted wording wherever possible and test any change at the seam in the complete spread. Resolve fit by recomposing the affected elements and preserve type size, proportions and full bleed.
+
+During creative development, present a draft and its clean and technical package before investing in final print processing. Use original-versus-candidate views for recovered historical art. For a spread, present each page plus the full panorama or the paired page view when the historical continuous artwork is unavailable. Use clean candidate and technical candidate views when no matching historical artwork is available. Label any unregistered reference and use the exact PDF-derived previews, trim, safe-area rectangles, and gutter guides. Use the [local comparison command](../tools/README.md#creative-review-packages). Include a concise, candidate-specific assessment of changes and outstanding problems. Creative feedback can span multiple drafts. Record what the owner accepts and the scope of any requested revision.
+
+AI image-generation settings determine the supplied artwork. Local PDF quality settings affect only the review derivative or print placement. Record native dimensions and effective native PPI, working/resampled pixels, embedded raster density, and what remains uncertain. Increasing pixel count adds no native detail. Resolve genuine print detail during authorized print production and obtain owner authorization for any change to accepted artwork.
+
+A creative package is producer evidence. The final-print candidate still needs the exact [independent handoff](#independent-handoff), current technical checks and explicit owner approval.
+
+## Storage and housekeeping
+
+1. Save native generated and supplied artwork at its highest available source resolution. Record its canonical path, SHA-256, provenance and rights evidence before clearing any delivery copy. Verify that neither an exact manifest nor a review still needs the delivery path.
+2. Default to the studio draft profile for creative review. Generate lightweight comparison PDFs and PDF-derived previews on demand. Put reproducible working rasters, comparisons and synthetic outputs in scoped ignored build or temporary directories. Remove those temporary outputs once their purpose is complete and dependency checks pass.
+3. Preserve exact meaningful candidates, editorial and creative decisions, candidate manifests, review records, and owner approvals together. Treat every manifest-bound artifact and source path as a dependency. Record supersession and hashes when retiring a derivative and update ordinary links. Keep historical records immutable.
+4. After material updates to the tracker or briefs, refresh the dashboard and check its links. Before each Git checkpoint, verify protected assets and the regression suite, inspect tracked, untracked and ignored paths, and estimate new binary payload and Git storage growth. Track essential sources and meaningful history. Keep temporary outputs out of the checkpoint.
+5. Keep original transfer packages pending verified backups. Monitor the largest binaries and cumulative Git object growth. Reassess storage and Git LFS when repeated new artwork versions materially affect clone size or maintenance.

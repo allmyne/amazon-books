@@ -48,6 +48,7 @@ class EngineTests(unittest.TestCase):
     @staticmethod
     def render(folder, name, **options):
         rel = relative(folder)
+        options.setdefault("quality", "final-print")
         return render_candidate(f"{rel}/book.json", f"{rel}/layout.json", f"{rel}/content.json",
                                 f"{rel}/{name}", **options)
 
@@ -269,6 +270,72 @@ class EngineTests(unittest.TestCase):
         self.expect("pagination.order", lambda: valid_pages([3, 2], 24, "fixture"))
         self.expect("pagination.range", lambda: valid_pages([2, 25], 24, "fixture"))
 
+    def test_draft_default_preserves_geometry_and_live_type_and_blocks_publishing(self):
+        folder = self.inputs("draft-quality")
+        draft = self.render(folder, "candidate", quality=None)
+        self.assertEqual(draft["validation_status"], "PASS")
+        self.assertEqual(draft["production_quality"]["mode"], "draft")
+        self.assertTrue(draft["illustration"]["resampling"])
+        self.assertEqual(draft["preview_settings"]["dpi"], 120)
+        raw = (folder / "candidate/candidate.pdf").read_bytes()
+        with open_pdf(raw, "draft fixture") as document, open_pdf(self.baseline_pdf(), "print fixture") as baseline:
+            for page, print_page in zip(document, baseline):
+                self.assertEqual(page.rect, print_page.rect)
+                self.assertEqual(page.trimbox, print_page.trimbox)
+                self.assertEqual(page.get_text(), print_page.get_text())
+                self.assertEqual(page.parent.extract_image(page.get_images()[0][0])["ext"], "jpeg")
+        self.assertLess(len(raw), len(self.baseline_pdf()))
+        rel = relative(folder)
+        write_json(folder, "draft-assembly.json", dict(schema_version=1, config=f"{rel}/book.json",
+                   edition_id=draft["edition_id"], candidates=[{"directory": f"{rel}/candidate"}]))
+        spec = f"{rel}/draft-assembly.json"
+        self.assertEqual(assemble(spec, f"{rel}/draft-preview.pdf", preview=True)["status"], "PREVIEW")
+        self.expect("assembly.production_quality", lambda: assemble(spec, f"{rel}/publish.pdf",
+                                                                   preview=False), "BLOCKED")
+        self.assertFalse((folder / "publish.pdf").exists())
+
+    def test_detailed_review_keeps_low_native_pixels_and_blocks_publishing(self):
+        folder = self.inputs("detailed-quality")
+        # Set the preview grid from the actual fixture proportions, below both review targets.
+        with Image.open(self.demo / "art.png") as original:
+            width, height = original.size
+            resized_height = round(height / 3)
+            resized_width = 2 * round(width * resized_height / (2 * height))
+            original.resize((resized_width, resized_height), Image.Resampling.LANCZOS).save(folder / "art.png")
+        layout = Sources().json(f"{relative(folder)}/layout.json")
+        layout["background"]["path"] = f"{relative(folder)}/art.png"
+        write_json(folder, "layout.json", layout)
+        result = self.render(folder, "candidate", quality="detailed-review")
+        self.assertEqual(result["production_quality"]["raster_ppi"], 180)
+        self.assertFalse(result["illustration"]["resampling"])
+        self.assertEqual(result["validation_status"], "WARNING")
+        rel = relative(folder)
+        write_json(folder, "review-assembly.json", dict(schema_version=1, config=f"{rel}/book.json",
+                   edition_id=result["edition_id"], candidates=[{"directory": f"{rel}/candidate"}]))
+        self.expect("assembly.production_quality", lambda: assemble(f"{rel}/review-assembly.json",
+                    f"{rel}/publish.pdf", preview=False), "BLOCKED")
+
+    def test_tracking_is_local_to_selected_text(self):
+        def change(config, layout, content):
+            layout["styles"]["heading"]["tracking_pt"] = -1
+
+        folder = self.inputs("local-tracking", changes=change)
+        candidate = self.render(folder, "candidate", quality="draft")
+        self.assertEqual(candidate["validation_status"], "PASS")
+        raw = (folder / "candidate/candidate.pdf").read_bytes()
+        with open_pdf(raw, "tracking fixture") as changed, open_pdf(self.baseline_pdf(), "baseline") as baseline:
+            def word_width(page, word):
+                return next(end - left for left, _, end, _, text, *_ in page.get_text("words") if text == word)
+            self.assertLess(word_width(changed[0], "Synthetic"), word_width(baseline[0], "Synthetic"))
+            self.assertAlmostEqual(word_width(changed[0], "blue"), word_width(baseline[0], "blue"), places=3)
+
+    def test_final_print_rejects_art_upscaled_from_known_low_native_density(self):
+        def change(config, layout, content):
+            layout["background"]["provenance"]["native_placed_ppi"] = [117, 118]
+
+        folder = self.inputs("known-upscale", changes=change)
+        self.expect("image.native_ppi", lambda: self.render(folder, "candidate", quality="final-print"))
+
     def test_preview_assembly_and_publishing_missing_pages(self):
         assembly = f"{self.prefix}/assembly.json"
         result = assemble(assembly, f"{self.prefix}/preview.pdf", preview=True)
@@ -437,7 +504,7 @@ class EngineTests(unittest.TestCase):
             layout["folios"] = {str(physical): {"mode": "omit", "reason": "Synthetic assembly fixture"}}
             write_json(folder, f"layout-{physical}.json", layout)
             result = render_candidate(f"{prefix}/book.json", f"{prefix}/layout-{physical}.json",
-                                      f"{prefix}/content.json", f"{prefix}/page-{physical}", dpi=36)
+                                      f"{prefix}/content.json", f"{prefix}/page-{physical}", dpi=36, quality="final-print")
             self.assertEqual(result["validation_status"], "PASS")
             candidates.append({"directory": f"{prefix}/page-{physical}"})
         write_json(folder, "full.json", dict(schema_version=1, config=f"{prefix}/book.json",
@@ -645,7 +712,8 @@ class EngineTests(unittest.TestCase):
         folder = self.directory / "without-guides"
         folder.mkdir()
         could_render = render_candidate(f"{self.prefix}/book.json", f"{self.prefix}/layout.json",
-                                        f"{self.prefix}/content.json", f"{relative(folder)}/candidate")
+                                        f"{self.prefix}/content.json", f"{relative(folder)}/candidate",
+                                        quality="final-print")
         self.assertEqual(could_render["pdf_sha256"], self.baseline["pdf_sha256"])
         self.assertIn("spread-guides.png", self.baseline["artifacts"])
         self.assertNotIn("spread-guides.png", could_render["artifacts"])

@@ -1,0 +1,801 @@
+{
+  "allocated_file_bytes": 267112448,
+  "approved_historical_comparison_count": 4,
+  "approved_reproducible_count": 128,
+  "date": "2026-12-05",
+  "logical_bytes": 266741401,
+  "removed": [
+    {
+      "allocated_bytes": 8192,
+      "bytes": 6148,
+      "path": ".DS_Store",
+      "sha256": "f7919a79b617f32b1b3091e919d1ce2596daa901360b8f142d674d0bc364f162"
+    },
+    {
+      "allocated_bytes": 8192,
+      "bytes": 6148,
+      "path": "books/my_imaginary_space_travel_journal/.DS_Store",
+      "sha256": "727a3e011af5a55537a62c3804871dff4fa992df30db4ce653522574f2eeec7b"
+    },
+    {
+      "allocated_bytes": 8192,
+      "bytes": 6148,
+      "path": "books/my_imaginary_space_travel_journal/build/.DS_Store",
+      "sha256": "8097c8c29f60b156551a986c8ce0e516a52933ebe395a511d6ac5c1ae9d7d10b"
+    },
+    {
+      "allocated_bytes": 8192,
+      "bytes": 6148,
+      "path": "books/my_imaginary_space_travel_journal/build/pilot-v02/.DS_Store",
+      "sha256": "8bfffeffc4a24b47d26e62f8a9b67ab87fe676c180cbb7f1f69f7826ae725445"
+    },
+    {
+      "allocated_bytes": 8192,
+      "bytes": 6148,
+      "path": "books/my_imaginary_space_travel_journal/build/pilot-v01/.DS_Store",
+      "sha256": "b0bc9a6395004bbc7672f4b4b5ac55b3c741a14099ccb33996d1d8c9672519ec"
+    },
+    {
+      "allocated_bytes": 8192,
+      "bytes": 6148,
+      "path": "books/my_imaginary_space_travel_journal/spreads/P04_P05/reviews/.DS_Store",
+      "sha256": "216d7629f43a7b2985e774e4d007d3ed785937cf75e982f5c963480fca16136b"
+    },
+    {
+      "allocated_bytes": 2478080,
+      "bytes": 2475301,
+      "path": "generated_images/exec-c03966c8-b62a-4d4a-9c65-e06f86afc4d9.png",
+      "sha256": "b0681916c27a5983464c813f5df3f0d66dbdeda6b2962da2b9639097e81c53b8"
+    },
+    {
+      "allocated_bytes": 2449408,
+      "bytes": 2448241,
+      "path": "generated_images/exec-d58ee103-f228-4d51-9275-e4b29b7cba30.png",
+      "sha256": "44d5e4becfd755a1163aee669ba3715b2b53d3461551dc4ea979b0893b1e875b"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 222,
+      "path": "tmp/assignment-05-checkpoint-audit/assembly.json",
+      "sha256": "d5fb80d10b786e3810d647f3d3e5e3545830dac97dbee1c8724937438b3b3fbe"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 211,
+      "path": "tmp/assignment-05-checkpoint-audit/content.json",
+      "sha256": "ec5eb9d3aa9fd7345a269a0126361f00e88d7405838ea41910f7e9841c975778"
+    },
+    {
+      "allocated_bytes": 57344,
+      "bytes": 53717,
+      "path": "tmp/assignment-05-checkpoint-audit/preview.pdf",
+      "sha256": "b770408fbb7eb1e62a0d96e0d01f4315138fcc10fdfcc526ad5b9463e4154320"
+    },
+    {
+      "allocated_bytes": 8192,
+      "bytes": 5954,
+      "path": "tmp/assignment-05-checkpoint-audit/font-license.txt",
+      "sha256": "3361d054759a2fc686a2c058be82deaf9c2e6fe549be9004d7935a6c1736315d"
+    },
+    {
+      "allocated_bytes": 69632,
+      "bytes": 65932,
+      "path": "tmp/assignment-05-checkpoint-audit/vera.ttf",
+      "sha256": "c4c45690b345435b2cba52ecabe275f05e49b389b39fe68ad03afbb551288d3d"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 404,
+      "path": "tmp/assignment-05-checkpoint-audit/book.json",
+      "sha256": "474c208f1c45242bf43055e5291de314b4ce52a79e934b9822c8786e1fbad8d4"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 496,
+      "path": "tmp/assignment-05-checkpoint-audit/publish-rejection.json",
+      "sha256": "b8cea37bb90464a7cb25147f5abe0b043132911071ebd8906881e694926c3710"
+    },
+    {
+      "allocated_bytes": 20480,
+      "bytes": 20127,
+      "path": "tmp/assignment-05-checkpoint-audit/pdf-only-cli.json",
+      "sha256": "14afa62f03e8ddaa4daa3e496a8ac8df4a7bcb05706741cd0c8c4b23358ae057"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 3348,
+      "path": "tmp/assignment-05-checkpoint-audit/layout.json",
+      "sha256": "82a321d85d0c1cd8e39c1a54ec74730e6b70021cef140aa293b282477b98ccab"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 1278,
+      "path": "tmp/assignment-05-checkpoint-audit/star.png",
+      "sha256": "4c802e49316a2211fa96d336269c655ae3c30d70129e9abea1435ee1683bfe84"
+    },
+    {
+      "allocated_bytes": 40960,
+      "bytes": 37358,
+      "path": "tmp/assignment-05-checkpoint-audit/art.png",
+      "sha256": "75eacc43450f172bdd1ca6103b3be038347039ceb0491b7fb43ac5466f490464"
+    },
+    {
+      "allocated_bytes": 32768,
+      "bytes": 31259,
+      "path": "tmp/assignment-05-checkpoint-audit/validation-cli.json",
+      "sha256": "d82672476614c6acce7cf7d3d51fc4647c5415fabc07c1dc9303cf5a713d8eae"
+    },
+    {
+      "allocated_bytes": 40960,
+      "bytes": 38638,
+      "path": "tmp/assignment-05-checkpoint-audit/candidate/spread.png",
+      "sha256": "7ccedd24386aea112a6a786b14c3a22017a1af42482b856cd86e3579869d69d1"
+    },
+    {
+      "allocated_bytes": 32768,
+      "bytes": 30022,
+      "path": "tmp/assignment-05-checkpoint-audit/candidate/page-002-guides.png",
+      "sha256": "7d6ee96238d1ffe7ede784d5a7ce051f3aae2671ff96445c0ed05fd0459475fb"
+    },
+    {
+      "allocated_bytes": 32768,
+      "bytes": 28693,
+      "path": "tmp/assignment-05-checkpoint-audit/candidate/page-002.png",
+      "sha256": "d4331bf8f0e151f92dfd0495cfd6caee8f4b2367c5e6e969d9c159ebb65b529e"
+    },
+    {
+      "allocated_bytes": 16384,
+      "bytes": 12649,
+      "path": "tmp/assignment-05-checkpoint-audit/candidate/page-003.png",
+      "sha256": "5ac664c34a5f6f3fca9d10e1793a298a0d257c6dc5dc1a6699aa0e1048eecf48"
+    },
+    {
+      "allocated_bytes": 45056,
+      "bytes": 41134,
+      "path": "tmp/assignment-05-checkpoint-audit/candidate/spread-guides.png",
+      "sha256": "6ae65579934191f2e965b30c5fcdb52ca9b790381dd1793a83ada72227bdea61"
+    },
+    {
+      "allocated_bytes": 57344,
+      "bytes": 53344,
+      "path": "tmp/assignment-05-checkpoint-audit/candidate/candidate.pdf",
+      "sha256": "20c3e3ed4e8ca2fd8d326497add2acb5bd95f8bd538944b10404f657746ba0c1"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 315,
+      "path": "tmp/assignment-05-checkpoint-audit/candidate/preflight.txt",
+      "sha256": "8034fd857f8377825c79edbe69e23ef03ed6ced5c081c72ba831083d3984cbfb"
+    },
+    {
+      "allocated_bytes": 16384,
+      "bytes": 13657,
+      "path": "tmp/assignment-05-checkpoint-audit/candidate/manifest.json",
+      "sha256": "543f9356021516c71be4e35cb500a3583eb4e9a5eb004baf9fbeb5c214a1d7d6"
+    },
+    {
+      "allocated_bytes": 16384,
+      "bytes": 13669,
+      "path": "tmp/assignment-05-checkpoint-audit/candidate/page-003-guides.png",
+      "sha256": "da94e22b59f89abec26e5383793f82caab048d128d781b243e8c66a883f1cd82"
+    },
+    {
+      "allocated_bytes": 28672,
+      "bytes": 27074,
+      "path": "tmp/assignment-05-checkpoint-audit/candidate/preflight.json",
+      "sha256": "ff40f58701ff604bdf56e9fa09d6a9b2303e4824a8d257520d44572943e1aafc"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 504,
+      "path": "tmp/assignment-05-checkpoint-audit/pdf-only-report/preflight.txt",
+      "sha256": "f5331dde419aa09654a773d3cc983546edceaea50c0f9f810e32c523ea80e79b"
+    },
+    {
+      "allocated_bytes": 20480,
+      "bytes": 20127,
+      "path": "tmp/assignment-05-checkpoint-audit/pdf-only-report/preflight.json",
+      "sha256": "14afa62f03e8ddaa4daa3e496a8ac8df4a7bcb05706741cd0c8c4b23358ae057"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 315,
+      "path": "tmp/assignment-05-checkpoint-audit/recheck/preflight.txt",
+      "sha256": "8034fd857f8377825c79edbe69e23ef03ed6ced5c081c72ba831083d3984cbfb"
+    },
+    {
+      "allocated_bytes": 32768,
+      "bytes": 31259,
+      "path": "tmp/assignment-05-checkpoint-audit/recheck/preflight.json",
+      "sha256": "d82672476614c6acce7cf7d3d51fc4647c5415fabc07c1dc9303cf5a713d8eae"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 198,
+      "path": "tmp/assignment-05-demo/assembly.json",
+      "sha256": "709e33946babf91b3c58412989d4987930543c64008820954d018fd9b0fb768e"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 211,
+      "path": "tmp/assignment-05-demo/content.json",
+      "sha256": "ec5eb9d3aa9fd7345a269a0126361f00e88d7405838ea41910f7e9841c975778"
+    },
+    {
+      "allocated_bytes": 8192,
+      "bytes": 5954,
+      "path": "tmp/assignment-05-demo/font-license.txt",
+      "sha256": "3361d054759a2fc686a2c058be82deaf9c2e6fe549be9004d7935a6c1736315d"
+    },
+    {
+      "allocated_bytes": 69632,
+      "bytes": 65932,
+      "path": "tmp/assignment-05-demo/vera.ttf",
+      "sha256": "c4c45690b345435b2cba52ecabe275f05e49b389b39fe68ad03afbb551288d3d"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 404,
+      "path": "tmp/assignment-05-demo/book.json",
+      "sha256": "474c208f1c45242bf43055e5291de314b4ce52a79e934b9822c8786e1fbad8d4"
+    },
+    {
+      "allocated_bytes": 57344,
+      "bytes": 53878,
+      "path": "tmp/assignment-05-demo/assembled-preview.pdf",
+      "sha256": "95cf92bf572ebe7b1e51552d8ac15e92a6750e329d127a1990825342529aca7a"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 3300,
+      "path": "tmp/assignment-05-demo/layout.json",
+      "sha256": "8e4a390d350d5edc8141f115bea6b54480c2f065ef909e33e4269d35d0f7c36f"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 1278,
+      "path": "tmp/assignment-05-demo/star.png",
+      "sha256": "4c802e49316a2211fa96d336269c655ae3c30d70129e9abea1435ee1683bfe84"
+    },
+    {
+      "allocated_bytes": 40960,
+      "bytes": 37358,
+      "path": "tmp/assignment-05-demo/art.png",
+      "sha256": "75eacc43450f172bdd1ca6103b3be038347039ceb0491b7fb43ac5466f490464"
+    },
+    {
+      "allocated_bytes": 40960,
+      "bytes": 38638,
+      "path": "tmp/assignment-05-demo/candidate/spread.png",
+      "sha256": "7ccedd24386aea112a6a786b14c3a22017a1af42482b856cd86e3579869d69d1"
+    },
+    {
+      "allocated_bytes": 32768,
+      "bytes": 30022,
+      "path": "tmp/assignment-05-demo/candidate/page-002-guides.png",
+      "sha256": "7d6ee96238d1ffe7ede784d5a7ce051f3aae2671ff96445c0ed05fd0459475fb"
+    },
+    {
+      "allocated_bytes": 32768,
+      "bytes": 28693,
+      "path": "tmp/assignment-05-demo/candidate/page-002.png",
+      "sha256": "d4331bf8f0e151f92dfd0495cfd6caee8f4b2367c5e6e969d9c159ebb65b529e"
+    },
+    {
+      "allocated_bytes": 16384,
+      "bytes": 12649,
+      "path": "tmp/assignment-05-demo/candidate/page-003.png",
+      "sha256": "5ac664c34a5f6f3fca9d10e1793a298a0d257c6dc5dc1a6699aa0e1048eecf48"
+    },
+    {
+      "allocated_bytes": 45056,
+      "bytes": 41134,
+      "path": "tmp/assignment-05-demo/candidate/spread-guides.png",
+      "sha256": "6ae65579934191f2e965b30c5fcdb52ca9b790381dd1793a83ada72227bdea61"
+    },
+    {
+      "allocated_bytes": 57344,
+      "bytes": 53508,
+      "path": "tmp/assignment-05-demo/candidate/candidate.pdf",
+      "sha256": "248df2e9b6995fd200d16e162a12daed8a9db01043489482d31c4390dda57947"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 314,
+      "path": "tmp/assignment-05-demo/candidate/preflight.txt",
+      "sha256": "41cde07c2f84f15dd1d380ca2adf89cd9b2c008c35c0413e035ff1cd94bde551"
+    },
+    {
+      "allocated_bytes": 12288,
+      "bytes": 12279,
+      "path": "tmp/assignment-05-demo/candidate/manifest.json",
+      "sha256": "e1b42bddf44cf26c966f3e7a2cc67a00c1f3c351b7a3002c94fd227fff64be93"
+    },
+    {
+      "allocated_bytes": 16384,
+      "bytes": 13669,
+      "path": "tmp/assignment-05-demo/candidate/page-003-guides.png",
+      "sha256": "da94e22b59f89abec26e5383793f82caab048d128d781b243e8c66a883f1cd82"
+    },
+    {
+      "allocated_bytes": 24576,
+      "bytes": 24168,
+      "path": "tmp/assignment-05-demo/candidate/preflight.json",
+      "sha256": "7436d11c20f81fda54a8ddaef5fedd1f060afcf0f7f2d1c9210f8a7ea30fcffa"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 206,
+      "path": "tmp/assignment-05-verified/assembly.json",
+      "sha256": "9f759f1b268ecb9cfb2561c5371783479b85090f6378a688e2fbf3d6d9e97204"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 211,
+      "path": "tmp/assignment-05-verified/content.json",
+      "sha256": "ec5eb9d3aa9fd7345a269a0126361f00e88d7405838ea41910f7e9841c975778"
+    },
+    {
+      "allocated_bytes": 8192,
+      "bytes": 5954,
+      "path": "tmp/assignment-05-verified/font-license.txt",
+      "sha256": "3361d054759a2fc686a2c058be82deaf9c2e6fe549be9004d7935a6c1736315d"
+    },
+    {
+      "allocated_bytes": 69632,
+      "bytes": 65932,
+      "path": "tmp/assignment-05-verified/vera.ttf",
+      "sha256": "c4c45690b345435b2cba52ecabe275f05e49b389b39fe68ad03afbb551288d3d"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 404,
+      "path": "tmp/assignment-05-verified/book.json",
+      "sha256": "474c208f1c45242bf43055e5291de314b4ce52a79e934b9822c8786e1fbad8d4"
+    },
+    {
+      "allocated_bytes": 57344,
+      "bytes": 53717,
+      "path": "tmp/assignment-05-verified/assembled-preview.pdf",
+      "sha256": "b770408fbb7eb1e62a0d96e0d01f4315138fcc10fdfcc526ad5b9463e4154320"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 488,
+      "path": "tmp/assignment-05-verified/publish-rejection.json",
+      "sha256": "77b84051c371af06e4c84bdb4c19f238a1f7181c7dc7bb0d1854c6cdbd767ab9"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 3316,
+      "path": "tmp/assignment-05-verified/layout.json",
+      "sha256": "23ffb531972cd9a439c5209833b3f9ce31a9c53fbfafee37b08ddf6740cdaf1f"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 210,
+      "path": "tmp/assignment-05-verified/changed-content.json",
+      "sha256": "0daf015721465ad77d68e692d4e848ccde3494ab9fe528f9fd9809ad55e2f28f"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 1278,
+      "path": "tmp/assignment-05-verified/star.png",
+      "sha256": "4c802e49316a2211fa96d336269c655ae3c30d70129e9abea1435ee1683bfe84"
+    },
+    {
+      "allocated_bytes": 40960,
+      "bytes": 37358,
+      "path": "tmp/assignment-05-verified/art.png",
+      "sha256": "75eacc43450f172bdd1ca6103b3be038347039ceb0491b7fb43ac5466f490464"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 673,
+      "path": "tmp/assignment-05-verified/hybrid-comparison.json",
+      "sha256": "0176f476441baa33ef256a6437173d4ec9213e0868d0ce23fba54f909d3dc838"
+    },
+    {
+      "allocated_bytes": 32768,
+      "bytes": 30459,
+      "path": "tmp/assignment-05-verified/validation-cli.json",
+      "sha256": "63d913b6dbdb62cbdf693d97002365db5e7417f1ba42e0cdb7f3e76e0265de92"
+    },
+    {
+      "allocated_bytes": 40960,
+      "bytes": 38638,
+      "path": "tmp/assignment-05-verified/candidate/spread.png",
+      "sha256": "7ccedd24386aea112a6a786b14c3a22017a1af42482b856cd86e3579869d69d1"
+    },
+    {
+      "allocated_bytes": 32768,
+      "bytes": 30022,
+      "path": "tmp/assignment-05-verified/candidate/page-002-guides.png",
+      "sha256": "7d6ee96238d1ffe7ede784d5a7ce051f3aae2671ff96445c0ed05fd0459475fb"
+    },
+    {
+      "allocated_bytes": 32768,
+      "bytes": 28693,
+      "path": "tmp/assignment-05-verified/candidate/page-002.png",
+      "sha256": "d4331bf8f0e151f92dfd0495cfd6caee8f4b2367c5e6e969d9c159ebb65b529e"
+    },
+    {
+      "allocated_bytes": 16384,
+      "bytes": 12649,
+      "path": "tmp/assignment-05-verified/candidate/page-003.png",
+      "sha256": "5ac664c34a5f6f3fca9d10e1793a298a0d257c6dc5dc1a6699aa0e1048eecf48"
+    },
+    {
+      "allocated_bytes": 45056,
+      "bytes": 41134,
+      "path": "tmp/assignment-05-verified/candidate/spread-guides.png",
+      "sha256": "6ae65579934191f2e965b30c5fcdb52ca9b790381dd1793a83ada72227bdea61"
+    },
+    {
+      "allocated_bytes": 57344,
+      "bytes": 53344,
+      "path": "tmp/assignment-05-verified/candidate/candidate.pdf",
+      "sha256": "20c3e3ed4e8ca2fd8d326497add2acb5bd95f8bd538944b10404f657746ba0c1"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 315,
+      "path": "tmp/assignment-05-verified/candidate/preflight.txt",
+      "sha256": "8034fd857f8377825c79edbe69e23ef03ed6ced5c081c72ba831083d3984cbfb"
+    },
+    {
+      "allocated_bytes": 16384,
+      "bytes": 13521,
+      "path": "tmp/assignment-05-verified/candidate/manifest.json",
+      "sha256": "f752f5bf08c02cc9d426d24a9b30834c95073cb14eec43aefb390258bd73ccb9"
+    },
+    {
+      "allocated_bytes": 16384,
+      "bytes": 13669,
+      "path": "tmp/assignment-05-verified/candidate/page-003-guides.png",
+      "sha256": "da94e22b59f89abec26e5383793f82caab048d128d781b243e8c66a883f1cd82"
+    },
+    {
+      "allocated_bytes": 28672,
+      "bytes": 27018,
+      "path": "tmp/assignment-05-verified/candidate/preflight.json",
+      "sha256": "4f34782b6a01b9f6c3bd117f433dedf7c5d430e500c25e8e54f0c6e15a514b46"
+    },
+    {
+      "allocated_bytes": 40960,
+      "bytes": 38513,
+      "path": "tmp/assignment-05-verified/changed-candidate/spread.png",
+      "sha256": "d54a7f23e95c8447b3be643649483cdd887d62cb65c8e59e8f1f1f01b4f0d71d"
+    },
+    {
+      "allocated_bytes": 32768,
+      "bytes": 29888,
+      "path": "tmp/assignment-05-verified/changed-candidate/page-002-guides.png",
+      "sha256": "23450c935c3d8bba41d8613826827bb5d3482259e982122e6fbe397432491997"
+    },
+    {
+      "allocated_bytes": 28672,
+      "bytes": 28565,
+      "path": "tmp/assignment-05-verified/changed-candidate/page-002.png",
+      "sha256": "99811b51d4eb5131ecc0a5e7696ab5bc1d25ff291695d07275adea8a506c9bba"
+    },
+    {
+      "allocated_bytes": 16384,
+      "bytes": 12649,
+      "path": "tmp/assignment-05-verified/changed-candidate/page-003.png",
+      "sha256": "5ac664c34a5f6f3fca9d10e1793a298a0d257c6dc5dc1a6699aa0e1048eecf48"
+    },
+    {
+      "allocated_bytes": 45056,
+      "bytes": 41009,
+      "path": "tmp/assignment-05-verified/changed-candidate/spread-guides.png",
+      "sha256": "932a7c2863fff9dee1e2b8abf452d71b35a4677afd4b707b23e3ee3061d9126f"
+    },
+    {
+      "allocated_bytes": 57344,
+      "bytes": 53343,
+      "path": "tmp/assignment-05-verified/changed-candidate/candidate.pdf",
+      "sha256": "099b1b9a91fa33e6ab7f1c268a9ccd478e9201b97182430838cb86f9f193d1ce"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 315,
+      "path": "tmp/assignment-05-verified/changed-candidate/preflight.txt",
+      "sha256": "8034fd857f8377825c79edbe69e23ef03ed6ced5c081c72ba831083d3984cbfb"
+    },
+    {
+      "allocated_bytes": 16384,
+      "bytes": 13528,
+      "path": "tmp/assignment-05-verified/changed-candidate/manifest.json",
+      "sha256": "535b9643a24e88df4b424dfdce16428888cf781fe46fa483c814616acdc38a5b"
+    },
+    {
+      "allocated_bytes": 16384,
+      "bytes": 13669,
+      "path": "tmp/assignment-05-verified/changed-candidate/page-003-guides.png",
+      "sha256": "da94e22b59f89abec26e5383793f82caab048d128d781b243e8c66a883f1cd82"
+    },
+    {
+      "allocated_bytes": 28672,
+      "bytes": 27014,
+      "path": "tmp/assignment-05-verified/changed-candidate/preflight.json",
+      "sha256": "b15228bf73a50ec9541b66a53adda1c03344b8af7fe0e999cf16d952c32ef3ae"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 315,
+      "path": "tmp/assignment-05-verified/recheck/preflight.txt",
+      "sha256": "8034fd857f8377825c79edbe69e23ef03ed6ced5c081c72ba831083d3984cbfb"
+    },
+    {
+      "allocated_bytes": 32768,
+      "bytes": 30459,
+      "path": "tmp/assignment-05-verified/recheck/preflight.json",
+      "sha256": "63d913b6dbdb62cbdf693d97002365db5e7417f1ba42e0cdb7f3e76e0265de92"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 188,
+      "path": "tmp/assignment-05/assembly.json",
+      "sha256": "2f20b74a24b0d0a6cf098a7402867d7d2ed57493cdc8943561a307b6eb5388cd"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 211,
+      "path": "tmp/assignment-05/content.json",
+      "sha256": "ec5eb9d3aa9fd7345a269a0126361f00e88d7405838ea41910f7e9841c975778"
+    },
+    {
+      "allocated_bytes": 8192,
+      "bytes": 5954,
+      "path": "tmp/assignment-05/font-license.txt",
+      "sha256": "3361d054759a2fc686a2c058be82deaf9c2e6fe549be9004d7935a6c1736315d"
+    },
+    {
+      "allocated_bytes": 69632,
+      "bytes": 65932,
+      "path": "tmp/assignment-05/vera.ttf",
+      "sha256": "c4c45690b345435b2cba52ecabe275f05e49b389b39fe68ad03afbb551288d3d"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 404,
+      "path": "tmp/assignment-05/book.json",
+      "sha256": "474c208f1c45242bf43055e5291de314b4ce52a79e934b9822c8786e1fbad8d4"
+    },
+    {
+      "allocated_bytes": 57344,
+      "bytes": 53878,
+      "path": "tmp/assignment-05/assembled-preview.pdf",
+      "sha256": "95cf92bf572ebe7b1e51552d8ac15e92a6750e329d127a1990825342529aca7a"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 3280,
+      "path": "tmp/assignment-05/layout.json",
+      "sha256": "c8ea25339d641fbc70013eb6a8a9881bbafa55ea4b98b069099aeb43aea5abd7"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 210,
+      "path": "tmp/assignment-05/changed-content.json",
+      "sha256": "0daf015721465ad77d68e692d4e848ccde3494ab9fe528f9fd9809ad55e2f28f"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 1278,
+      "path": "tmp/assignment-05/star.png",
+      "sha256": "4c802e49316a2211fa96d336269c655ae3c30d70129e9abea1435ee1683bfe84"
+    },
+    {
+      "allocated_bytes": 40960,
+      "bytes": 37358,
+      "path": "tmp/assignment-05/art.png",
+      "sha256": "75eacc43450f172bdd1ca6103b3be038347039ceb0491b7fb43ac5466f490464"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 633,
+      "path": "tmp/assignment-05/hybrid-comparison.json",
+      "sha256": "638215201e9e8e0883bdf9aa24c3c33d0620433304449f25964528a082d02633"
+    },
+    {
+      "allocated_bytes": 28672,
+      "bytes": 26663,
+      "path": "tmp/assignment-05/validation-cli.json",
+      "sha256": "a6e23feff035622997836efba57dd571f93cb8dbd8ae68ace730a92e67eec2d9"
+    },
+    {
+      "allocated_bytes": 40960,
+      "bytes": 38638,
+      "path": "tmp/assignment-05/candidate/spread.png",
+      "sha256": "7ccedd24386aea112a6a786b14c3a22017a1af42482b856cd86e3579869d69d1"
+    },
+    {
+      "allocated_bytes": 32768,
+      "bytes": 30022,
+      "path": "tmp/assignment-05/candidate/page-002-guides.png",
+      "sha256": "7d6ee96238d1ffe7ede784d5a7ce051f3aae2671ff96445c0ed05fd0459475fb"
+    },
+    {
+      "allocated_bytes": 32768,
+      "bytes": 28693,
+      "path": "tmp/assignment-05/candidate/page-002.png",
+      "sha256": "d4331bf8f0e151f92dfd0495cfd6caee8f4b2367c5e6e969d9c159ebb65b529e"
+    },
+    {
+      "allocated_bytes": 16384,
+      "bytes": 12649,
+      "path": "tmp/assignment-05/candidate/page-003.png",
+      "sha256": "5ac664c34a5f6f3fca9d10e1793a298a0d257c6dc5dc1a6699aa0e1048eecf48"
+    },
+    {
+      "allocated_bytes": 45056,
+      "bytes": 41134,
+      "path": "tmp/assignment-05/candidate/spread-guides.png",
+      "sha256": "6ae65579934191f2e965b30c5fcdb52ca9b790381dd1793a83ada72227bdea61"
+    },
+    {
+      "allocated_bytes": 57344,
+      "bytes": 53516,
+      "path": "tmp/assignment-05/candidate/candidate.pdf",
+      "sha256": "b36dcd7699500f2ad5387dfec68a9fc642bda36c785fc358425c33e35e5664fa"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 314,
+      "path": "tmp/assignment-05/candidate/preflight.txt",
+      "sha256": "41cde07c2f84f15dd1d380ca2adf89cd9b2c008c35c0413e035ff1cd94bde551"
+    },
+    {
+      "allocated_bytes": 12288,
+      "bytes": 12194,
+      "path": "tmp/assignment-05/candidate/manifest.json",
+      "sha256": "81cb258f90e3e02373b34707b6f50dfd36c4c7480b363aa686739bbcefdd486d"
+    },
+    {
+      "allocated_bytes": 16384,
+      "bytes": 13669,
+      "path": "tmp/assignment-05/candidate/page-003-guides.png",
+      "sha256": "da94e22b59f89abec26e5383793f82caab048d128d781b243e8c66a883f1cd82"
+    },
+    {
+      "allocated_bytes": 24576,
+      "bytes": 24171,
+      "path": "tmp/assignment-05/candidate/preflight.json",
+      "sha256": "b27c900fed89910f3842b60240d53f0ef89a1f84b50a857ffe81c1936e5210ff"
+    },
+    {
+      "allocated_bytes": 40960,
+      "bytes": 38513,
+      "path": "tmp/assignment-05/changed-candidate/spread.png",
+      "sha256": "d54a7f23e95c8447b3be643649483cdd887d62cb65c8e59e8f1f1f01b4f0d71d"
+    },
+    {
+      "allocated_bytes": 32768,
+      "bytes": 29888,
+      "path": "tmp/assignment-05/changed-candidate/page-002-guides.png",
+      "sha256": "23450c935c3d8bba41d8613826827bb5d3482259e982122e6fbe397432491997"
+    },
+    {
+      "allocated_bytes": 28672,
+      "bytes": 28565,
+      "path": "tmp/assignment-05/changed-candidate/page-002.png",
+      "sha256": "99811b51d4eb5131ecc0a5e7696ab5bc1d25ff291695d07275adea8a506c9bba"
+    },
+    {
+      "allocated_bytes": 16384,
+      "bytes": 12649,
+      "path": "tmp/assignment-05/changed-candidate/page-003.png",
+      "sha256": "5ac664c34a5f6f3fca9d10e1793a298a0d257c6dc5dc1a6699aa0e1048eecf48"
+    },
+    {
+      "allocated_bytes": 45056,
+      "bytes": 41009,
+      "path": "tmp/assignment-05/changed-candidate/spread-guides.png",
+      "sha256": "932a7c2863fff9dee1e2b8abf452d71b35a4677afd4b707b23e3ee3061d9126f"
+    },
+    {
+      "allocated_bytes": 57344,
+      "bytes": 53515,
+      "path": "tmp/assignment-05/changed-candidate/candidate.pdf",
+      "sha256": "9e8385859bd34de2a6be8cae997a849edf3d6a17261f12692b8263e905aa2e2c"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 314,
+      "path": "tmp/assignment-05/changed-candidate/preflight.txt",
+      "sha256": "41cde07c2f84f15dd1d380ca2adf89cd9b2c008c35c0413e035ff1cd94bde551"
+    },
+    {
+      "allocated_bytes": 12288,
+      "bytes": 12201,
+      "path": "tmp/assignment-05/changed-candidate/manifest.json",
+      "sha256": "011da13d6c537689130a192c5293095a1c0da6c271f80e7ba95067d8ec900d45"
+    },
+    {
+      "allocated_bytes": 16384,
+      "bytes": 13669,
+      "path": "tmp/assignment-05/changed-candidate/page-003-guides.png",
+      "sha256": "da94e22b59f89abec26e5383793f82caab048d128d781b243e8c66a883f1cd82"
+    },
+    {
+      "allocated_bytes": 24576,
+      "bytes": 24167,
+      "path": "tmp/assignment-05/changed-candidate/preflight.json",
+      "sha256": "1d1eea30c7c42fcbc8cd589d6f255faa7eb86fe6a9773e4cf8f6b021ccd6b74c"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 314,
+      "path": "tmp/assignment-05/recheck/preflight.txt",
+      "sha256": "41cde07c2f84f15dd1d380ca2adf89cd9b2c008c35c0413e035ff1cd94bde551"
+    },
+    {
+      "allocated_bytes": 28672,
+      "bytes": 26663,
+      "path": "tmp/assignment-05/recheck/preflight.json",
+      "sha256": "a6e23feff035622997836efba57dd571f93cb8dbd8ae68ace730a92e67eec2d9"
+    },
+    {
+      "allocated_bytes": 151552,
+      "bytes": 150801,
+      "path": "tmp/assignment-09-pilot-verification.jpg",
+      "sha256": "413468480c1f537a0c247f80f7157cd70eea9b913098e3ec5d9d9c04f19bdb7b"
+    },
+    {
+      "allocated_bytes": 8192,
+      "bytes": 6353,
+      "path": "tmp/assignments-09-10-regression.log",
+      "sha256": "8113baaf04f6b69ba7631a0fc23e3a6d1c6695371d03fbac63f71cdce5ed69e1"
+    },
+    {
+      "allocated_bytes": 2252800,
+      "bytes": 2249172,
+      "path": "tmp/assignment-09-pilot-comparison/original-vs-regenerated-clean.pdf",
+      "sha256": "559202b1cf2a4f040c96229f161ab82ca3acc317e9c6b85c1fe19952beece5c7"
+    },
+    {
+      "allocated_bytes": 2252800,
+      "bytes": 2250175,
+      "path": "tmp/assignment-09-pilot-comparison/original-vs-regenerated-technical.pdf",
+      "sha256": "f7f2e61a1fbc6affd9be0ce23004c8c403ff1205f57f5905771ee990f99cb090"
+    },
+    {
+      "allocated_bytes": 4096,
+      "bytes": 1105,
+      "path": "tmp/assignment-09-pilot-comparison/sizes.json",
+      "sha256": "8d5f9af7593aba7b5a7ceb574f75b0d29d13a862e98320906c2f2b461c6b5b5a"
+    },
+    {
+      "allocated_bytes": 4349952,
+      "bytes": 4348741,
+      "path": "tmp/owner-pdf-delivery.cym7i2Oz/owner-decision-package.pdf",
+      "sha256": "dc45865f0e57c848bd91018741e31b5432ffcf14e65bb691a5bf89af0b25efc0"
+    },
+    {
+      "allocated_bytes": 62869504,
+      "bytes": 62867309,
+      "path": "books/my_imaginary_space_travel_journal/build/pilot-v02/comparisons/original-vs-regenerated-clean.pdf",
+      "sha256": "f2d4573f2dcc0132ef8690675d8c0037ff000f0dc53c0013cfeb5ab6423a64a9"
+    },
+    {
+      "allocated_bytes": 62869504,
+      "bytes": 62868320,
+      "path": "books/my_imaginary_space_travel_journal/build/pilot-v02/comparisons/original-vs-regenerated-technical.pdf",
+      "sha256": "d5bd67e8e61d4dd63405f23c59549fde8dd5d700391f30a538cb9f467fe26a4c"
+    },
+    {
+      "allocated_bytes": 62304256,
+      "bytes": 62300879,
+      "path": "books/my_imaginary_space_travel_journal/build/pilot-v01/comparisons/original-vs-regenerated-clean.pdf",
+      "sha256": "95e76fad43dd45887505be6e6e7b4dcdf930b5377ff443f76cdcbd9fb4344e33"
+    },
+    {
+      "allocated_bytes": 62304256,
+      "bytes": 62301891,
+      "path": "books/my_imaginary_space_travel_journal/build/pilot-v01/comparisons/original-vs-regenerated-technical.pdf",
+      "sha256": "605941d3c34c62f464d8b830d44d34eba1cb88a6ad846c7602b4a793cfe41241"
+    }
+  ]
+}

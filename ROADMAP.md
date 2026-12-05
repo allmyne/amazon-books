@@ -8,19 +8,20 @@
 | Reusable production engine | Implemented, tested and checkpoint-audited with synthetic fixtures | [Engine and commands](tools/README.md), [Assignment 05 handover](books/my_imaginary_space_travel_journal/assignment_05_handover.md), exact geometry, editable typography, candidate provenance, technical preflight and assembly gates. |
 | Reusable production and review workflows | Implemented and exercised with a fresh reviewer on synthetic evidence | [Workflow guide](standards/production_workflow.md), [platform findings](standards/production_workflow_capabilities.md) and [Assignment 06 handover](books/my_imaginary_space_travel_journal/assignment_06_handover.md). |
 
-## Remaining assignments
+## Setup milestones and upcoming production
 
 | Assignment | Milestone | Outcome |
 |---|---|---|
-| 07 | Detailed pilot preparation and creative decisions | Resolve and record the [pages 4–5 decisions](books/my_imaginary_space_travel_journal/spreads/P04_P05/pilot.md#assignment-07-entry-checklist). Prepare the exact production brief, references, artwork route and review plan. |
-| 08 | Produce and independently review the real pages 4–5 pilot | Produce the pilot candidate, run preflight, complete independent review and record the owner's decision on the exact candidate. |
-| 09 | Refine the production system based on pilot results | Apply the lessons from the real artwork, typography, output, handoff and review. Verify the revised workflow. |
-| 10 | Prepare complete production briefs and startup prompts | Prepare a complete brief and startup prompt for each of the 23 production units. This is the final setup milestone. |
+| 07 | Detailed pilot preparation and creative decisions | [Visual owner decision package](books/my_imaginary_space_travel_journal/spreads/P04_P05/reviews/assignment-07/owner-decision-package.pdf) and [production brief](books/my_imaginary_space_travel_journal/spreads/P04_P05/reviews/assignment-07/production-brief.md) prepared and reviewed. Safe-area composition approved. Pilot editorial, provisional type, composition and generation authorized by the owner. |
+| 08 | Produce and independently review the real pages 4–5 pilot | Revision 03 is preserved as an unapproved draft. Owner creative feedback is deferred to the unit session. Revisions 01–02 remain retained. [Handover](books/my_imaginary_space_travel_journal/spreads/P04_P05/versions/v03/handover.md) |
+| 09 | Refine the production system based on pilot results | Setup complete. Verified reusable [creative review packages](tools/README.md#creative-review-packages), quality modes and publishing gates. Genuine print-native resolution remains a production task. |
+| 10 | Prepare complete production briefs and startup prompts | Final setup complete. The [dashboard](books/my_imaginary_space_travel_journal/production-dashboard.html) indexes all 23 briefs and startup prompts covering 42 pages. See the [handover](books/my_imaginary_space_travel_journal/assignment_09_10_handover.md). |
+| Final housekeeping | Completed and verified | [Cleanup and owner handover](books/my_imaginary_space_travel_journal/final_housekeeping_handover.md). Git checkpoint awaits the owner. |
 | 11 | Full book production | Run individual production and independent review sessions for the units, resolve findings and record owner approvals against the exact candidates. |
 | 12 | Final book review, cover production and KDP publishing package | Review the assembled book, produce and review the cover, validate the package in KDP Previewer and proof as applicable, and obtain owner release authorization. |
 
 ## Outstanding decisions
 
-- Resolve the [pilot decisions](books/my_imaginary_space_travel_journal/spreads/P04_P05/pilot.md#assignment-07-entry-checklist), including copy, interaction scope, licensed font, panel geometry and artwork provenance. Arrange an authorized independent reviewer and verify the actual handoff before review.
+- Capture owner feedback on the [revision 03 draft](books/my_imaginary_space_travel_journal/spreads/P04_P05/versions/v03/handover.md). Resolve print artwork resolution and confirm the independent reviewer and exact handoff before review.
 - Keep the raw source packages separately backed up under the approved ordinary Git storage strategy. Reassess storage as production artwork and revision history accumulate. Evaluate editable production formats and the final review package after testing.
 - Confirm KDP marketplace and publication metadata at release and continue editorial review and fact-checking as each affected unit enters production.

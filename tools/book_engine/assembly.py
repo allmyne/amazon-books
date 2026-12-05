@@ -8,10 +8,11 @@ import pymupdf as pdf
 from .configuration import load_profile
 from .layout import valid_pages
 from .preflight import inspect_pdf, open_pdf
+from .quality import recorded_quality
 from .workspace import Sources, digest, field, json_bytes, path, require, write_output
 
 
-def load_candidate(sources, directory, *, verify_sources=False):
+def load_manifest(sources, directory):
     path(directory, kind="dir")
     where = f"{directory}/manifest.json"
     manifest = sources.json(where)
@@ -24,15 +25,38 @@ def load_candidate(sources, directory, *, verify_sources=False):
     artifacts = field(manifest, "artifacts", where, dict)
     require({"candidate.pdf", "preflight.json", "preflight.txt"} <= artifacts.keys(),
             "candidate.artifacts", where, list(artifacts), "PDF and both preflight reports")
-    for name, expected in artifacts.items():
+    return manifest
+
+
+def pdf_from_manifest(sources, directory, manifest):
+    raw = sources.read(f"{directory}/candidate.pdf")
+    observed = digest(raw)
+    expected = manifest.get("pdf_sha256")
+    require(observed == expected, "candidate.pdf_digest", f"{directory}/manifest.json", observed, expected)
+    return raw
+
+
+def load_candidate_pdf(sources, directory):
+    """Read the exact PDF identified by a canonical manifest for visual replay."""
+    manifest = load_manifest(sources, directory)
+    raw = pdf_from_manifest(sources, directory, manifest)
+    observed = digest(raw)
+    expected = manifest["artifacts"]["candidate.pdf"]
+    require(observed == expected, "candidate.artifact_digest",
+            f"{directory}/candidate.pdf", observed, expected)
+    return manifest, raw
+
+
+def load_candidate(sources, directory, *, verify_sources=False):
+    manifest = load_manifest(sources, directory)
+    where = f"{directory}/manifest.json"
+    for name, expected in manifest["artifacts"].items():
         require(isinstance(name, str) and "/" not in name, "candidate.artifact_name", where, name,
                 "a flat artifact filename")
         location = f"{directory}/{name}"
         observed = digest(sources.read(location))
         require(observed == expected, "candidate.artifact_digest", location, observed, expected)
-    raw = sources.read(f"{directory}/candidate.pdf")
-    require(digest(raw) == manifest.get("pdf_sha256"), "candidate.pdf_digest", where, digest(raw),
-            manifest.get("pdf_sha256"))
+    raw = pdf_from_manifest(sources, directory, manifest)
     if verify_sources:
         for name, checksum in field(manifest, "sources", where, dict).items():
             current = digest(sources.read(name))
@@ -91,7 +115,11 @@ def assemble(specification, output, *, preview):
         for entry in entries:
             directory = field(entry, "directory", specification, str)
             manifest, raw = load_candidate(sources, directory, verify_sources=not preview)
+            quality = recorded_quality(sources, manifest, directory)
             if not preview:
+                require(quality is not None and quality["mode"] == "final-print",
+                        "assembly.production_quality", directory, quality,
+                        "an explicit final-print candidate", "BLOCKED")
                 current_config = digest(sources.read(profile.config_path))
                 recorded_config = manifest["sources"].get(profile.config_path)
                 require(recorded_config == current_config, "assembly.configuration_digest",
@@ -105,7 +133,8 @@ def assemble(specification, output, *, preview):
             require(manifest.get("validation_status") in {"PASS", "WARNING"}, "assembly.preflight",
                     directory, manifest.get("validation_status"), "PASS or WARNING", "BLOCKED")
             evidence = {int(page): data for page, data in manifest["evidence"].items()}
-            report = inspect_pdf(raw, directory, profile, pages, evidence).result()
+            report = inspect_pdf(raw, directory, profile, pages, evidence,
+                                 quality=quality).result()
             require(report["status"] in {"PASS", "WARNING"}, "assembly.pdf_validation", directory,
                     [finding for finding in report["findings"] if finding["status"] in {"FAIL", "BLOCKED"}],
                     "current technical checks pass")

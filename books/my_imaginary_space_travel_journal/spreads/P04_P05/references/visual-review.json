@@ -1,0 +1,15 @@
+{
+  "inventory": "books/my_imaginary_space_travel_journal/sources/asset_inventory.csv",
+  "originals": {
+    "page-004.png": {
+      "path": "books/my_imaginary_space_travel_journal/spreads/P04_P05/references/artwork/Page_04_SafeLayout_Review_300dpi.png"
+    },
+    "page-005.png": {
+      "path": "books/my_imaginary_space_travel_journal/spreads/P04_P05/references/artwork/Page_05_SafeLayout_Review_300dpi.png"
+    },
+    "spread.png": {
+      "path": "books/my_imaginary_space_travel_journal/book_bible/references/panoramic-design/Pages_04-05_Panoramic_Master_SafeLayout_Review.png"
+    }
+  },
+  "unit": "P04_P05"
+}

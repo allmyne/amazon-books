@@ -1,0 +1,504 @@
+{
+  "background": {
+    "path": "books/my_imaginary_space_travel_journal/build/pilot-v02/art-visual-proof-300-grid.png",
+    "provenance": {
+      "crop_px": [
+        4,
+        0,
+        1443,
+        1086
+      ],
+      "date": "2026-12-05",
+      "final_source": "books/my_imaginary_space_travel_journal/spreads/P04_P05/versions/v02/art-original.png",
+      "final_source_sha256": "eb703e441b2383ccdeef3312faf283aa78ce52ae5bdea83c10d427e9ee7defdb",
+      "initial_references": {
+        "books/my_imaginary_space_travel_journal/book_bible/references/panoramic-design/Pages_04-05_Panoramic_Master_SafeLayout_Review.png": "1e6d98d5a24a566d0f218450a83600ab20718799fa88604c943e6332a1e523c4",
+        "books/my_imaginary_space_travel_journal/spreads/P04_P05/versions/v01/art-original.png": "0e8eccc1373c1d657b794ea4b111a5a019950c43a0b96aff243477ac009b4179"
+      },
+      "native_pixels": [
+        1448,
+        1086
+      ],
+      "native_placed_ppi": [
+        117.46938775510205,
+        117.4054054054054
+      ],
+      "purpose": "visual candidate v02",
+      "resampled_pixels": [
+        3676,
+        2775
+      ],
+      "resampler": "Pillow Lanczos",
+      "resampling_scope": "Visual review raster only; the resampled grid does not add native detail.",
+      "successive_edits": [
+        {
+          "asset": "books/my_imaginary_space_travel_journal/spreads/P04_P05/versions/v02/art-edit-01.png",
+          "asset_sha256": "537538c42a24fb53964a75c036b8460b4d421efb3dc152b2578269e51d140807",
+          "prompt": "books/my_imaginary_space_travel_journal/spreads/P04_P05/versions/v02/generation-prompt.txt",
+          "prompt_sha256": "ccec9160a28f202593147b1ff103e8347e881eea4d7d7ac1220ad5d6b18dbe38",
+          "tool_filename": "exec-ab6800ef-e4bd-4c78-8c89-f831e2d52df0.png"
+        },
+        {
+          "asset": "books/my_imaginary_space_travel_journal/spreads/P04_P05/versions/v02/art-edit-02.png",
+          "asset_sha256": "c3b2a63c9a2fa99c91ca2a04334ddafd301cc4d484ad4c60db13c6cd319be562",
+          "prompt": "books/my_imaginary_space_travel_journal/spreads/P04_P05/versions/v02/gutter-correction-prompt.txt",
+          "prompt_sha256": "68d5f9f14189ae95763813ba5d89ddb2e4f9798d74618d272c1ce039aa70c898",
+          "tool_filename": "exec-8c98afd8-2bb9-4122-8020-b01308fa0346.png"
+        },
+        {
+          "asset": "books/my_imaginary_space_travel_journal/spreads/P04_P05/versions/v02/art-original.png",
+          "asset_sha256": "eb703e441b2383ccdeef3312faf283aa78ce52ae5bdea83c10d427e9ee7defdb",
+          "prompt": "books/my_imaginary_space_travel_journal/spreads/P04_P05/versions/v02/fold-retouch-prompt.txt",
+          "prompt_sha256": "276847640c3a0fcbe29248c59c7505cdbbf734366e4de094e1094043524dd636",
+          "tool_filename": "exec-55d18639-caae-47b9-9a7a-0124a7bd34c6.png"
+        }
+      ],
+      "tool": "OpenAI image generation"
+    }
+  },
+  "edition_id": "space-travel-journal-premium-color-6x9-42p",
+  "elements": [
+    {
+      "block": "suit",
+      "box": [
+        287,
+        320,
+        394,
+        353
+      ],
+      "kind": "body",
+      "page": 4,
+      "space": "page",
+      "style": "equipment"
+    },
+    {
+      "block": "helmet",
+      "box": [
+        287,
+        369,
+        394,
+        390
+      ],
+      "kind": "body",
+      "page": 4,
+      "space": "page",
+      "style": "equipment"
+    },
+    {
+      "block": "comms",
+      "box": [
+        290,
+        404,
+        394,
+        437
+      ],
+      "kind": "body",
+      "page": 4,
+      "space": "page",
+      "style": "equipment"
+    },
+    {
+      "block": "pack",
+      "box": [
+        289,
+        451,
+        395,
+        484
+      ],
+      "kind": "body",
+      "page": 4,
+      "space": "page",
+      "style": "equipment"
+    },
+    {
+      "block": "copilot",
+      "box": [
+        101,
+        565,
+        242,
+        585
+      ],
+      "kind": "body",
+      "page": 4,
+      "space": "page",
+      "style": "body"
+    },
+    {
+      "box": [
+        246,
+        578,
+        392,
+        582
+      ],
+      "color": "#102348",
+      "kind": "writing_line",
+      "page": 4,
+      "space": "page",
+      "stroke_pt": 1
+    },
+    {
+      "block": "cargo",
+      "box": [
+        101,
+        590,
+        242,
+        610
+      ],
+      "kind": "body",
+      "page": 4,
+      "space": "page",
+      "style": "body"
+    },
+    {
+      "box": [
+        246,
+        603,
+        392,
+        607
+      ],
+      "color": "#102348",
+      "kind": "writing_line",
+      "page": 4,
+      "space": "page",
+      "stroke_pt": 1
+    },
+    {
+      "block": "prelaunch",
+      "box": [
+        140,
+        180,
+        388,
+        202
+      ],
+      "kind": "body",
+      "page": 5,
+      "space": "page",
+      "style": "bubble"
+    },
+    {
+      "block": "three",
+      "box": [
+        171,
+        249,
+        210,
+        282
+      ],
+      "kind": "label",
+      "page": 5,
+      "space": "page",
+      "style": "roundel"
+    },
+    {
+      "block": "two",
+      "box": [
+        245,
+        249,
+        284,
+        282
+      ],
+      "kind": "label",
+      "page": 5,
+      "space": "page",
+      "style": "roundel"
+    },
+    {
+      "block": "one",
+      "box": [
+        319,
+        249,
+        358,
+        282
+      ],
+      "kind": "label",
+      "page": 5,
+      "space": "page",
+      "style": "roundel"
+    },
+    {
+      "block": "orbit",
+      "box": [
+        157,
+        476,
+        376,
+        499
+      ],
+      "kind": "body",
+      "page": 5,
+      "space": "page",
+      "style": "orbit"
+    },
+    {
+      "allow_resample": true,
+      "box": [
+        209,
+        329,
+        225,
+        345
+      ],
+      "flatten_to_background": true,
+      "kind": "image",
+      "page": 4,
+      "path": "books/my_imaginary_space_travel_journal/spreads/P04_P05/versions/v02/rounded-checkbox.png",
+      "space": "page"
+    },
+    {
+      "allow_resample": true,
+      "box": [
+        209,
+        370,
+        225,
+        386
+      ],
+      "flatten_to_background": true,
+      "kind": "image",
+      "page": 4,
+      "path": "books/my_imaginary_space_travel_journal/spreads/P04_P05/versions/v02/rounded-checkbox.png",
+      "space": "page"
+    },
+    {
+      "allow_resample": true,
+      "box": [
+        209,
+        413,
+        225,
+        429
+      ],
+      "flatten_to_background": true,
+      "kind": "image",
+      "page": 4,
+      "path": "books/my_imaginary_space_travel_journal/spreads/P04_P05/versions/v02/rounded-checkbox.png",
+      "space": "page"
+    },
+    {
+      "allow_resample": true,
+      "box": [
+        210,
+        458,
+        226,
+        474
+      ],
+      "flatten_to_background": true,
+      "kind": "image",
+      "page": 4,
+      "path": "books/my_imaginary_space_travel_journal/spreads/P04_P05/versions/v02/rounded-checkbox.png",
+      "space": "page"
+    }
+  ],
+  "folios": {
+    "4": {
+      "flatten_to_background": true,
+      "mode": "badge",
+      "numeral_box_pt": [
+        4.1,
+        3.2,
+        35.1,
+        30.2
+      ],
+      "offset_from_safe_pt": [
+        6,
+        54
+      ],
+      "path": "books/my_imaginary_space_travel_journal/book_bible/references/page-number/Page_Number_Badge_Blank_Master.png",
+      "size_pt": [
+        43.2,
+        39.6
+      ],
+      "style": "folio",
+      "allow_resample": true
+    },
+    "5": {
+      "flatten_to_background": true,
+      "mode": "badge",
+      "numeral_box_pt": [
+        4.1,
+        3.2,
+        35.1,
+        30.2
+      ],
+      "offset_from_safe_pt": [
+        8,
+        34
+      ],
+      "path": "books/my_imaginary_space_travel_journal/book_bible/references/page-number/Page_Number_Badge_Blank_Master.png",
+      "size_pt": [
+        43.2,
+        39.6
+      ],
+      "style": "folio",
+      "allow_resample": true
+    }
+  },
+  "fonts": {
+    "Vera/bold": {
+      "embedding_permitted": true,
+      "license": "books/my_imaginary_space_travel_journal/spreads/P04_P05/reviews/assignment-07/bitstream-vera-license.txt",
+      "path": "books/my_imaginary_space_travel_journal/spreads/P04_P05/versions/v01/VeraBd.ttf",
+      "version": "Bitstream Vera Sans 1.10"
+    },
+    "Vera/regular": {
+      "embedding_permitted": true,
+      "license": "books/my_imaginary_space_travel_journal/spreads/P04_P05/reviews/assignment-07/bitstream-vera-license.txt",
+      "path": "books/my_imaginary_space_travel_journal/spreads/P04_P05/versions/v01/Vera.ttf",
+      "version": "Bitstream Vera Sans 1.10"
+    }
+  },
+  "manual_artwork_text_bounds": {
+    "checklist_heading": [
+      4,
+      [
+        266,
+        271,
+        379,
+        316
+      ]
+    ],
+    "countdown_heading": [
+      5,
+      [
+        152,
+        64,
+        373,
+        144
+      ]
+    ],
+    "liftoff": [
+      5,
+      [
+        171,
+        374,
+        364,
+        442
+      ]
+    ],
+    "manifest_heading": [
+      4,
+      [
+        167,
+        533,
+        332,
+        559
+      ]
+    ],
+    "mission_bubble": [
+      4,
+      [
+        198,
+        146,
+        365,
+        222
+      ]
+    ],
+    "mission_title": [
+      4,
+      [
+        93,
+        47,
+        382,
+        124
+      ]
+    ]
+  },
+  "metadata": {
+    "author": "Oana Bucur",
+    "subject": "Owner visual review only. See native art resolution in provenance.",
+    "title": "My Imaginary Space Travel Journal | Pages 4–5 | visual candidate v02"
+  },
+  "pages": [
+    4,
+    5
+  ],
+  "schema_version": 1,
+  "styles": {
+    "body": {
+      "align": "left",
+      "color": "#102348",
+      "family": "Vera",
+      "line_spacing_pt": 17,
+      "paragraph_spacing_pt": 0,
+      "size_pt": 14,
+      "weight": "regular"
+    },
+    "bubble": {
+      "align": "center",
+      "color": "#102348",
+      "family": "Vera",
+      "line_spacing_pt": 17,
+      "paragraph_spacing_pt": 0,
+      "size_pt": 14,
+      "weight": "regular"
+    },
+    "equipment": {
+      "align": "left",
+      "color": "#102348",
+      "family": "Vera",
+      "line_spacing_pt": 15,
+      "paragraph_spacing_pt": 0,
+      "size_pt": 14,
+      "weight": "bold"
+    },
+    "folio": {
+      "align": "center",
+      "color": "#102348",
+      "family": "Vera",
+      "line_spacing_pt": 22,
+      "paragraph_spacing_pt": 0,
+      "size_pt": 20,
+      "weight": "bold"
+    },
+    "heading": {
+      "align": "center",
+      "color": "#102348",
+      "family": "Vera",
+      "line_spacing_pt": 24,
+      "paragraph_spacing_pt": 0,
+      "size_pt": 22,
+      "weight": "bold"
+    },
+    "navy_plaque": {
+      "align": "center",
+      "color": "#FFF7CC",
+      "family": "Vera",
+      "line_spacing_pt": 28,
+      "paragraph_spacing_pt": 0,
+      "size_pt": 25,
+      "weight": "bold"
+    },
+    "number": {
+      "align": "center",
+      "color": "#102348",
+      "family": "Vera",
+      "line_spacing_pt": 26,
+      "paragraph_spacing_pt": 0,
+      "size_pt": 24,
+      "weight": "bold"
+    },
+    "orbit": {
+      "align": "center",
+      "color": "#102348",
+      "family": "Vera",
+      "line_spacing_pt": 17,
+      "paragraph_spacing_pt": 0,
+      "size_pt": 14,
+      "weight": "bold"
+    },
+    "roundel": {
+      "align": "center",
+      "color": "#FFFFFF",
+      "family": "Vera",
+      "line_spacing_pt": 26,
+      "paragraph_spacing_pt": 0,
+      "size_pt": 24,
+      "weight": "bold"
+    },
+    "title": {
+      "align": "center",
+      "color": "#102348",
+      "family": "Vera",
+      "line_spacing_pt": 28,
+      "paragraph_spacing_pt": 0,
+      "size_pt": 25,
+      "weight": "bold"
+    }
+  },
+  "unit": "P04_P05"
+}

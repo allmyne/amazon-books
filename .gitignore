@@ -45,3 +45,7 @@ secrets/
 *.key
 *.p12
 *.pfx
+
+# Local image-generation delivery copies. Preserve native production assets in versioned units.
+/generated_images/
+/books/*/.dashboard-*.tmp

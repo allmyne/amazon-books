@@ -1,16 +1,20 @@
 {
-  "assignment": "06",
+  "assignment": "09–10",
   "production_engine": {
     "status": "implemented_synthetic_validation_complete",
     "handover": "assignment_05_handover.md",
     "checkpoint_audit": "passed_committed_c962d2a",
-    "pilot_candidate": "pending",
+    "pilot_candidate": "visual_candidate_v03_draft_ready_for_owner_feedback",
     "independent_review": "not_performed",
-    "remaining_inputs": ["exact pilot copy", "crew/cargo scope", "licensed font", "panel geometry", "reviewer and exact-render handoff"]
+    "remaining_inputs": [
+      "owner visual feedback deferred until the pages 4–5 production session",
+      "native print artwork resolution investigation",
+      "independent reviewer and exact-render handoff"
+    ]
   },
   "production_workflow": {
     "status": "implemented_synthetic_validation_complete",
-    "checkpoint_audit": "passed_unstaged",
+    "checkpoint_audit": "passed_committed_1e2932e",
     "handover": "assignment_06_handover.md",
     "skills": "../../workflows/skills",
     "independent_review_context": "verified_on_synthetic_fixture_only",
@@ -18,7 +22,7 @@
   },
   "archive_import": "completed_local_sources",
   "regenerate_all": true,
-  "hybrid_workflow": "pilot_only",
+  "hybrid_workflow": "selective_per_unit",
   "pilot_unit": "P04_P05",
   "units": {
     "P01": {
@@ -36,7 +40,10 @@
       "copy": "confirmed_identity_layout_pending",
       "legacy_technical": "no_local_visual",
       "source_notes": "spreads/P01/content.md",
-      "reference_inventory": "spreads/P01/references/README.md"
+      "reference_inventory": "spreads/P01/references/README.md",
+      "setup": "brief_and_startup_ready",
+      "creative_approval": "pending",
+      "technical_validation": "not_run"
     },
     "P02": {
       "pages": [
@@ -53,7 +60,10 @@
       "copy": "exact_text_pending",
       "legacy_technical": "no_local_visual",
       "source_notes": "spreads/P02/content.md",
-      "reference_inventory": "spreads/P02/references/README.md"
+      "reference_inventory": "spreads/P02/references/README.md",
+      "setup": "brief_and_startup_ready",
+      "creative_approval": "pending",
+      "technical_validation": "not_run"
     },
     "P03": {
       "pages": [
@@ -70,7 +80,11 @@
       "copy": "visible_transcription_final_status_unverified",
       "legacy_technical": "inspected_issues_documented",
       "source_notes": "spreads/P03/content.md",
-      "reference_inventory": "spreads/P03/references/README.md"
+      "reference_inventory": "spreads/P03/references/README.md",
+      "setup": "brief_and_startup_ready",
+      "creative_approval": "pending",
+      "technical_validation": "not_run",
+      "historical_comparison_inputs": "spreads/P03/references/visual-review.json"
     },
     "P04_P05": {
       "pages": [
@@ -79,7 +93,7 @@
       ],
       "title": "Mission Preparation & Launch",
       "legacy_pages": "04–05",
-      "production": "pending_regeneration",
+      "production": "revision_03_unapproved_draft_preserved_for_unit_session",
       "legacy_file_reconciliation": "recovered_partial",
       "independent_review": "BLOCKED",
       "owner_approval": "pending",
@@ -87,10 +101,25 @@
       "legacy_pdf": "exact_approval_unverified",
       "copy": "visible_transcription_final_status_unverified",
       "legacy_technical": "inspected_issues_documented",
-      "pilot_readiness": "BLOCKED",
-      "pilot_blockers": "spreads/P04_P05/pilot.md#assignment-07-entry-checklist",
+      "pilot_readiness": "revision_03_unapproved_draft_preserved_for_unit_session",
+      "pilot_blockers": "spreads/P04_P05/versions/v03/handover.md",
+      "pilot_preparation": "owner_approved_first_candidate_generation",
+      "pilot_comparison": "revision_03_draft_clean_and_technical_prepared_for_owner_feedback",
+      "pilot_decision_package": "spreads/P04_P05/reviews/assignment-07/owner-decision-package.pdf",
+      "pilot_handover": "spreads/P04_P05/versions/v03/handover.md",
       "source_notes": "spreads/P04_P05/content.md",
-      "reference_inventory": "spreads/P04_P05/references/README.md"
+      "reference_inventory": "spreads/P04_P05/references/README.md",
+      "candidate_id": "b18cf6d72eb4198cfd2bc28e3260e8d84cdc7454272a6f2014efa96b6bfe1c95",
+      "pilot_candidate_pdf": "spreads/P04_P05/versions/v03/creative-draft/candidate.pdf",
+      "pilot_preflight": "draft_automated_pass_128_print_resolution_and_review_open",
+      "historical_v01_disposition": "owner_declined_visual_quality",
+      "historical_v01_candidate_id": "cd7102804ef98fb88a0b9fea41a4b4aa611802ad2c8d3e04092a85a8beaeda46",
+      "historical_v02_disposition": "owner_accepted_page_4_visual_direction_page_5_revision_requested",
+      "historical_v02_candidate_id": "06fa38faacf103bd8ce1f4d2329c869e305daaf52b82696bf75d2eccf675c9ab",
+      "setup": "brief_and_startup_ready",
+      "creative_approval": "v03_pending_owner_feedback",
+      "technical_validation": "draft_preflight_pass_final_print_pending",
+      "historical_comparison_inputs": "spreads/P04_P05/references/visual-review.json"
     },
     "P06_P07": {
       "pages": [
@@ -108,7 +137,11 @@
       "copy": "visible_transcription_final_status_unverified",
       "legacy_technical": "inspected_issues_documented",
       "source_notes": "spreads/P06_P07/content.md",
-      "reference_inventory": "spreads/P06_P07/references/README.md"
+      "reference_inventory": "spreads/P06_P07/references/README.md",
+      "setup": "brief_and_startup_ready",
+      "creative_approval": "pending",
+      "technical_validation": "not_run",
+      "historical_comparison_inputs": "spreads/P06_P07/references/visual-review.json"
     },
     "P08_P09": {
       "pages": [
@@ -126,7 +159,10 @@
       "copy": "exact_text_pending",
       "legacy_technical": "no_local_visual",
       "source_notes": "spreads/P08_P09/content.md",
-      "reference_inventory": "spreads/P08_P09/references/README.md"
+      "reference_inventory": "spreads/P08_P09/references/README.md",
+      "setup": "brief_and_startup_ready",
+      "creative_approval": "pending",
+      "technical_validation": "not_run"
     },
     "P10_P11": {
       "pages": [
@@ -144,7 +180,10 @@
       "copy": "exact_text_pending",
       "legacy_technical": "no_local_visual",
       "source_notes": "spreads/P10_P11/content.md",
-      "reference_inventory": "spreads/P10_P11/references/README.md"
+      "reference_inventory": "spreads/P10_P11/references/README.md",
+      "setup": "brief_and_startup_ready",
+      "creative_approval": "pending",
+      "technical_validation": "not_run"
     },
     "P12_P13": {
       "pages": [
@@ -162,7 +201,10 @@
       "copy": "exact_text_pending",
       "legacy_technical": "no_local_visual",
       "source_notes": "spreads/P12_P13/content.md",
-      "reference_inventory": "spreads/P12_P13/references/README.md"
+      "reference_inventory": "spreads/P12_P13/references/README.md",
+      "setup": "brief_and_startup_ready",
+      "creative_approval": "pending",
+      "technical_validation": "not_run"
     },
     "P14_P15": {
       "pages": [
@@ -180,7 +222,10 @@
       "copy": "exact_text_pending",
       "legacy_technical": "no_local_visual",
       "source_notes": "spreads/P14_P15/content.md",
-      "reference_inventory": "spreads/P14_P15/references/README.md"
+      "reference_inventory": "spreads/P14_P15/references/README.md",
+      "setup": "brief_and_startup_ready",
+      "creative_approval": "pending",
+      "technical_validation": "not_run"
     },
     "P16_P17": {
       "pages": [
@@ -198,7 +243,10 @@
       "copy": "exact_text_pending",
       "legacy_technical": "no_local_visual",
       "source_notes": "spreads/P16_P17/content.md",
-      "reference_inventory": "spreads/P16_P17/references/README.md"
+      "reference_inventory": "spreads/P16_P17/references/README.md",
+      "setup": "brief_and_startup_ready",
+      "creative_approval": "pending",
+      "technical_validation": "not_run"
     },
     "P18_P19": {
       "pages": [
@@ -216,7 +264,10 @@
       "copy": "exact_text_pending",
       "legacy_technical": "no_local_visual",
       "source_notes": "spreads/P18_P19/content.md",
-      "reference_inventory": "spreads/P18_P19/references/README.md"
+      "reference_inventory": "spreads/P18_P19/references/README.md",
+      "setup": "brief_and_startup_ready",
+      "creative_approval": "pending",
+      "technical_validation": "not_run"
     },
     "P20_P21": {
       "pages": [
@@ -234,7 +285,10 @@
       "copy": "exact_text_pending",
       "legacy_technical": "no_local_visual",
       "source_notes": "spreads/P20_P21/content.md",
-      "reference_inventory": "spreads/P20_P21/references/README.md"
+      "reference_inventory": "spreads/P20_P21/references/README.md",
+      "setup": "brief_and_startup_ready",
+      "creative_approval": "pending",
+      "technical_validation": "not_run"
     },
     "P22_P23": {
       "pages": [
@@ -252,7 +306,10 @@
       "copy": "exact_text_pending",
       "legacy_technical": "no_local_visual",
       "source_notes": "spreads/P22_P23/content.md",
-      "reference_inventory": "spreads/P22_P23/references/README.md"
+      "reference_inventory": "spreads/P22_P23/references/README.md",
+      "setup": "brief_and_startup_ready",
+      "creative_approval": "pending",
+      "technical_validation": "not_run"
     },
     "P24_P25": {
       "pages": [
@@ -270,7 +327,10 @@
       "copy": "exact_text_pending",
       "legacy_technical": "no_local_visual",
       "source_notes": "spreads/P24_P25/content.md",
-      "reference_inventory": "spreads/P24_P25/references/README.md"
+      "reference_inventory": "spreads/P24_P25/references/README.md",
+      "setup": "brief_and_startup_ready",
+      "creative_approval": "pending",
+      "technical_validation": "not_run"
     },
     "P26_P27": {
       "pages": [
@@ -288,7 +348,10 @@
       "copy": "exact_text_pending",
       "legacy_technical": "no_local_visual",
       "source_notes": "spreads/P26_P27/content.md",
-      "reference_inventory": "spreads/P26_P27/references/README.md"
+      "reference_inventory": "spreads/P26_P27/references/README.md",
+      "setup": "brief_and_startup_ready",
+      "creative_approval": "pending",
+      "technical_validation": "not_run"
     },
     "P28_P29": {
       "pages": [
@@ -306,7 +369,10 @@
       "copy": "exact_text_pending",
       "legacy_technical": "no_local_visual",
       "source_notes": "spreads/P28_P29/content.md",
-      "reference_inventory": "spreads/P28_P29/references/README.md"
+      "reference_inventory": "spreads/P28_P29/references/README.md",
+      "setup": "brief_and_startup_ready",
+      "creative_approval": "pending",
+      "technical_validation": "not_run"
     },
     "P30_P31": {
       "pages": [
@@ -324,7 +390,10 @@
       "copy": "exact_text_pending",
       "legacy_technical": "no_local_visual",
       "source_notes": "spreads/P30_P31/content.md",
-      "reference_inventory": "spreads/P30_P31/references/README.md"
+      "reference_inventory": "spreads/P30_P31/references/README.md",
+      "setup": "brief_and_startup_ready",
+      "creative_approval": "pending",
+      "technical_validation": "not_run"
     },
     "P32_P33": {
       "pages": [
@@ -342,7 +411,10 @@
       "copy": "exact_text_pending",
       "legacy_technical": "no_local_visual",
       "source_notes": "spreads/P32_P33/content.md",
-      "reference_inventory": "spreads/P32_P33/references/README.md"
+      "reference_inventory": "spreads/P32_P33/references/README.md",
+      "setup": "brief_and_startup_ready",
+      "creative_approval": "pending",
+      "technical_validation": "not_run"
     },
     "P34_P35": {
       "pages": [
@@ -360,7 +432,10 @@
       "copy": "exact_text_pending",
       "legacy_technical": "no_local_visual",
       "source_notes": "spreads/P34_P35/content.md",
-      "reference_inventory": "spreads/P34_P35/references/README.md"
+      "reference_inventory": "spreads/P34_P35/references/README.md",
+      "setup": "brief_and_startup_ready",
+      "creative_approval": "pending",
+      "technical_validation": "not_run"
     },
     "P36_P37": {
       "pages": [
@@ -378,7 +453,10 @@
       "copy": "exact_text_pending",
       "legacy_technical": "no_local_visual",
       "source_notes": "spreads/P36_P37/content.md",
-      "reference_inventory": "spreads/P36_P37/references/README.md"
+      "reference_inventory": "spreads/P36_P37/references/README.md",
+      "setup": "brief_and_startup_ready",
+      "creative_approval": "pending",
+      "technical_validation": "not_run"
     },
     "P38_P39": {
       "pages": [
@@ -396,7 +474,10 @@
       "copy": "exact_text_pending",
       "legacy_technical": "no_local_visual",
       "source_notes": "spreads/P38_P39/content.md",
-      "reference_inventory": "spreads/P38_P39/references/README.md"
+      "reference_inventory": "spreads/P38_P39/references/README.md",
+      "setup": "brief_and_startup_ready",
+      "creative_approval": "pending",
+      "technical_validation": "not_run"
     },
     "P40_P41": {
       "pages": [
@@ -414,7 +495,10 @@
       "copy": "exact_text_pending",
       "legacy_technical": "no_local_visual",
       "source_notes": "spreads/P40_P41/content.md",
-      "reference_inventory": "spreads/P40_P41/references/README.md"
+      "reference_inventory": "spreads/P40_P41/references/README.md",
+      "setup": "brief_and_startup_ready",
+      "creative_approval": "pending",
+      "technical_validation": "not_run"
     },
     "P42": {
       "pages": [
@@ -431,10 +515,13 @@
       "copy": "exact_text_pending",
       "legacy_technical": "no_local_visual",
       "source_notes": "spreads/P42/content.md",
-      "reference_inventory": "spreads/P42/references/README.md"
+      "reference_inventory": "spreads/P42/references/README.md",
+      "setup": "brief_and_startup_ready",
+      "creative_approval": "pending",
+      "technical_validation": "not_run"
     }
   },
-  "pilot_readiness": "reference_inputs_ready_pilot_copy_and_review_handoff_pending",
+  "pilot_readiness": "revision_03_lightweight_draft_ready_for_owner_feedback",
   "engine_development": "ready_for_geometry_and_pipeline_design",
   "historical_missing": "sources/source_index.md#missing-materials",
   "handover": "assignment_04_handover.md",
@@ -447,5 +534,11 @@
     "raw_source_backup": "required_separately_completion_unverified",
     "git_lfs": "deferred",
     "reassess": "as_production_artwork_and_revision_history_accumulate"
+  },
+  "setup": {
+    "status": "complete_for_individual_creative_sessions",
+    "dashboard": "production-dashboard.html",
+    "handover": "assignment_09_10_handover.md",
+    "final_housekeeping": "final_housekeeping_handover.md"
   }
 }

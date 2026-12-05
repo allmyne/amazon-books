@@ -2,7 +2,7 @@ body_target_pt: 14
 main_heading_target_pt: [22, 26]
 font_family: null
 font_decision: pending_owner_or_pilot
-workflow: hybrid_pilot_only
+workflow: selective_hybrid_per_unit
 source: ../sources/assignment-02-text-retrieval.txt
 editable_layers: [titles, body, speech_bubbles, checklist_copy, writing_lines, checkboxes, page_numerals]
 export: embed_used_fonts

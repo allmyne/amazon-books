@@ -1,0 +1,9 @@
+{
+  "inventory": "books/my_imaginary_space_travel_journal/sources/asset_inventory.csv",
+  "originals": {
+    "page-003.png": {
+      "path": "books/my_imaginary_space_travel_journal/book_bible/references/character/Meet_Your_Mission_Page03_KDP_Refined_artwork.png"
+    }
+  },
+  "unit": "P03"
+}

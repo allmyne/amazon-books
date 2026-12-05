@@ -6,12 +6,14 @@ import pymupdf as pdf
 
 from .geometry import EPS, PT, contains, equal
 from .workspace import EngineError, digest
+from .quality import review_mode
 
 
 class Report:
     def __init__(self):
         self.findings = []
         self.pending_market = False
+        self.quality = None
 
     def add(self, rule, location, observed, expected, status="PASS"):
         self.findings.append(dict(rule=rule, location=location, observed=observed,
@@ -29,6 +31,8 @@ class Report:
                         dict(status="BLOCKED", evidence="independent", checks="exact-render review, rights and separate owner approval"),
                         dict(status="BLOCKED", evidence="unsupported", checks="full PDF/X conformance and KDP upload or proof acceptance"),
                     ])
+        if self.quality is not None:
+            result["production_quality"] = self.quality
         if self.pending_market:
             result["additional_evidence"].append(dict(
                 status="BLOCKED", evidence="edition", checks="owner confirmation of marketplace and print settings"))
@@ -38,6 +42,8 @@ class Report:
         result = self.result()
         counts = ", ".join(f"{key} {value}" for key, value in sorted(result["counts"].items()))
         lines = [f"Automated preflight {result['status']} ({counts})"]
+        if self.quality is not None:
+            lines.append(f"Production quality: {self.quality['mode']}")
         for item in self.findings:
             if item["status"] != "PASS":
                 lines.append(f"{item['status']} {item['rule']} at {item['location']}: "
@@ -59,9 +65,10 @@ def open_pdf(data, location):
     return doc
 
 
-def inspect_pdf(data, location, profile, pages, plan=None):
+def inspect_pdf(data, location, profile, pages, plan=None, *, quality=None):
     report = Report()
     report.pending_market = not profile.confirmed_market
+    report.quality = quality
     try:
         doc = open_pdf(data, location)
     except EngineError as error:
@@ -72,6 +79,10 @@ def inspect_pdf(data, location, profile, pages, plan=None):
         report.add("pdf.readability", location, "readable, unrepaired and unencrypted", "readable, unrepaired and unencrypted")
         report.check(len(doc) == len(pages), "pagination.pdf_count", location, len(doc), len(pages))
         report.check(not doc.get_toc(), "pdf.bookmarks", location, len(doc.get_toc()), 0)
+        if quality is not None:
+            marker = (doc.metadata.get("subject") or "").split(" | ", 1)[0]
+            expected_marker = quality["mode"].upper()
+            report.check(marker == expected_marker, "quality.pdf_marker", location, marker, expected_marker)
         if plan is None:
             report.add("input.production_complete", location, "PDF only",
                        "candidate manifest and editable input evidence", "BLOCKED")
@@ -96,8 +107,13 @@ def inspect_pdf(data, location, profile, pages, plan=None):
                 density = [item["width"] * PT / width if width else 0,
                            item["height"] * PT / height if height else 0]
                 item_location = f"{where}:image object {item['xref']}"
-                report.check(min(density) + EPS >= profile.minimum_ppi, "kdp.effective_ppi",
-                             item_location, density, profile.minimum_ppi)
+                if review_mode(quality):
+                    target = quality["raster_ppi"]
+                    report.add("review.effective_ppi", item_location, density, target,
+                               "PASS" if min(density) >= target * 0.9 else "WARNING")
+                else:
+                    report.check(min(density) + EPS >= profile.minimum_ppi, "kdp.effective_ppi",
+                                 item_location, density, profile.minimum_ppi)
                 attached = item["xref"] > 0 or bool(item.get("size"))
                 report.check(attached, "pdf.embedded_image", item_location, attached, True)
             transparency = any(mask for _, mask, *_ in page.get_images(full=True))
@@ -137,9 +153,17 @@ def check_plan(report, page, physical, where, plan, geometry, images, drawings):
     expected_raster = plan["composed_raster_sha256"]
     raster = None
     if len(images) == 1 and images[0]["xref"] > 0 and equal(images[0]["bbox"], geometry.media):
-        pixmap = pdf.Pixmap(page.parent, images[0]["xref"])
-        raster = digest(pixmap.samples)
-    report.check(raster == expected_raster, "image.composed_raster_integrity", where, raster, expected_raster)
+        xref = images[0]["xref"]
+        if review_mode(report.quality):
+            expected_raster = plan.get("embedded_jpeg_sha256")
+            embedded = page.parent.extract_image(xref)
+            if embedded and embedded["ext"] == "jpeg":
+                raster = digest(embedded["image"])
+        else:
+            pixmap = pdf.Pixmap(page.parent, xref)
+            raster = digest(pixmap.samples)
+    report.check(raster is not None and raster == expected_raster, "image.composed_raster_integrity",
+                 where, raster, expected_raster)
     actual_controls = [dict(kind=draw["items"][0][0], rect=tuple(draw["rect"]),
                             rgb=draw["color"], width=draw["width"])
                        for draw in drawings if draw["type"] == "s" and len(draw["items"]) == 1]

@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-05",
+  "initial_references": {
+    "books/my_imaginary_space_travel_journal/book_bible/references/panoramic-design/Pages_04-05_Panoramic_Master_SafeLayout_Review.png": "1e6d98d5a24a566d0f218450a83600ab20718799fa88604c943e6332a1e523c4",
+    "books/my_imaginary_space_travel_journal/spreads/P04_P05/versions/v01/art-original.png": "0e8eccc1373c1d657b794ea4b111a5a019950c43a0b96aff243477ac009b4179"
+  },
+  "purpose": "visual candidate v02",
+  "successive_edits": [
+    {
+      "asset": "books/my_imaginary_space_travel_journal/spreads/P04_P05/versions/v02/art-edit-01.png",
+      "asset_sha256": "537538c42a24fb53964a75c036b8460b4d421efb3dc152b2578269e51d140807",
+      "prompt": "books/my_imaginary_space_travel_journal/spreads/P04_P05/versions/v02/generation-prompt.txt",
+      "prompt_sha256": "ccec9160a28f202593147b1ff103e8347e881eea4d7d7ac1220ad5d6b18dbe38",
+      "tool_filename": "exec-ab6800ef-e4bd-4c78-8c89-f831e2d52df0.png"
+    },
+    {
+      "asset": "books/my_imaginary_space_travel_journal/spreads/P04_P05/versions/v02/art-edit-02.png",
+      "asset_sha256": "c3b2a63c9a2fa99c91ca2a04334ddafd301cc4d484ad4c60db13c6cd319be562",
+      "prompt": "books/my_imaginary_space_travel_journal/spreads/P04_P05/versions/v02/gutter-correction-prompt.txt",
+      "prompt_sha256": "68d5f9f14189ae95763813ba5d89ddb2e4f9798d74618d272c1ce039aa70c898",
+      "tool_filename": "exec-8c98afd8-2bb9-4122-8020-b01308fa0346.png"
+    },
+    {
+      "asset": "books/my_imaginary_space_travel_journal/spreads/P04_P05/versions/v02/art-original.png",
+      "asset_sha256": "eb703e441b2383ccdeef3312faf283aa78ce52ae5bdea83c10d427e9ee7defdb",
+      "prompt": "books/my_imaginary_space_travel_journal/spreads/P04_P05/versions/v02/fold-retouch-prompt.txt",
+      "prompt_sha256": "276847640c3a0fcbe29248c59c7505cdbbf734366e4de094e1094043524dd636",
+      "tool_filename": "exec-55d18639-caae-47b9-9a7a-0124a7bd34c6.png"
+    }
+  ],
+  "tool": "OpenAI image generation"
+}

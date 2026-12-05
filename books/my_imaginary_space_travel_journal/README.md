@@ -6,4 +6,6 @@ Assignment 04 reconciled the available materials from both local source archives
 
 Assignment 05 implemented and tested the offline production engine using synthetic fixtures. See the [technical handover](assignment_05_handover.md) for verification results and remaining pages 4–5 pilot inputs.
 
-Assignment 06 added repository-local production and review workflows. See the [handover](assignment_06_handover.md) and the [studio workflow guide](../../standards/production_workflow.md). The real pages 4–5 pilot still needs the decisions in its [entry checklist](spreads/P04_P05/pilot.md#assignment-07-entry-checklist).
+Assignment 06 added repository-local production and review workflows. See the [handover](assignment_06_handover.md) and the [studio workflow guide](../../standards/production_workflow.md). The [pilot specification](spreads/P04_P05/pilot.md) retains the original entry checklist and later pilot history.
+
+Assignments 09–10 completed the final setup for all 23 units. Open the [production dashboard](production-dashboard.html) to select a unit and copy its startup prompt. See the [production guide](production-guide.md) and [setup handover](assignment_09_10_handover.md). The pages 4–5 v03 creative draft is preserved pending that unit’s owner feedback.

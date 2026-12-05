@@ -23,3 +23,5 @@ GitHub’s regular Git file warning threshold is over 50 MiB and its rejection t
 - Defer Git LFS at this stage. Reassess file sizes, Git history growth and portability as production artwork and revisions accumulate.
 
 Owner approval covers the storage strategy. Backup completion is unverified. Any Git checkpoint remains a separate action.
+
+The [studio housekeeping workflow](../../../standards/production_workflow.md#storage-and-housekeeping) applies to future production. The [final housekeeping report](../final_housekeeping_handover.md) records the authorized cleanup, retained historical dependencies and the portable draft.

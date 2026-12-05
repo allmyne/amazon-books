@@ -1,0 +1,6 @@
+Automated preflight PASS (PASS 128)
+Production quality: draft
+BLOCKED visual evidence: art baked into raster, bleed intent, seams, legibility, print marks and overlap
+BLOCKED independent evidence: exact-render review, rights and separate owner approval
+BLOCKED unsupported evidence: full PDF/X conformance and KDP upload or proof acceptance
+BLOCKED edition evidence: owner confirmation of marketplace and print settings

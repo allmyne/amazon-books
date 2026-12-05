@@ -1,0 +1,27 @@
+{
+  "candidate_id": "cd7102804ef98fb88a0b9fea41a4b4aa611802ad2c8d3e04092a85a8beaeda46",
+  "candidate_pdf_sha256": "ca518f11c9ed66efd3ece3ee9b43c02d43b46a96ff82869aa1d8f151fa6c259c",
+  "date": "2026-12-05",
+  "files": [
+    {
+      "replacement_bytes": 2209280,
+      "replacement_path": "books/my_imaginary_space_travel_journal/spreads/P04_P05/versions/v01/historical-comparisons-lightweight/original-vs-regenerated-clean.pdf",
+      "replacement_sha256": "e9fb2946a13595eaffa361a221b732e81909c8436616013fce175d9b472d7a8c",
+      "retired_bytes": 62300879,
+      "retired_path": "books/my_imaginary_space_travel_journal/build/pilot-v01/comparisons/original-vs-regenerated-clean.pdf",
+      "retired_sha256": "95e76fad43dd45887505be6e6e7b4dcdf930b5377ff443f76cdcbd9fb4344e33"
+    },
+    {
+      "replacement_bytes": 2210281,
+      "replacement_path": "books/my_imaginary_space_travel_journal/spreads/P04_P05/versions/v01/historical-comparisons-lightweight/original-vs-regenerated-technical.pdf",
+      "replacement_sha256": "fd37d89881b440f8ade3cf0e829b8e62fb3c26eead4cc7e9371b46f99a49beaa",
+      "retired_bytes": 62301891,
+      "retired_path": "books/my_imaginary_space_travel_journal/build/pilot-v01/comparisons/original-vs-regenerated-technical.pdf",
+      "retired_sha256": "605941d3c34c62f464d8b830d44d34eba1cb88a6ad846c7602b4a793cfe41241"
+    }
+  ],
+  "historical_candidate_directory": "books/my_imaginary_space_travel_journal/build/pilot-v01/candidate-01",
+  "qualification": "New lightweight derivatives of the same original sources and exact historical candidate. Original comparison hashes identify the retired exports. These files are not original review evidence or approval.",
+  "record_type": "housekeeping_comparison_replacements",
+  "source_evidence": "books/my_imaginary_space_travel_journal/spreads/P04_P05/versions/v01/historical-comparisons-lightweight/sizes.json"
+}

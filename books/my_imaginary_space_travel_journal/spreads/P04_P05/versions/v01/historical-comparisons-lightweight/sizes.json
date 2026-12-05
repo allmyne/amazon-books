@@ -1,0 +1,23 @@
+{
+  "candidate_id": "cd7102804ef98fb88a0b9fea41a4b4aa611802ad2c8d3e04092a85a8beaeda46",
+  "comparison_bytes": {
+    "original-vs-regenerated-clean.pdf": 2209280,
+    "original-vs-regenerated-technical.pdf": 2210281
+  },
+  "historical_inputs": {
+    "books/my_imaginary_space_travel_journal/book_bible/references/panoramic-design/Pages_04-05_Panoramic_Master_SafeLayout_Review.png": "1e6d98d5a24a566d0f218450a83600ab20718799fa88604c943e6332a1e523c4",
+    "books/my_imaginary_space_travel_journal/spreads/P04_P05/references/artwork/Page_04_SafeLayout_Review_300dpi.png": "0efdcc8dfc0eb23fb94907cf882d831b1aa1501c5927e5637f33630c783a19a3",
+    "books/my_imaginary_space_travel_journal/spreads/P04_P05/references/artwork/Page_05_SafeLayout_Review_300dpi.png": "6617526ab972c83a5bef2e21651076c08ee431a2601f3dc2d3758d91a64be614"
+  },
+  "pdf_sha256": "ca518f11c9ed66efd3ece3ee9b43c02d43b46a96ff82869aa1d8f151fa6c259c",
+  "production_quality": {
+    "comparison_target_mb": [
+      1,
+      3
+    ],
+    "jpeg_quality": 85,
+    "mode": "draft",
+    "raster_ppi": 120
+  },
+  "unregistered_historical_sheets": []
+}

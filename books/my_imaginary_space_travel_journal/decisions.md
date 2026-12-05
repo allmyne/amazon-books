@@ -8,6 +8,26 @@
 - The editable typography and artwork approach is an approved experiment for pages 4–5. The typography and panel treatment remain subject to the commercial-quality and review criteria. Evaluate the final workflow and whether to require a DOCX after the pilot. [Pilot](spreads/P04_P05/pilot.md)
 - Assignment 04 routes verified exact duplicates to one repository path. Preserve the two ZIP wrappers and standalone file as supplied in ignored `incoming/`. On 2026-12-05, the owner approved ordinary Git for the current imported originals, with one byte-exact copy per unique asset, provenance and SHA-256 digests. Keep the raw packages backed up separately, leave Git LFS out of the current setup, and reassess as production artwork and revision history accumulate. [Import and provenance](sources/source_index.md)
 
+## Assignment 07 owner feedback
+
+- Approved permanently for this book: the [safe-area composition requirements](book_bible/style_guide.md#safe-area-composition), with the established 0.5 in from trim and additional visual clearance for essential content. The recovered pages 4–5 remain the commercial illustration benchmark.
+- Required for Assignment 08: the [clean and technical pilot comparisons](spreads/P04_P05/pilot.md#mandatory-pilot-comparison-package) using exact originals and actual candidate PDF previews. Evaluate applicability beyond this pilot in Assignment 09.
+- Pending: exact copy and interaction scope, provisional typography and folio treatment, mapped composition and artwork generation authorization. Confirm the neighboring references and independent reviewer for the actual handoff.
+
+## Assignment 08 first-candidate authorization
+
+The owner approved the Assignment 07 editorial content and activities, the continuous hangar-to-launch composition, the original-quality illustration direction, the proposed provisional typography and the original gold stars with editable numerals. This approval authorizes artwork generation and production of the first visual candidate and both comparison PDFs. Use manual import if local delivery fails. The pilot type decision remains provisional. The requested stopping point is owner visual feedback on the candidate and comparisons. Independent review, exact candidate approval and Git staging, commit or push are outside this run.
+
+## Assignment 08 revision 02 owner direction
+
+The owner declined v01 because the regenerated pages lost checklist illustrations, the typography looked conventional and the countdown cards looked unfinished. The [revision inventory](spreads/P04_P05/requirements.md#revision-02-visual-component-inventory) records the required original decorative features, the scope of the typography experiment and the composition corrections. Keep the approved editorial copy and two crew and cargo prompts. Present [revision 02](spreads/P04_P05/versions/v02/handover.md) for visual feedback before independent review.
+
+## Revision 03 owner direction
+
+The owner accepted the revision 02 page 4 art direction and requested an unsplit “Communications” label and better folio placement. Page 5 returns to the three original imaginative launch instructions with the new Earth-orbit conclusion. Preserve page 4's artwork and review the [lightweight revision 03 comparisons](spreads/P04_P05/versions/v03/handover.md) before further production.
+
+Adopt the studio's configurable draft, detailed review and final print modes. Preserve original native files and separate review derivatives. Use final print only after creative approval and require explicit print-quality provenance for publishing. Selective hybrid decisions for this spread are documented in the handover.
+
 ## Reconciliation and proposed resolutions
 
 | Issue and scope | Evidence | Resolution or decision needed |
@@ -27,3 +47,9 @@
 - **Before a fidelity pilot run** — Confirm the copy baseline and verify the planned interaction scope for pages 4–5. Record a licensed font candidate and version during design so the typography test is reproducible. Authorize the reviewer and define the version-specific handoff before review. The handoff can use an approved separate context or a qualified independent human reviewer.
 - **At the relevant editorial stage** — Confirm unresolved headings or exact copy, scientific changes and how to adapt sketch/passport activities. Set front- and back-matter folios, ISBN and copyright year when those pages enter production.
 - **After the pilot or before release as applicable** — Decide final type, palette specifications if useful, implementation and DOCX policy based on pilot results. Confirm actual KDP marketplace and publication metadata before release. Validate the processed page count and cover template at assembly.
+
+## Assignments 09–10 — Setup and creative approval scope
+
+The owner directed completion of the full setup before further page-by-page creative review. The [pages 4–5 v03 draft](spreads/P04_P05/versions/v03/creative-draft/candidate.pdf) remains unapproved and available for its separate unit session. The accepted v02 page 4 visual direction and the authorized pilot wording retain their recorded scope.
+
+Apply selective hybrid production per unit. Preserve illustrated panels, icons and display lettering where justified, keep functional text and controls editable where practical, and record the actual layers and exceptions. Use lightweight actual-PDF comparisons for creative review. Final print validation, independent review and exact-candidate owner approval remain separate. The proposals in the 23 production briefs are pending unless the underlying decision record expressly approves them. Book-wide typography and the path to genuine print-native detail remain open.

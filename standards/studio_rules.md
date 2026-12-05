@@ -22,3 +22,13 @@ Apply the [root instruction hierarchy](../AGENTS.md). Use the [KDP standard](ama
 ## Human approval
 
 The owner approves the book brief, visual references, substantive deviations, release versions and publication. A producer may carry out ordinary revisions within the approved brief. Follow the [review policy](review_policy.md) before calling a spread approved, replacing approved material or submitting a release.
+
+## Production quality and preservation
+
+Use [studio quality modes](production_quality.json) throughout production. Draft is the creative-development default. Detailed review is optional when inspecting finer detail. Select final print explicitly after creative approval and apply the full print requirements. Draft and detailed-review artifacts are review evidence only. They are ineligible for publishing assembly.
+
+Retain the original generated and imported artwork byte-for-byte at its native resolution. Make review derivatives locally without upscaling for creative review. Downsample and compress only the derivative. Preserve page proportions, geometry and editable text. Record native pixel dimensions and effective native PPI separately from any working or resampled grid. Keep duplicate and reproducible high-resolution derivatives out of version control under the existing storage policy.
+
+Define which lettering and graphics belong to the artwork and which should be editable or separately rendered. Preserve the commercial illustration and purposeful decorative typography. Fix live copy or a replaceable component locally where a reliable correction is possible. Document and visually check fixed lettering, with localized editing reserved for cases that require an artwork change.
+
+Before production, inventory required visual components and identify optional decoration. Maintain commercial illustration quality across the required art, icons, dimensional containers, display lettering and character identity. Select editable, separate and embedded elements by visual purpose. Preserve accepted artwork on an adjoining page wherever feasible when correcting the other side. Check continuity at the join and compare whole folios, panel interiors and essential artwork against the safe area before and after the render.

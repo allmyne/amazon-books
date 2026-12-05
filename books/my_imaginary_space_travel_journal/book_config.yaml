@@ -32,7 +32,7 @@
   "font_family": null,
   "isbn": null,
   "copyright_year": null,
-  "workflow": "hybrid_pilot_only",
+  "workflow": "selective_hybrid_per_unit",
   "legacy_regeneration": "all_units",
   "cover_in_interior": false,
   "requirements_sources": [

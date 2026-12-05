@@ -1,0 +1,1672 @@
+{
+  "additional_evidence": [
+    {
+      "checks": "art baked into raster, bleed intent, seams, legibility, print marks and overlap",
+      "evidence": "visual",
+      "status": "BLOCKED"
+    },
+    {
+      "checks": "exact-render review, rights and separate owner approval",
+      "evidence": "independent",
+      "status": "BLOCKED"
+    },
+    {
+      "checks": "full PDF/X conformance and KDP upload or proof acceptance",
+      "evidence": "unsupported",
+      "status": "BLOCKED"
+    },
+    {
+      "checks": "owner confirmation of marketplace and print settings",
+      "evidence": "edition",
+      "status": "BLOCKED"
+    }
+  ],
+  "counts": {
+    "PASS": 128
+  },
+  "findings": [
+    {
+      "expected": "readable, unrepaired and unencrypted",
+      "location": "candidate.pdf",
+      "observed": "readable, unrepaired and unencrypted",
+      "rule": "pdf.readability",
+      "status": "PASS"
+    },
+    {
+      "expected": 2,
+      "location": "candidate.pdf",
+      "observed": 2,
+      "rule": "pagination.pdf_count",
+      "status": "PASS"
+    },
+    {
+      "expected": 0,
+      "location": "candidate.pdf",
+      "observed": 0,
+      "rule": "pdf.bookmarks",
+      "status": "PASS"
+    },
+    {
+      "expected": "DRAFT",
+      "location": "candidate.pdf",
+      "observed": "DRAFT",
+      "rule": "quality.pdf_marker",
+      "status": "PASS"
+    },
+    {
+      "expected": [
+        0,
+        0,
+        441.0,
+        666.0
+      ],
+      "location": "candidate.pdf:page 4",
+      "observed": [
+        0.0,
+        0.0,
+        441.0,
+        666.0
+      ],
+      "rule": "geometry.media_box",
+      "status": "PASS"
+    },
+    {
+      "expected": [
+        [
+          0,
+          0,
+          441.0,
+          666.0
+        ],
+        0
+      ],
+      "location": "candidate.pdf:page 4",
+      "observed": [
+        [
+          0.0,
+          0.0,
+          441.0,
+          666.0
+        ],
+        0
+      ],
+      "rule": "geometry.crop_rotation",
+      "status": "PASS"
+    },
+    {
+      "expected": [
+        9.0,
+        9.0,
+        441.0,
+        657.0
+      ],
+      "location": "candidate.pdf:page 4",
+      "observed": [
+        9.0,
+        9.0,
+        441.0,
+        657.0
+      ],
+      "rule": "geometry.trim_box",
+      "status": "PASS"
+    },
+    {
+      "expected": [
+        0,
+        0,
+        441.0,
+        666.0
+      ],
+      "location": "candidate.pdf:page 4",
+      "observed": [
+        0.0,
+        0.0,
+        441.0,
+        666.0
+      ],
+      "rule": "geometry.bleed_box",
+      "status": "PASS"
+    },
+    {
+      "expected": false,
+      "location": "candidate.pdf:page 4",
+      "observed": false,
+      "rule": "pdf.annotations",
+      "status": "PASS"
+    },
+    {
+      "expected": true,
+      "location": "candidate.pdf:page 4",
+      "observed": true,
+      "rule": "image.full_canvas_coverage",
+      "status": "PASS"
+    },
+    {
+      "expected": 120,
+      "location": "candidate.pdf:page 4:image object 2",
+      "observed": [
+        117.38775510204081,
+        117.4054054054054
+      ],
+      "rule": "review.effective_ppi",
+      "status": "PASS"
+    },
+    {
+      "expected": true,
+      "location": "candidate.pdf:page 4:image object 2",
+      "observed": true,
+      "rule": "pdf.embedded_image",
+      "status": "PASS"
+    },
+    {
+      "expected": false,
+      "location": "candidate.pdf:page 4",
+      "observed": false,
+      "rule": "pdf.detected_transparency",
+      "status": "PASS"
+    },
+    {
+      "expected": "visible text",
+      "location": "candidate.pdf:page 4",
+      "observed": [
+        0,
+        1.0
+      ],
+      "rule": "pdf.visible_text",
+      "status": "PASS"
+    },
+    {
+      "expected": "visible text",
+      "location": "candidate.pdf:page 4",
+      "observed": [
+        0,
+        1.0
+      ],
+      "rule": "pdf.visible_text",
+      "status": "PASS"
+    },
+    {
+      "expected": "visible text",
+      "location": "candidate.pdf:page 4",
+      "observed": [
+        0,
+        1.0
+      ],
+      "rule": "pdf.visible_text",
+      "status": "PASS"
+    },
+    {
+      "expected": "visible text",
+      "location": "candidate.pdf:page 4",
+      "observed": [
+        0,
+        1.0
+      ],
+      "rule": "pdf.visible_text",
+      "status": "PASS"
+    },
+    {
+      "expected": "visible text",
+      "location": "candidate.pdf:page 4",
+      "observed": [
+        0,
+        1.0
+      ],
+      "rule": "pdf.visible_text",
+      "status": "PASS"
+    },
+    {
+      "expected": "visible text",
+      "location": "candidate.pdf:page 4",
+      "observed": [
+        0,
+        1.0
+      ],
+      "rule": "pdf.visible_text",
+      "status": "PASS"
+    },
+    {
+      "expected": "visible text",
+      "location": "candidate.pdf:page 4",
+      "observed": [
+        0,
+        1.0
+      ],
+      "rule": "pdf.visible_text",
+      "status": "PASS"
+    },
+    {
+      "expected": "visible text",
+      "location": "candidate.pdf:page 4",
+      "observed": [
+        0,
+        1.0
+      ],
+      "rule": "pdf.visible_text",
+      "status": "PASS"
+    },
+    {
+      "expected": "visible text",
+      "location": "candidate.pdf:page 4",
+      "observed": [
+        0,
+        1.0
+      ],
+      "rule": "pdf.visible_text",
+      "status": "PASS"
+    },
+    {
+      "expected": "visible text",
+      "location": "candidate.pdf:page 4",
+      "observed": [
+        0,
+        1.0
+      ],
+      "rule": "pdf.visible_text",
+      "status": "PASS"
+    },
+    {
+      "expected": [
+        45.0,
+        45.0,
+        405.0,
+        621.0
+      ],
+      "location": "candidate.pdf:page 4",
+      "observed": [
+        "Spacesuit",
+        [
+          288.67999267578125,
+          323.36328125,
+          365.8199462890625,
+          337.36328125
+        ]
+      ],
+      "rule": "text.safe_area_and_gutter",
+      "status": "PASS"
+    },
+    {
+      "expected": [
+        45.0,
+        45.0,
+        405.0,
+        621.0
+      ],
+      "location": "candidate.pdf:page 4",
+      "observed": [
+        "(check!)",
+        [
+          288.67999267578125,
+          338.36328125,
+          353.2340087890625,
+          352.36328125
+        ]
+      ],
+      "rule": "text.safe_area_and_gutter",
+      "status": "PASS"
+    },
+    {
+      "expected": [
+        45.0,
+        45.0,
+        405.0,
+        621.0
+      ],
+      "location": "candidate.pdf:page 4",
+      "observed": [
+        "Helmet",
+        [
+          288.67999267578125,
+          372.36328125,
+          345.4639892578125,
+          386.36328125
+        ]
+      ],
+      "rule": "text.safe_area_and_gutter",
+      "status": "PASS"
+    },
+    {
+      "expected": [
+        45.0,
+        45.0,
+        405.0,
+        621.0
+      ],
+      "location": "candidate.pdf:page 4",
+      "observed": [
+        "Communications",
+        [
+          287.67999267578125,
+          404.36328125,
+          393.63604736328125,
+          418.36328125
+        ]
+      ],
+      "rule": "text.safe_area_and_gutter",
+      "status": "PASS"
+    },
+    {
+      "expected": [
+        45.0,
+        45.0,
+        405.0,
+        621.0
+      ],
+      "location": "candidate.pdf:page 4",
+      "observed": [
+        "(test!)",
+        [
+          287.67999267578125,
+          419.36328125,
+          325.6940002441406,
+          433.36328125
+        ]
+      ],
+      "rule": "text.safe_area_and_gutter",
+      "status": "PASS"
+    },
+    {
+      "expected": [
+        45.0,
+        45.0,
+        405.0,
+        621.0
+      ],
+      "location": "candidate.pdf:page 4",
+      "observed": [
+        "Mission",
+        [
+          290.67999267578125,
+          454.36328125,
+          350.4599609375,
+          468.36328125
+        ]
+      ],
+      "rule": "text.safe_area_and_gutter",
+      "status": "PASS"
+    },
+    {
+      "expected": [
+        45.0,
+        45.0,
+        405.0,
+        621.0
+      ],
+      "location": "candidate.pdf:page 4",
+      "observed": [
+        "pack",
+        [
+          355.33197021484375,
+          454.36328125,
+          392.41796875,
+          468.36328125
+        ]
+      ],
+      "rule": "text.safe_area_and_gutter",
+      "status": "PASS"
+    },
+    {
+      "expected": [
+        45.0,
+        45.0,
+        405.0,
+        621.0
+      ],
+      "location": "candidate.pdf:page 4",
+      "observed": [
+        "(ready!)",
+        [
+          290.67999267578125,
+          469.36328125,
+          354.85601806640625,
+          483.36328125
+        ]
+      ],
+      "rule": "text.safe_area_and_gutter",
+      "status": "PASS"
+    },
+    {
+      "expected": [
+        45.0,
+        45.0,
+        405.0,
+        621.0
+      ],
+      "location": "candidate.pdf:page 4",
+      "observed": [
+        "My",
+        [
+          102.68000030517578,
+          568.36328125,
+          123.05000305175781,
+          582.36328125
+        ]
+      ],
+      "rule": "text.safe_area_and_gutter",
+      "status": "PASS"
+    },
+    {
+      "expected": [
+        45.0,
+        45.0,
+        405.0,
+        621.0
+      ],
+      "location": "candidate.pdf:page 4",
+      "observed": [
+        "co-pilot:",
+        [
+          127.50200653076172,
+          568.36328125,
+          184.2720184326172,
+          582.36328125
+        ]
+      ],
+      "rule": "text.safe_area_and_gutter",
+      "status": "PASS"
+    },
+    {
+      "expected": [
+        45.0,
+        45.0,
+        405.0,
+        621.0
+      ],
+      "location": "candidate.pdf:page 4",
+      "observed": [
+        "One",
+        [
+          102.68000030517578,
+          593.36328125,
+          131.18399047851562,
+          607.36328125
+        ]
+      ],
+      "rule": "text.safe_area_and_gutter",
+      "status": "PASS"
+    },
+    {
+      "expected": [
+        45.0,
+        45.0,
+        405.0,
+        621.0
+      ],
+      "location": "candidate.pdf:page 4",
+      "observed": [
+        "thing",
+        [
+          135.635986328125,
+          593.36328125,
+          171.6580047607422,
+          607.36328125
+        ]
+      ],
+      "rule": "text.safe_area_and_gutter",
+      "status": "PASS"
+    },
+    {
+      "expected": [
+        45.0,
+        45.0,
+        405.0,
+        621.0
+      ],
+      "location": "candidate.pdf:page 4",
+      "observed": [
+        "I",
+        [
+          176.11000061035156,
+          593.36328125,
+          180.24000549316406,
+          607.36328125
+        ]
+      ],
+      "rule": "text.safe_area_and_gutter",
+      "status": "PASS"
+    },
+    {
+      "expected": [
+        45.0,
+        45.0,
+        405.0,
+        621.0
+      ],
+      "location": "candidate.pdf:page 4",
+      "observed": [
+        "packed:",
+        [
+          184.69200134277344,
+          593.36328125,
+          240.18800354003906,
+          607.36328125
+        ]
+      ],
+      "rule": "text.safe_area_and_gutter",
+      "status": "PASS"
+    },
+    {
+      "expected": [
+        45.0,
+        45.0,
+        405.0,
+        621.0
+      ],
+      "location": "candidate.pdf:page 4",
+      "observed": [
+        "4",
+        [
+          62.68778991699219,
+          536.9241943359375,
+          75.21578979492188,
+          554.9241943359375
+        ]
+      ],
+      "rule": "text.safe_area_and_gutter",
+      "status": "PASS"
+    },
+    {
+      "expected": 7,
+      "location": "candidate.pdf:page 4",
+      "observed": 14.0,
+      "rule": "text.minimum_size",
+      "status": "PASS"
+    },
+    {
+      "expected": [],
+      "location": "candidate.pdf:page 4",
+      "observed": [],
+      "rule": "font.pdf_glyphs",
+      "status": "PASS"
+    },
+    {
+      "expected": 7,
+      "location": "candidate.pdf:page 4",
+      "observed": 14.0,
+      "rule": "text.minimum_size",
+      "status": "PASS"
+    },
+    {
+      "expected": [],
+      "location": "candidate.pdf:page 4",
+      "observed": [],
+      "rule": "font.pdf_glyphs",
+      "status": "PASS"
+    },
+    {
+      "expected": 7,
+      "location": "candidate.pdf:page 4",
+      "observed": 14.0,
+      "rule": "text.minimum_size",
+      "status": "PASS"
+    },
+    {
+      "expected": [],
+      "location": "candidate.pdf:page 4",
+      "observed": [],
+      "rule": "font.pdf_glyphs",
+      "status": "PASS"
+    },
+    {
+      "expected": 7,
+      "location": "candidate.pdf:page 4",
+      "observed": 14.0,
+      "rule": "text.minimum_size",
+      "status": "PASS"
+    },
+    {
+      "expected": [],
+      "location": "candidate.pdf:page 4",
+      "observed": [],
+      "rule": "font.pdf_glyphs",
+      "status": "PASS"
+    },
+    {
+      "expected": 7,
+      "location": "candidate.pdf:page 4",
+      "observed": 14.0,
+      "rule": "text.minimum_size",
+      "status": "PASS"
+    },
+    {
+      "expected": [],
+      "location": "candidate.pdf:page 4",
+      "observed": [],
+      "rule": "font.pdf_glyphs",
+      "status": "PASS"
+    },
+    {
+      "expected": 7,
+      "location": "candidate.pdf:page 4",
+      "observed": 14.0,
+      "rule": "text.minimum_size",
+      "status": "PASS"
+    },
+    {
+      "expected": [],
+      "location": "candidate.pdf:page 4",
+      "observed": [],
+      "rule": "font.pdf_glyphs",
+      "status": "PASS"
+    },
+    {
+      "expected": 7,
+      "location": "candidate.pdf:page 4",
+      "observed": 14.0,
+      "rule": "text.minimum_size",
+      "status": "PASS"
+    },
+    {
+      "expected": [],
+      "location": "candidate.pdf:page 4",
+      "observed": [],
+      "rule": "font.pdf_glyphs",
+      "status": "PASS"
+    },
+    {
+      "expected": 7,
+      "location": "candidate.pdf:page 4",
+      "observed": 14.0,
+      "rule": "text.minimum_size",
+      "status": "PASS"
+    },
+    {
+      "expected": [],
+      "location": "candidate.pdf:page 4",
+      "observed": [],
+      "rule": "font.pdf_glyphs",
+      "status": "PASS"
+    },
+    {
+      "expected": 7,
+      "location": "candidate.pdf:page 4",
+      "observed": 14.0,
+      "rule": "text.minimum_size",
+      "status": "PASS"
+    },
+    {
+      "expected": [],
+      "location": "candidate.pdf:page 4",
+      "observed": [],
+      "rule": "font.pdf_glyphs",
+      "status": "PASS"
+    },
+    {
+      "expected": 7,
+      "location": "candidate.pdf:page 4",
+      "observed": 18.0,
+      "rule": "text.minimum_size",
+      "status": "PASS"
+    },
+    {
+      "expected": [],
+      "location": "candidate.pdf:page 4",
+      "observed": [],
+      "rule": "font.pdf_glyphs",
+      "status": "PASS"
+    },
+    {
+      "expected": "embedded font",
+      "location": "candidate.pdf:page 4",
+      "observed": [
+        "BitstreamVeraSans-Bold",
+        true
+      ],
+      "rule": "font.pdf_embedding",
+      "status": "PASS"
+    },
+    {
+      "expected": "embedded font",
+      "location": "candidate.pdf:page 4",
+      "observed": [
+        "BitstreamVeraSans-Roman",
+        true
+      ],
+      "rule": "font.pdf_embedding",
+      "status": "PASS"
+    },
+    {
+      "expected": "complete source snapshot",
+      "location": "candidate.pdf:page 4",
+      "observed": "source snapshot validated",
+      "rule": "input.production_complete",
+      "status": "PASS"
+    },
+    {
+      "expected": "eb1f6a98dc18e63adb42018c3cbb2061735553496fc5ce9577f150091dbefcc4",
+      "location": "candidate.pdf:page 4",
+      "observed": "eb1f6a98dc18e63adb42018c3cbb2061735553496fc5ce9577f150091dbefcc4",
+      "rule": "image.composed_raster_integrity",
+      "status": "PASS"
+    },
+    {
+      "expected": [
+        {
+          "kind": "writing_line",
+          "rect": [
+            246.5,
+            580.0,
+            391.5,
+            580.0
+          ],
+          "rgb": [
+            0.06274509803921569,
+            0.13725490196078433,
+            0.2823529411764706
+          ],
+          "width": 1
+        },
+        {
+          "kind": "writing_line",
+          "rect": [
+            246.5,
+            605.0,
+            391.5,
+            605.0
+          ],
+          "rgb": [
+            0.06274509803921569,
+            0.13725490196078433,
+            0.2823529411764706
+          ],
+          "width": 1
+        }
+      ],
+      "location": "candidate.pdf:page 4",
+      "observed": [
+        {
+          "kind": "l",
+          "rect": [
+            246.5,
+            580.0,
+            391.5,
+            580.0
+          ],
+          "rgb": [
+            0.06274499744176865,
+            0.137254998087883,
+            0.282353013753891
+          ],
+          "width": 1.0
+        },
+        {
+          "kind": "l",
+          "rect": [
+            246.5,
+            605.0,
+            391.5,
+            605.0
+          ],
+          "rgb": [
+            0.06274499744176865,
+            0.137254998087883,
+            0.282353013753891
+          ],
+          "width": 1.0
+        }
+      ],
+      "rule": "layout.actual_vector_controls",
+      "status": "PASS"
+    },
+    {
+      "expected": "Spacesuit",
+      "location": "candidate.pdf:page 4",
+      "observed": "Spacesuit",
+      "rule": "text.actual_copy",
+      "status": "PASS"
+    },
+    {
+      "expected": [
+        287,
+        320,
+        394,
+        353
+      ],
+      "location": "candidate.pdf:page 4",
+      "observed": [
+        288.67999267578125,
+        323.36328125,
+        365.8199462890625,
+        337.36328125
+      ],
+      "rule": "text.box_and_clipping",
+      "status": "PASS"
+    },
+    {
+      "expected": "(check!)",
+      "location": "candidate.pdf:page 4",
+      "observed": "(check!)",
+      "rule": "text.actual_copy",
+      "status": "PASS"
+    },
+    {
+      "expected": [
+        287,
+        320,
+        394,
+        353
+      ],
+      "location": "candidate.pdf:page 4",
+      "observed": [
+        288.67999267578125,
+        338.36328125,
+        353.2340087890625,
+        352.36328125
+      ],
+      "rule": "text.box_and_clipping",
+      "status": "PASS"
+    },
+    {
+      "expected": "Helmet",
+      "location": "candidate.pdf:page 4",
+      "observed": "Helmet",
+      "rule": "text.actual_copy",
+      "status": "PASS"
+    },
+    {
+      "expected": [
+        287,
+        369,
+        394,
+        390
+      ],
+      "location": "candidate.pdf:page 4",
+      "observed": [
+        288.67999267578125,
+        372.36328125,
+        345.4639892578125,
+        386.36328125
+      ],
+      "rule": "text.box_and_clipping",
+      "status": "PASS"
+    },
+    {
+      "expected": "Communications",
+      "location": "candidate.pdf:page 4",
+      "observed": "Communications",
+      "rule": "text.actual_copy",
+      "status": "PASS"
+    },
+    {
+      "expected": [
+        286,
+        401,
+        396,
+        436
+      ],
+      "location": "candidate.pdf:page 4",
+      "observed": [
+        287.67999267578125,
+        404.36328125,
+        393.63604736328125,
+        418.36328125
+      ],
+      "rule": "text.box_and_clipping",
+      "status": "PASS"
+    },
+    {
+      "expected": "(test!)",
+      "location": "candidate.pdf:page 4",
+      "observed": "(test!)",
+      "rule": "text.actual_copy",
+      "status": "PASS"
+    },
+    {
+      "expected": [
+        286,
+        401,
+        396,
+        436
+      ],
+      "location": "candidate.pdf:page 4",
+      "observed": [
+        287.67999267578125,
+        419.36328125,
+        325.6940002441406,
+        433.36328125
+      ],
+      "rule": "text.box_and_clipping",
+      "status": "PASS"
+    },
+    {
+      "expected": "Mission pack",
+      "location": "candidate.pdf:page 4",
+      "observed": "Mission pack",
+      "rule": "text.actual_copy",
+      "status": "PASS"
+    },
+    {
+      "expected": [
+        289,
+        451,
+        395,
+        484
+      ],
+      "location": "candidate.pdf:page 4",
+      "observed": [
+        290.67999267578125,
+        454.36328125,
+        392.41796875,
+        468.36328125
+      ],
+      "rule": "text.box_and_clipping",
+      "status": "PASS"
+    },
+    {
+      "expected": "(ready!)",
+      "location": "candidate.pdf:page 4",
+      "observed": "(ready!)",
+      "rule": "text.actual_copy",
+      "status": "PASS"
+    },
+    {
+      "expected": [
+        289,
+        451,
+        395,
+        484
+      ],
+      "location": "candidate.pdf:page 4",
+      "observed": [
+        290.67999267578125,
+        469.36328125,
+        354.85601806640625,
+        483.36328125
+      ],
+      "rule": "text.box_and_clipping",
+      "status": "PASS"
+    },
+    {
+      "expected": "My co-pilot:",
+      "location": "candidate.pdf:page 4",
+      "observed": "My co-pilot:",
+      "rule": "text.actual_copy",
+      "status": "PASS"
+    },
+    {
+      "expected": [
+        101,
+        565,
+        242,
+        585
+      ],
+      "location": "candidate.pdf:page 4",
+      "observed": [
+        102.68000030517578,
+        568.36328125,
+        184.2720184326172,
+        582.36328125
+      ],
+      "rule": "text.box_and_clipping",
+      "status": "PASS"
+    },
+    {
+      "expected": "One thing I packed:",
+      "location": "candidate.pdf:page 4",
+      "observed": "One thing I packed:",
+      "rule": "text.actual_copy",
+      "status": "PASS"
+    },
+    {
+      "expected": [
+        101,
+        590,
+        242,
+        610
+      ],
+      "location": "candidate.pdf:page 4",
+      "observed": [
+        102.68000030517578,
+        593.36328125,
+        240.18800354003906,
+        607.36328125
+      ],
+      "rule": "text.box_and_clipping",
+      "status": "PASS"
+    },
+    {
+      "expected": "4",
+      "location": "candidate.pdf:page 4",
+      "observed": "4",
+      "rule": "text.actual_copy",
+      "status": "PASS"
+    },
+    {
+      "expected": [
+        54.7,
+        532.6,
+        83.2,
+        557.4000000000001
+      ],
+      "location": "candidate.pdf:page 4",
+      "observed": [
+        62.68778991699219,
+        536.9241943359375,
+        75.21578979492188,
+        554.9241943359375
+      ],
+      "rule": "text.box_and_clipping",
+      "status": "PASS"
+    },
+    {
+      "expected": [],
+      "location": "candidate.pdf:page 4",
+      "observed": [],
+      "rule": "text.unexpected_spans",
+      "status": "PASS"
+    },
+    {
+      "expected": [
+        45.0,
+        45.0,
+        405.0,
+        621.0
+      ],
+      "location": "books/my_imaginary_space_travel_journal/spreads/P04_P05/versions/v03/layout.json:elements[0]",
+      "observed": [
+        287,
+        320,
+        394,
+        353
+      ],
+      "rule": "layout.body",
+      "status": "PASS"
+    },
+    {
+      "expected": [
+        45.0,
+        45.0,
+        405.0,
+        621.0
+      ],
+      "location": "books/my_imaginary_space_travel_journal/spreads/P04_P05/versions/v03/layout.json:elements[1]",
+      "observed": [
+        287,
+        369,
+        394,
+        390
+      ],
+      "rule": "layout.body",
+      "status": "PASS"
+    },
+    {
+      "expected": [
+        45.0,
+        45.0,
+        405.0,
+        621.0
+      ],
+      "location": "books/my_imaginary_space_travel_journal/spreads/P04_P05/versions/v03/layout.json:elements[2]",
+      "observed": [
+        286,
+        401,
+        396,
+        436
+      ],
+      "rule": "layout.body",
+      "status": "PASS"
+    },
+    {
+      "expected": [
+        45.0,
+        45.0,
+        405.0,
+        621.0
+      ],
+      "location": "books/my_imaginary_space_travel_journal/spreads/P04_P05/versions/v03/layout.json:elements[3]",
+      "observed": [
+        289,
+        451,
+        395,
+        484
+      ],
+      "rule": "layout.body",
+      "status": "PASS"
+    },
+    {
+      "expected": [
+        45.0,
+        45.0,
+        405.0,
+        621.0
+      ],
+      "location": "books/my_imaginary_space_travel_journal/spreads/P04_P05/versions/v03/layout.json:elements[4]",
+      "observed": [
+        101,
+        565,
+        242,
+        585
+      ],
+      "rule": "layout.body",
+      "status": "PASS"
+    },
+    {
+      "expected": [
+        45.0,
+        45.0,
+        405.0,
+        621.0
+      ],
+      "location": "books/my_imaginary_space_travel_journal/spreads/P04_P05/versions/v03/layout.json:elements[5]",
+      "observed": [
+        246,
+        578,
+        392,
+        582
+      ],
+      "rule": "layout.writing_line",
+      "status": "PASS"
+    },
+    {
+      "expected": [
+        45.0,
+        45.0,
+        405.0,
+        621.0
+      ],
+      "location": "books/my_imaginary_space_travel_journal/spreads/P04_P05/versions/v03/layout.json:elements[6]",
+      "observed": [
+        101,
+        590,
+        242,
+        610
+      ],
+      "rule": "layout.body",
+      "status": "PASS"
+    },
+    {
+      "expected": [
+        45.0,
+        45.0,
+        405.0,
+        621.0
+      ],
+      "location": "books/my_imaginary_space_travel_journal/spreads/P04_P05/versions/v03/layout.json:elements[7]",
+      "observed": [
+        246,
+        603,
+        392,
+        607
+      ],
+      "rule": "layout.writing_line",
+      "status": "PASS"
+    },
+    {
+      "expected": [
+        45.0,
+        45.0,
+        405.0,
+        621.0
+      ],
+      "location": "books/my_imaginary_space_travel_journal/spreads/P04_P05/versions/v03/layout.json:elements[9]",
+      "observed": [
+        209,
+        329,
+        225,
+        345
+      ],
+      "rule": "layout.image",
+      "status": "PASS"
+    },
+    {
+      "expected": [
+        45.0,
+        45.0,
+        405.0,
+        621.0
+      ],
+      "location": "books/my_imaginary_space_travel_journal/spreads/P04_P05/versions/v03/layout.json:elements[10]",
+      "observed": [
+        209,
+        370,
+        225,
+        386
+      ],
+      "rule": "layout.image",
+      "status": "PASS"
+    },
+    {
+      "expected": [
+        45.0,
+        45.0,
+        405.0,
+        621.0
+      ],
+      "location": "books/my_imaginary_space_travel_journal/spreads/P04_P05/versions/v03/layout.json:elements[11]",
+      "observed": [
+        209,
+        413,
+        225,
+        429
+      ],
+      "rule": "layout.image",
+      "status": "PASS"
+    },
+    {
+      "expected": [
+        45.0,
+        45.0,
+        405.0,
+        621.0
+      ],
+      "location": "books/my_imaginary_space_travel_journal/spreads/P04_P05/versions/v03/layout.json:elements[12]",
+      "observed": [
+        210,
+        458,
+        226,
+        474
+      ],
+      "rule": "layout.image",
+      "status": "PASS"
+    },
+    {
+      "expected": [
+        45.0,
+        45.0,
+        405.0,
+        621.0
+      ],
+      "location": "books/my_imaginary_space_travel_journal/spreads/P04_P05/versions/v03/layout.json:folios[4]",
+      "observed": [
+        51.0,
+        529.7,
+        90.6,
+        566.0
+      ],
+      "rule": "layout.badge",
+      "status": "PASS"
+    },
+    {
+      "expected": [
+        0,
+        0,
+        441.0,
+        666.0
+      ],
+      "location": "candidate.pdf:page 5",
+      "observed": [
+        0.0,
+        0.0,
+        441.0,
+        666.0
+      ],
+      "rule": "geometry.media_box",
+      "status": "PASS"
+    },
+    {
+      "expected": [
+        [
+          0,
+          0,
+          441.0,
+          666.0
+        ],
+        0
+      ],
+      "location": "candidate.pdf:page 5",
+      "observed": [
+        [
+          0.0,
+          0.0,
+          441.0,
+          666.0
+        ],
+        0
+      ],
+      "rule": "geometry.crop_rotation",
+      "status": "PASS"
+    },
+    {
+      "expected": [
+        0,
+        9.0,
+        432.0,
+        657.0
+      ],
+      "location": "candidate.pdf:page 5",
+      "observed": [
+        0.0,
+        9.0,
+        432.0,
+        657.0
+      ],
+      "rule": "geometry.trim_box",
+      "status": "PASS"
+    },
+    {
+      "expected": [
+        0,
+        0,
+        441.0,
+        666.0
+      ],
+      "location": "candidate.pdf:page 5",
+      "observed": [
+        0.0,
+        0.0,
+        441.0,
+        666.0
+      ],
+      "rule": "geometry.bleed_box",
+      "status": "PASS"
+    },
+    {
+      "expected": false,
+      "location": "candidate.pdf:page 5",
+      "observed": false,
+      "rule": "pdf.annotations",
+      "status": "PASS"
+    },
+    {
+      "expected": true,
+      "location": "candidate.pdf:page 5",
+      "observed": true,
+      "rule": "image.full_canvas_coverage",
+      "status": "PASS"
+    },
+    {
+      "expected": 120,
+      "location": "candidate.pdf:page 5:image object 4",
+      "observed": [
+        117.38775510204081,
+        117.4054054054054
+      ],
+      "rule": "review.effective_ppi",
+      "status": "PASS"
+    },
+    {
+      "expected": true,
+      "location": "candidate.pdf:page 5:image object 4",
+      "observed": true,
+      "rule": "pdf.embedded_image",
+      "status": "PASS"
+    },
+    {
+      "expected": false,
+      "location": "candidate.pdf:page 5",
+      "observed": false,
+      "rule": "pdf.detected_transparency",
+      "status": "PASS"
+    },
+    {
+      "expected": "visible text",
+      "location": "candidate.pdf:page 5",
+      "observed": [
+        0,
+        1.0
+      ],
+      "rule": "pdf.visible_text",
+      "status": "PASS"
+    },
+    {
+      "expected": "visible text",
+      "location": "candidate.pdf:page 5",
+      "observed": [
+        0,
+        1.0
+      ],
+      "rule": "pdf.visible_text",
+      "status": "PASS"
+    },
+    {
+      "expected": [
+        36.0,
+        45.0,
+        396.0,
+        621.0
+      ],
+      "location": "candidate.pdf:page 5",
+      "observed": [
+        "First",
+        [
+          177.41409301757812,
+          486.36328125,
+          213.70208740234375,
+          500.36328125
+        ]
+      ],
+      "rule": "text.safe_area_and_gutter",
+      "status": "PASS"
+    },
+    {
+      "expected": [
+        36.0,
+        45.0,
+        396.0,
+        621.0
+      ],
+      "location": "candidate.pdf:page 5",
+      "observed": [
+        "stop:",
+        [
+          218.57408142089844,
+          486.36328125,
+          258.83807373046875,
+          500.36328125
+        ]
+      ],
+      "rule": "text.safe_area_and_gutter",
+      "status": "PASS"
+    },
+    {
+      "expected": [
+        36.0,
+        45.0,
+        396.0,
+        621.0
+      ],
+      "location": "candidate.pdf:page 5",
+      "observed": [
+        "Earth",
+        [
+          263.7100830078125,
+          486.36328125,
+          306.2840881347656,
+          500.36328125
+        ]
+      ],
+      "rule": "text.safe_area_and_gutter",
+      "status": "PASS"
+    },
+    {
+      "expected": [
+        36.0,
+        45.0,
+        396.0,
+        621.0
+      ],
+      "location": "candidate.pdf:page 5",
+      "observed": [
+        "orbit!",
+        [
+          311.1560974121094,
+          486.36328125,
+          355.5780944824219,
+          500.36328125
+        ]
+      ],
+      "rule": "text.safe_area_and_gutter",
+      "status": "PASS"
+    },
+    {
+      "expected": [
+        36.0,
+        45.0,
+        396.0,
+        621.0
+      ],
+      "location": "candidate.pdf:page 5",
+      "observed": [
+        "5",
+        [
+          356.0877990722656,
+          565.9241943359375,
+          368.6158142089844,
+          583.9241943359375
+        ]
+      ],
+      "rule": "text.safe_area_and_gutter",
+      "status": "PASS"
+    },
+    {
+      "expected": 7,
+      "location": "candidate.pdf:page 5",
+      "observed": 14.0,
+      "rule": "text.minimum_size",
+      "status": "PASS"
+    },
+    {
+      "expected": [],
+      "location": "candidate.pdf:page 5",
+      "observed": [],
+      "rule": "font.pdf_glyphs",
+      "status": "PASS"
+    },
+    {
+      "expected": 7,
+      "location": "candidate.pdf:page 5",
+      "observed": 18.0,
+      "rule": "text.minimum_size",
+      "status": "PASS"
+    },
+    {
+      "expected": [],
+      "location": "candidate.pdf:page 5",
+      "observed": [],
+      "rule": "font.pdf_glyphs",
+      "status": "PASS"
+    },
+    {
+      "expected": "embedded font",
+      "location": "candidate.pdf:page 5",
+      "observed": [
+        "BitstreamVeraSans-Bold",
+        true
+      ],
+      "rule": "font.pdf_embedding",
+      "status": "PASS"
+    },
+    {
+      "expected": "complete source snapshot",
+      "location": "candidate.pdf:page 5",
+      "observed": "source snapshot validated",
+      "rule": "input.production_complete",
+      "status": "PASS"
+    },
+    {
+      "expected": "f8bf452cca91f028670883377191c879202fb776913bcf2ebd7f5b1ece958b3f",
+      "location": "candidate.pdf:page 5",
+      "observed": "f8bf452cca91f028670883377191c879202fb776913bcf2ebd7f5b1ece958b3f",
+      "rule": "image.composed_raster_integrity",
+      "status": "PASS"
+    },
+    {
+      "expected": [],
+      "location": "candidate.pdf:page 5",
+      "observed": [],
+      "rule": "layout.actual_vector_controls",
+      "status": "PASS"
+    },
+    {
+      "expected": "First stop: Earth orbit!",
+      "location": "candidate.pdf:page 5",
+      "observed": "First stop: Earth orbit!",
+      "rule": "text.actual_copy",
+      "status": "PASS"
+    },
+    {
+      "expected": [
+        174,
+        483,
+        359,
+        506
+      ],
+      "location": "candidate.pdf:page 5",
+      "observed": [
+        177.41409301757812,
+        486.36328125,
+        355.5780944824219,
+        500.36328125
+      ],
+      "rule": "text.box_and_clipping",
+      "status": "PASS"
+    },
+    {
+      "expected": "5",
+      "location": "candidate.pdf:page 5",
+      "observed": "5",
+      "rule": "text.actual_copy",
+      "status": "PASS"
+    },
+    {
+      "expected": [
+        348.09999999999997,
+        561.6,
+        376.59999999999997,
+        586.4000000000001
+      ],
+      "location": "candidate.pdf:page 5",
+      "observed": [
+        356.0877990722656,
+        565.9241943359375,
+        368.6158142089844,
+        583.9241943359375
+      ],
+      "rule": "text.box_and_clipping",
+      "status": "PASS"
+    },
+    {
+      "expected": [],
+      "location": "candidate.pdf:page 5",
+      "observed": [],
+      "rule": "text.unexpected_spans",
+      "status": "PASS"
+    },
+    {
+      "expected": [
+        36.0,
+        45.0,
+        396.0,
+        621.0
+      ],
+      "location": "books/my_imaginary_space_travel_journal/spreads/P04_P05/versions/v03/layout.json:elements[8]",
+      "observed": [
+        174,
+        483,
+        359,
+        506
+      ],
+      "rule": "layout.body",
+      "status": "PASS"
+    },
+    {
+      "expected": [
+        36.0,
+        45.0,
+        396.0,
+        621.0
+      ],
+      "location": "books/my_imaginary_space_travel_journal/spreads/P04_P05/versions/v03/layout.json:folios[5]",
+      "observed": [
+        344.4,
+        558.7,
+        384.0,
+        595.0
+      ],
+      "rule": "layout.badge",
+      "status": "PASS"
+    }
+  ],
+  "measurement_precision_ppi": 0.001,
+  "measurement_precision_pt": 0.001,
+  "production_quality": {
+    "comparison_target_mb": [
+      1,
+      3
+    ],
+    "jpeg_quality": 85,
+    "mode": "draft",
+    "raster_ppi": 120
+  },
+  "status": "PASS"
+}

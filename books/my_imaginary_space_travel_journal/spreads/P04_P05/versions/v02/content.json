@@ -1,0 +1,28 @@
+{
+  "approved_label_text": {
+    "comms": "Communications (test!)"
+  },
+  "blocks": {
+    "cargo": "One thing I packed:",
+    "comms": "Communica-\ntions (test!)",
+    "copilot": "My co-pilot:",
+    "helmet": "Helmet",
+    "one": "1",
+    "orbit": "First stop: Earth orbit!",
+    "pack": "Mission pack (ready!)",
+    "prelaunch": "Check the rocket! Buckle up!",
+    "suit": "Spacesuit (check!)",
+    "three": "3",
+    "two": "2"
+  },
+  "display_text_in_artwork": {
+    "checklist_heading": "My Mission Checklist",
+    "countdown_heading": "Launch Countdown!",
+    "liftoff": "Lift off!",
+    "manifest_heading": "Crew & Cargo",
+    "mission_bubble": "I’m getting ready for my space journey around the Solar System!",
+    "mission_title": "Mission Preparation & Launch"
+  },
+  "schema_version": 1,
+  "status": "owner_approved_for_pilot"
+}

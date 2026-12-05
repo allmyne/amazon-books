@@ -1,0 +1,400 @@
+{
+  "schema_version": 1,
+  "edition_id": "space-travel-journal-premium-color-6x9-42p",
+  "unit": "P04_P05",
+  "pages": [
+    4,
+    5
+  ],
+  "metadata": {
+    "title": "My Imaginary Space Travel Journal | Pages 4–5 | visual candidate v01",
+    "author": "Oana Bucur",
+    "subject": "Owner visual review only. Source artwork resampled from approximately 118 native PPI."
+  },
+  "background": {
+    "path": "books/my_imaginary_space_travel_journal/build/pilot-v01/art-visual-proof-300-grid.png",
+    "provenance": {
+      "provider": "OpenAI image generation",
+      "generated_for": "owner visual feedback only",
+      "date": "2026-12-05",
+      "tool_output_name": "exec-120d59e6-221c-424f-ae30-689a35807b2a.png",
+      "original_source": "books/my_imaginary_space_travel_journal/spreads/P04_P05/versions/v01/art-original.png",
+      "original_sha256": "0e8eccc1373c1d657b794ea4b111a5a019950c43a0b96aff243477ac009b4179",
+      "native_pixels": [
+        1442,
+        1091
+      ],
+      "native_placed_ppi": [
+        117.71428571428571,
+        117.72972972972973
+      ],
+      "crop_px": [
+        0,
+        1,
+        1442,
+        1090
+      ],
+      "resampled_pixels": [
+        3676,
+        2775
+      ],
+      "resampler": "Pillow Lanczos",
+      "resampling_scope": "Visual review only. The output grid measures 300 PPI. Interpolation does not add native detail.",
+      "prompt_path": "books/my_imaginary_space_travel_journal/spreads/P04_P05/versions/v01/generation-prompt.txt",
+      "prompt_sha256": "f0baaf903887980e71d4e074165bb82e94e499bc22cb67f7b60fc8aa4e4058a0",
+      "references": {
+        "books/my_imaginary_space_travel_journal/book_bible/references/character/Meet_Your_Mission_Page03_KDP_Refined_artwork.png": "3fa5b4195dfbf1c581a090315cdb24e14187cd0f0cdaca630ab368dc5c06d8ff",
+        "books/my_imaginary_space_travel_journal/book_bible/references/panoramic-design/Pages_04-05_Panoramic_Master_SafeLayout_Review.png": "1e6d98d5a24a566d0f218450a83600ab20718799fa88604c943e6332a1e523c4"
+      }
+    }
+  },
+  "fonts": {
+    "Vera/regular": {
+      "path": "books/my_imaginary_space_travel_journal/spreads/P04_P05/versions/v01/Vera.ttf",
+      "version": "Bitstream Vera Sans 1.10",
+      "license": "books/my_imaginary_space_travel_journal/spreads/P04_P05/reviews/assignment-07/bitstream-vera-license.txt",
+      "embedding_permitted": true
+    },
+    "Vera/bold": {
+      "path": "books/my_imaginary_space_travel_journal/spreads/P04_P05/versions/v01/VeraBd.ttf",
+      "version": "Bitstream Vera Sans 1.10",
+      "license": "books/my_imaginary_space_travel_journal/spreads/P04_P05/reviews/assignment-07/bitstream-vera-license.txt",
+      "embedding_permitted": true
+    }
+  },
+  "styles": {
+    "title": {
+      "family": "Vera",
+      "weight": "bold",
+      "size_pt": 25,
+      "line_spacing_pt": 28,
+      "paragraph_spacing_pt": 0,
+      "align": "center",
+      "color": "#102348"
+    },
+    "heading": {
+      "family": "Vera",
+      "weight": "bold",
+      "size_pt": 22,
+      "line_spacing_pt": 24,
+      "paragraph_spacing_pt": 0,
+      "align": "center",
+      "color": "#102348"
+    },
+    "body": {
+      "family": "Vera",
+      "weight": "regular",
+      "size_pt": 14,
+      "line_spacing_pt": 17,
+      "paragraph_spacing_pt": 0,
+      "align": "left",
+      "color": "#102348"
+    },
+    "bubble": {
+      "family": "Vera",
+      "weight": "regular",
+      "size_pt": 14,
+      "line_spacing_pt": 17,
+      "paragraph_spacing_pt": 0,
+      "align": "center",
+      "color": "#102348"
+    },
+    "number": {
+      "family": "Vera",
+      "weight": "bold",
+      "size_pt": 24,
+      "line_spacing_pt": 26,
+      "paragraph_spacing_pt": 0,
+      "align": "center",
+      "color": "#102348"
+    },
+    "folio": {
+      "family": "Vera",
+      "weight": "bold",
+      "size_pt": 20,
+      "line_spacing_pt": 22,
+      "paragraph_spacing_pt": 0,
+      "align": "center",
+      "color": "#102348"
+    },
+    "navy_plaque": {
+      "family": "Vera",
+      "weight": "bold",
+      "size_pt": 25,
+      "line_spacing_pt": 28,
+      "paragraph_spacing_pt": 0,
+      "align": "center",
+      "color": "#FFF7CC"
+    },
+    "roundel": {
+      "family": "Vera",
+      "weight": "bold",
+      "size_pt": 24,
+      "line_spacing_pt": 26,
+      "paragraph_spacing_pt": 0,
+      "align": "center",
+      "color": "#FFFFFF"
+    }
+  },
+  "elements": [
+    {
+      "kind": "heading",
+      "space": "page",
+      "page": 4,
+      "box": [
+        79,
+        52,
+        375,
+        115
+      ],
+      "block": "mission_title",
+      "style": "navy_plaque"
+    },
+    {
+      "kind": "bubble",
+      "space": "page",
+      "page": 4,
+      "box": [
+        208,
+        146,
+        365,
+        215
+      ],
+      "block": "mission_bubble",
+      "style": "bubble"
+    },
+    {
+      "kind": "heading",
+      "space": "page",
+      "page": 4,
+      "box": [
+        208,
+        273,
+        371,
+        328
+      ],
+      "block": "checklist_heading",
+      "style": "heading"
+    },
+    {
+      "kind": "checklist",
+      "space": "page",
+      "page": 4,
+      "box": [
+        211,
+        333,
+        371,
+        496
+      ],
+      "items": [
+        "suit",
+        "helmet",
+        "comms",
+        "pack"
+      ],
+      "style": "body",
+      "color": "#102348",
+      "checkbox_pt": 12,
+      "gap_pt": 12,
+      "stroke_pt": 1
+    },
+    {
+      "kind": "heading",
+      "space": "page",
+      "page": 4,
+      "box": [
+        104,
+        553,
+        365,
+        581
+      ],
+      "block": "manifest_heading",
+      "style": "heading"
+    },
+    {
+      "kind": "body",
+      "space": "page",
+      "page": 4,
+      "box": [
+        104,
+        579,
+        236,
+        599
+      ],
+      "block": "copilot",
+      "style": "body"
+    },
+    {
+      "kind": "writing_line",
+      "space": "page",
+      "page": 4,
+      "box": [
+        238,
+        591,
+        367,
+        594
+      ],
+      "color": "#102348",
+      "stroke_pt": 1
+    },
+    {
+      "kind": "body",
+      "space": "page",
+      "page": 4,
+      "box": [
+        104,
+        599,
+        257,
+        619
+      ],
+      "block": "cargo",
+      "style": "body"
+    },
+    {
+      "kind": "writing_line",
+      "space": "page",
+      "page": 4,
+      "box": [
+        258,
+        610,
+        367,
+        613
+      ],
+      "color": "#102348",
+      "stroke_pt": 1
+    },
+    {
+      "kind": "heading",
+      "space": "page",
+      "page": 5,
+      "box": [
+        152,
+        53,
+        373,
+        114
+      ],
+      "block": "countdown_heading",
+      "style": "title"
+    },
+    {
+      "kind": "body",
+      "space": "page",
+      "page": 5,
+      "box": [
+        161,
+        148,
+        384,
+        172
+      ],
+      "block": "prelaunch",
+      "style": "bubble"
+    },
+    {
+      "kind": "label",
+      "space": "page",
+      "page": 5,
+      "box": [
+        169,
+        202,
+        209,
+        234
+      ],
+      "block": "three",
+      "style": "roundel"
+    },
+    {
+      "kind": "label",
+      "space": "page",
+      "page": 5,
+      "box": [
+        169,
+        263,
+        209,
+        295
+      ],
+      "block": "two",
+      "style": "roundel"
+    },
+    {
+      "kind": "label",
+      "space": "page",
+      "page": 5,
+      "box": [
+        169,
+        326,
+        209,
+        358
+      ],
+      "block": "one",
+      "style": "roundel"
+    },
+    {
+      "kind": "heading",
+      "space": "page",
+      "page": 5,
+      "box": [
+        185,
+        438,
+        360,
+        472
+      ],
+      "block": "liftoff",
+      "style": "title"
+    },
+    {
+      "kind": "body",
+      "space": "page",
+      "page": 5,
+      "box": [
+        151,
+        504,
+        379,
+        538
+      ],
+      "block": "orbit",
+      "style": "bubble"
+    }
+  ],
+  "folios": {
+    "4": {
+      "mode": "badge",
+      "path": "books/my_imaginary_space_travel_journal/book_bible/references/page-number/Page_Number_Badge_Blank_Master.png",
+      "style": "folio",
+      "flatten_to_background": true,
+      "size_pt": [
+        43.2,
+        39.6
+      ],
+      "offset_from_safe_pt": [
+        8,
+        8
+      ],
+      "numeral_box_pt": [
+        4.1,
+        3.2,
+        35.1,
+        30.2
+      ]
+    },
+    "5": {
+      "mode": "badge",
+      "path": "books/my_imaginary_space_travel_journal/book_bible/references/page-number/Page_Number_Badge_Blank_Master.png",
+      "style": "folio",
+      "flatten_to_background": true,
+      "size_pt": [
+        43.2,
+        39.6
+      ],
+      "offset_from_safe_pt": [
+        8,
+        8
+      ],
+      "numeral_box_pt": [
+        4.1,
+        3.2,
+        35.1,
+        30.2
+      ]
+    }
+  }
+}

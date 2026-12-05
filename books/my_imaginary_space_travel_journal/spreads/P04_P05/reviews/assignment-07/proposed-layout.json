@@ -1,0 +1,58 @@
+{
+  "status": "proposed_owner_approval_pending",
+  "units": "pt",
+  "origin": "top_left_on_exported_page",
+  "media": [0, 0, 441, 666],
+  "spread_seam_x": 441,
+  "spread_center_exclusion_x": [405, 477],
+  "font": "Bitstream Vera Sans 1.10",
+  "styles": {
+    "title": ["bold", 25, 28, "center"],
+    "heading": ["bold", 22, 24, "center"],
+    "body": ["regular", 14, 17, "left"],
+    "bubble": ["regular", 14, 17, "center"],
+    "number": ["bold", 24, 26, "center"],
+    "folio": ["bold", 20, 22, "center"]
+  },
+  "regions": {
+    "4": [
+      ["heading", "mission_title", "title", [57, 57, 394, 119]],
+      ["bubble", "mission_bubble", "bubble", [218, 145, 385, 217]],
+      ["heading", "checklist_heading", "heading", [215, 235, 389, 289]],
+      ["checklist", ["suit", "helmet", "comms", "pack"], "body", [220, 296, 385, 462]],
+      ["heading", "manifest_heading", "heading", [111, 477, 388, 506]],
+      ["body", "copilot", "body", [114, 512, 255, 534]],
+      ["writing_line", null, null, [258, 529, 386, 532]],
+      ["body", "cargo", "body", [114, 541, 255, 563]],
+      ["writing_line", null, null, [258, 558, 386, 561]]
+    ],
+    "5": [
+      ["heading", "countdown_heading", "title", [53, 57, 384, 119]],
+      ["body", "prelaunch", "bubble", [197, 138, 359, 179]],
+      ["label", "three", "number", [185, 204, 374, 235]],
+      ["label", "two", "number", [185, 263, 374, 294]],
+      ["label", "one", "number", [185, 322, 374, 353]],
+      ["heading", "liftoff", "title", [175, 414, 381, 449]],
+      ["body", "orbit", "bubble", [168, 459, 385, 483]]
+    ]
+  },
+  "composition": {
+    "4": {
+      "Astronaut / helmet / plush": [53, 142, 205, 470],
+      "Blue and gold title plaque": [50, 49, 400, 127],
+      "Cream speech bubble": [203, 133, 397, 225],
+      "Clipped cream checklist": [205, 226, 397, 469],
+      "Cargo tag with writing area": [105, 472, 396, 568]
+    },
+    "5": {
+      "Rocket and tower": [52, 141, 151, 430],
+      "Cream launch marquee": [46, 49, 390, 125],
+      "Preparation strip": [173, 130, 389, 180],
+      "Three inset cards": [174, 193, 386, 370],
+      "Liftoff callout": [155, 401, 390, 492],
+      "Cargo cases": [55, 442, 144, 542]
+    }
+  },
+  "controls": {"checkbox_pt": 12, "gap_pt": 23, "stroke_pt": 1, "writing_line_pt": 1},
+  "folios": {"asset_size_pt": [43.2, 39.6], "offset_from_safe_pt": [8, 8], "numeral_box_pt": [4.1, 3.2, 35.1, 30.2], "optical_offset_from_badge_center_pt": [-2, -3.1], "4": [53, 573.4, 96.2, 613], "5": [344.8, 573.4, 388, 613]}
+}

@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "status": "owner_approved_for_pilot",
+  "blocks": {
+    "mission_title": "Mission Preparation & Launch",
+    "mission_bubble": "I’m getting ready for my space journey around the Solar System!",
+    "checklist_heading": "My Mission Checklist",
+    "suit": "Spacesuit (check!)",
+    "helmet": "Helmet",
+    "comms": "Communications (test!)",
+    "pack": "Mission pack (ready!)",
+    "manifest_heading": "Crew & Cargo",
+    "copilot": "My co-pilot:",
+    "cargo": "One thing I packed:",
+    "countdown_heading": "Launch Countdown!",
+    "prelaunch": "Check the rocket! Buckle up!",
+    "three": "3",
+    "two": "2",
+    "one": "1",
+    "liftoff": "Lift off!",
+    "orbit": "First stop: Earth orbit!"
+  }
+}

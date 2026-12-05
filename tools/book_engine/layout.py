@@ -2,6 +2,7 @@
 
 from .geometry import EPS, contains, number, rectangle
 from .images import inspect, metrics, open_image, prepare
+from .quality import review_mode
 from .typography import color, place_text
 from .workspace import field, require
 
@@ -14,7 +15,7 @@ def valid_pages(pages, expected, where):
     require(pages == sorted(pages), "pagination.order", where, pages, "increasing physical order")
 
 
-def plan(sources, profile, layout_path, content_path):
+def plan(sources, profile, layout_path, content_path, *, quality=None):
     layout = sources.json(layout_path)
     content = sources.json(content_path)
     geometry = profile.geometry
@@ -39,11 +40,20 @@ def plan(sources, profile, layout_path, content_path):
     background = field(layout, "background", layout_path, dict)
     art = field(background, "path", layout_path, str)
     art_raw = sources.read(art)
-    backgrounds, process = prepare(art_raw, art, geometry, len(pages), background.get("crop_px"))
+    backgrounds, process = prepare(art_raw, art, geometry, len(pages), background.get("crop_px"),
+                                   raster_ppi=quality["raster_ppi"] if review_mode(quality) else None)
+    if quality is not None and not review_mode(quality):
+        provenance = background.get("provenance")
+        native = provenance.get("native_placed_ppi") if isinstance(provenance, dict) else None
+        if native is not None:
+            min_native = min(number(item, art) for item in native) if isinstance(native, list) and native else 0
+            require(min_native + EPS >= profile.minimum_ppi, "image.native_ppi", art, native,
+                    profile.minimum_ppi)
     process["input"] = inspect(art_raw, art, provenance=background.get("provenance"))
     plans = {page: dict(boxes=[], lines=[], vectors=[], images=[], checks=[]) for page in pages}
     for page, page_art in zip(pages, backgrounds):
-        density(plans[page], profile, metrics(page_art, geometry.media), f"{art}:page {page}")
+        if not review_mode(quality):
+            density(plans[page], profile, metrics(page_art, geometry.media), f"{art}:page {page}")
         plans[page]["background"] = page_art
     used = set()
     for i, element in enumerate(field(layout, "elements", layout_path, list)):

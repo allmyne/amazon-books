@@ -1,0 +1,25 @@
+{
+  "inventory": "books/my_imaginary_space_travel_journal/sources/asset_inventory.csv",
+  "originals": {
+    "page-006.png": {
+      "path": "books/my_imaginary_space_travel_journal/spreads/P06_P07/references/legacy-pdfs/06.Pages_06-07_KDP_Final.pdf",
+      "pdf_pages": [
+        0
+      ]
+    },
+    "page-007.png": {
+      "path": "books/my_imaginary_space_travel_journal/spreads/P06_P07/references/legacy-pdfs/06.Pages_06-07_KDP_Final.pdf",
+      "pdf_pages": [
+        1
+      ]
+    },
+    "spread.png": {
+      "path": "books/my_imaginary_space_travel_journal/spreads/P06_P07/references/legacy-pdfs/06.Pages_06-07_KDP_Final.pdf",
+      "pdf_pages": [
+        0,
+        1
+      ]
+    }
+  },
+  "unit": "P06_P07"
+}

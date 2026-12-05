@@ -17,3 +17,9 @@ Use the approved book brief and visual references to decide what suits a specifi
 | Overall consistency | Confirm recurring terms, layout elements, activity conventions and print settings against the book brief. Check the assembled edition in sequence. | The book reads and looks like a cohesive whole. |
 
 A verifiable observation can still require a human or independent reviewer. A creative preference becomes an acceptance criterion when the owner approves it as part of the brief. Record the reason for creative feedback and tie it to the intended audience or approved design. A missing source, reference or acceptance criterion is handled through the review policy.
+
+## Creative comparison proofs
+
+Review and compare at matched scales with the same trim, safe-area and gutter guides. Use the lightweight quality controls in the [production workflow](production_workflow.md#quality-modes). Inspect both illustration quality and the live/embedded elements. Review proof rasterization and JPEG compression are distinct from the final print raster and approval criteria.
+
+For creative review, inspect actual candidate PDF derivatives at matched display scales. Check visual hierarchy and fidelity, character continuity, embedded wording, important objects, writing space and folio clearance with the clean and technical [review package](production_workflow.md#creative-review). When historical art lacks registered page geometry, fit it proportionally and identify which views cannot carry meaningful registered guides.

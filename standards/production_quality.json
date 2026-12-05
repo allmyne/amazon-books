@@ -1,0 +1,8 @@
+{
+  "default": "draft",
+  "modes": {
+    "draft": {"raster_ppi": 120, "jpeg_quality": 85, "comparison_target_mb": [1, 3]},
+    "detailed-review": {"raster_ppi": 180, "jpeg_quality": 93, "comparison_target_mb": [3, 8]},
+    "final-print": {"raster_ppi": null, "jpeg_quality": null, "comparison_target_mb": null}
+  }
+}

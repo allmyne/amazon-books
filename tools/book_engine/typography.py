@@ -99,7 +99,10 @@ def place_text(text, box, style, role, profile, fonts, sources, where):
     padding = size * 0.12
     width = x1 - x0 - 2 * padding
     baseline = y0 + size
-    measure = lambda value: font.stringWidth(value, size)
+    tracking = style.get("tracking_pt", 0)
+    require(type(tracking) in (float, int) and -size * 0.1 <= tracking <= size * 0.1,
+            "text.tracking", where, tracking, "within one tenth of the font size")
+    measure = lambda value: font.stringWidth(value, size) + max(0, len(value) - 1) * tracking
     positioned = []
     for index, paragraph in enumerate(text.split("\n")):
         if index:
@@ -113,6 +116,6 @@ def place_text(text, box, style, role, profile, fonts, sources, where):
             require(contains(box, bounds), "text.overflow.vertical", where, bounds, box)
             if line:
                 positioned.append(dict(text=line, x=start, baseline=baseline, size=size,
-                                       font=font.fontName, rgb=rgb, box=box))
+                                       font=font.fontName, rgb=rgb, box=box, tracking=tracking))
             baseline += spacing
     return positioned

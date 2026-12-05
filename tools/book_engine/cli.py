@@ -31,7 +31,9 @@ def parser():
             sub.add_argument("--content", required=True)
             sub.add_argument("--output", required=True)
             sub.add_argument("--guides", action="store_true")
-            sub.add_argument("--dpi", type=int, default=120)
+            sub.add_argument("--dpi", type=int, help="override PDF preview DPI")
+            sub.add_argument("--quality", choices=("draft", "detailed-review", "final-print"),
+                             help="studio production quality (default: draft)")
         if mode == "validate":
             target = sub.add_mutually_exclusive_group(required=True)
             target.add_argument("--pdf")
@@ -91,7 +93,7 @@ def dispatch(args):
         from .render import render_candidate
         manifest = render_candidate(args.config, args.layout, args.content, args.output,
                                     book_layout=args.book_layout, typography=args.typography,
-                                    guides=args.guides, dpi=args.dpi)
+                                    guides=args.guides, dpi=args.dpi, quality=args.quality)
         return dict(status=manifest["validation_status"], candidate_id=manifest["candidate_id"],
                     pdf_sha256=manifest["pdf_sha256"], output=args.output)
     if command in {"geometry", "validate"}:
@@ -123,10 +125,12 @@ def validate(args, sources, profile):
     from .assembly import load_candidate
     from .layout import valid_pages
     from .preflight import inspect_pdf
-    evidence = None
+    from .quality import recorded_quality
+    evidence = quality = None
     if args.candidate:
         require(args.pages is None, "validation.pages", args.candidate, args.pages, "manifest pages")
         manifest, raw = load_candidate(sources, args.candidate, verify_sources=True)
+        quality = recorded_quality(sources, manifest, args.candidate)
         pages = manifest["pages"]
         require(json_bytes(manifest["profile"]) == json_bytes(asdict(profile)), "candidate.profile",
                 args.candidate, manifest["profile"], asdict(profile), "BLOCKED")
@@ -139,7 +143,7 @@ def validate(args, sources, profile):
                 "explicit physical page indices", "BLOCKED")
         pages = args.pages
     valid_pages(pages, profile.pages, location)
-    report = inspect_pdf(raw, location, profile, pages, evidence)
+    report = inspect_pdf(raw, location, profile, pages, evidence, quality=quality)
     result = report.result()
     if args.report:
         write_output(args.report, {"preflight.json": json_bytes(result), "preflight.txt": report.text().encode()})

@@ -9,7 +9,7 @@ Run the offline engine from the authorized physical repository root. Start a non
 | `python3 -B -m tools.book_engine environment` | Report the Python, imaging, PDF and YAML runtime versions. |
 | `python3 -B -m tools.book_engine geometry --config BOOK [--book-layout RULES] [--typography RULES]` | Resolve paperback geometry and detect conflicting edition and book rules. |
 | `python3 -B -m tools.book_engine inspect-image IMAGE [--size-pt WIDTH HEIGHT] [--provenance JSON]` | Inspect native raster dimensions, color, profile, transparency and PPI at placement. |
-| `python3 -B -m tools.book_engine render --config BOOK --layout LAYOUT --content COPY --output NEW_DIR [--book-layout RULES] [--typography RULES] [--guides] [--dpi 120]` | Produce a versioned candidate, actual-PDF previews and preflight evidence. |
+| `python3 -B -m tools.book_engine render --config BOOK --layout LAYOUT --content COPY --output NEW_DIR [--book-layout RULES] [--typography RULES] [--quality draft\|detailed-review\|final-print] [--guides] [--dpi N]` | Produce a versioned candidate, actual-PDF previews and preflight evidence. |
 | `python3 -B -m tools.book_engine validate --config BOOK --candidate DIR [--report NEW_DIR]` | Verify exact source and artifact hashes and rerun candidate technical checks. Supply the same book rule arguments used at render. |
 | `python3 -B -m tools.book_engine validate --config BOOK --pdf FILE --pages 2 3 [--report NEW_DIR]` | Inspect a PDF with explicit physical page indices. The report marks production inputs as unavailable when it only has the PDF. |
 | `python3 -B -m tools.book_engine verify-candidate DIR [--verify-sources]` | Verify recorded bundle hashes and optionally check that the corresponding source revisions still match. |
@@ -83,3 +83,31 @@ For another laptop, use an authorized equivalent runtime and licensed font files
 The typesetter handles unshaped left-to-right copy and static TrueType fonts. It has no automatic font fallback, discretionary hyphenation, rich-text runs inside a block, variable font support, complex shaping or WYSIWYG editor. The raster pipeline produces RGB; color-profile conversion, CMYK proofing, paint order or clipping analysis for arbitrary imported PDFs, and full PDF/X conformance are outside the verified capability. Text and other essential details baked into artwork, print marks, legibility, visual seams, overlap and correctness of a finished printed piece require visual checks. Source and PDF checks are limited to the supported profile. Opaque page backgrounds supply full-canvas coverage even for no-bleed units; use a white synthetic or authored backdrop for an intentionally white page. The engine exports optional guide overlays only as separate PNGs.
 
 Paths use the selected checkout and reject traversal, symbolic links, special input files and existing output destinations. Engine I/O uses project-root directory descriptors, no-follow opens and exclusive creation, including when a file is replaced after the preliminary check. JSON and YAML are data. The local sandbox remains in effect. The manifest is content-integrity evidence and assumes trusted repository inputs and a locally controlled output directory. It is not a digital signature or authentication service.
+
+
+## Production quality
+
+Default renders use draft. Pass `--quality detailed-review` for closer review or `--quality final-print` after creative approval. See [the studio configuration](../standards/production_quality.json) for raster caps, JPEG quality and comparison targets. The engine never upsamples backgrounds to meet a review target. It keeps the original asset intact and records the source pixels, source effective density, placed grid and any resampling. For known resampled inputs, record the original placed density as `background.provenance.native_placed_ppi`. A final-print render rejects known native densities below the edition minimum. Review density policy leaves trim, type and placement checks in force.
+
+The candidate manifest and subject identify the mode. JPEG review raster bytes are verified against the candidate evidence. Final-print uses the lossless raster integrity check and strict print density. Publishing rejects draft, detailed review and legacy candidates without an explicit mode, even when review and approval files exist.
+
+Optional `tracking_pt` adjusts character spacing locally at the unchanged font size and participates in line-fit measurement. Tracking returns to its default after each affected line.
+
+## Creative review packages
+
+From the verified repository root, run the reusable comparison builder. Supply a candidate-specific assessment JSON containing `candidate_id`, `visual_quality`, `character_consistency`, `typography`, `composition`, `margin_improvements`, `intentional_content_changes` and `remaining_problems`.
+
+```sh
+python3 -B -m tools.book_engine.visual_review CANDIDATE_DIR ASSESSMENT_JSON --output NEW_DIR
+python3 -B -m tools.book_engine.visual_review CANDIDATE_DIR ASSESSMENT_JSON --originals MAPPING_JSON --quality detailed-review --output ANOTHER_NEW_DIR
+```
+
+With a mapping, provide `unit`, `inventory` (the repository-relative CSV asset inventory path) and `originals`. Key originals by all expected `page-NNN.png` names and, for two pages, `spread.png`. Each entry has a repository-relative `path`. PDF entries also supply zero-based ordered `pdf_pages` for the displayed views. For example, see the [pilot mapping](../books/my_imaginary_space_travel_journal/spreads/P04_P05/references/visual-review.json). Omit the mapping for a unit without matching artwork. Record why a source is absent or not applicable in the assessment.
+
+The command checks the exact candidate PDF and canonical manifest, then replays the PDF at the recorded DPI and checks the preview hashes. Both sheets are rendered locally. Output contains the PDFs and an evidence and size index. If a historical image does not match the page proportions, the tool fits it proportionally, labels it unregistered and places geometry guides on the registered candidate. A creative-only archival snapshot can be used to replay a comparison. The independent handoff and publishing commands still require the complete candidate and the current source, review and approval evidence.
+
+Refresh a local book dashboard from its production tracker and briefs:
+
+```sh
+python3 -B -m tools.book_engine.dashboard books/my_imaginary_space_travel_journal
+```

@@ -45,7 +45,7 @@ def check_aspect(image, width, height, where):
             "image.aspect_ratio", where, image.size, f"{width}:{height}, within 1 horizontal pixel")
 
 
-def prepare(raw, where, geometry, page_count, pixel_crop=None):
+def prepare(raw, where, geometry, page_count, pixel_crop=None, *, raster_ppi=None):
     image = open_image(raw, where)
     require(image.mode in {"RGB", "RGBA", "L", "LA", "P"}, "image.mode", where, image.mode,
             "RGB-family, grayscale or indexed artwork", "BLOCKED")
@@ -68,8 +68,15 @@ def prepare(raw, where, geometry, page_count, pixel_crop=None):
     check_aspect(image, page_count * geometry.width, geometry.height, where)
     slices = [(i * width, 0, (i + 1) * width, image.height) for i in range(page_count)]
     pages = [image.crop(box).convert("RGB") for box in slices]
+    source_ppi = [metrics(page, geometry.media) for page in pages]
+    if raster_ppi is not None:
+        size = (round(geometry.width * raster_ppi / PT), round(geometry.height * raster_ppi / PT))
+        if all(target <= original for target, original in zip(size, pages[0].size)) and size != pages[0].size:
+            pages = [page.resize(size, Image.Resampling.LANCZOS) for page in pages]
     return pages, dict(source_pixels=original_size, crop=crop, slice_rects_px=slices,
-                       output_pixels=[page.size for page in pages], resampling=False,
+                       source_effective_ppi=source_ppi,
+                       output_pixels=[page.size for page in pages],
+                       resampling=pages[0].size != (width, image.height),
                        effective_ppi=[metrics(page, geometry.media) for page in pages])
 
 
