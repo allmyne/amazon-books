@@ -10,7 +10,7 @@ This repository is the shared source of truth for producing illustrated children
 | [standards/](standards/) | KDP documentation and check data, studio rules, quality criteria and independent review policy. |
 | [books/](books/) | Future book briefs, spread requirements, editable sources and versioned review evidence. |
 | [templates/](templates/) | Reserved for reusable production and review templates. |
-| [tools/](tools/) | Reserved for deterministic validation and production tools. |
+| [tools/](tools/README.md) | Offline production engine, command reference and synthetic tests. |
 | `.agents/skills/` | Reserved for future agent skills. |
 | [ROADMAP.md](ROADMAP.md) | Milestones and pending owner decisions. |
 

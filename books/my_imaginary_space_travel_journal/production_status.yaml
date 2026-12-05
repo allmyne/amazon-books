@@ -1,5 +1,13 @@
 {
-  "assignment": "04",
+  "assignment": "05",
+  "production_engine": {
+    "status": "implemented_synthetic_validation_complete",
+    "handover": "assignment_05_handover.md",
+    "checkpoint_audit": "passed_unstaged",
+    "pilot_candidate": "pending",
+    "independent_review": "not_performed",
+    "remaining_inputs": ["exact pilot copy", "crew/cargo scope", "licensed font", "panel geometry", "reviewer and exact-render handoff"]
+  },
   "archive_import": "completed_local_sources",
   "regenerate_all": true,
   "hybrid_workflow": "pilot_only",
