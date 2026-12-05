@@ -1,0 +1,47 @@
+# Operating system and editor artifacts
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+Thumbs.db
+Desktop.ini
+.Spotlight-V100/
+.Trashes/
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+
+# Temporary data and reproducible working outputs
+/incoming/
+/tmp/
+/temp/
+.tmp/
+.cache/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+node_modules/
+*.log
+*.tmp
+*.bak
+/books/*/build/
+/books/*/cache/
+/books/*/exports/intermediate/
+/books/*/exports/preview-cache/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+.aws/
+.ssh/
+credentials.json
+credentials.local.*
+secrets/
+*.pem
+*.key
+*.p12
+*.pfx

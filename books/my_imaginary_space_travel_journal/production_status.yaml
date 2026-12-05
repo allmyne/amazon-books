@@ -1,0 +1,281 @@
+{
+  "assignment": "02",
+  "archive_import": "BLOCKED",
+  "regenerate_all": true,
+  "hybrid_workflow": "pilot_only",
+  "pilot_unit": "P04_P05",
+  "units": {
+    "P01": {
+      "pages": [
+        1
+      ],
+      "title": "Title Page",
+      "legacy_pages": "01",
+      "production": "pending_regeneration",
+      "legacy_file_reconciliation": "BLOCKED",
+      "independent_review": "BLOCKED",
+      "owner_approval": "pending"
+    },
+    "P02": {
+      "pages": [
+        2
+      ],
+      "title": "Copyright",
+      "legacy_pages": "02",
+      "production": "pending_regeneration",
+      "legacy_file_reconciliation": "BLOCKED",
+      "independent_review": "BLOCKED",
+      "owner_approval": "pending"
+    },
+    "P03": {
+      "pages": [
+        3
+      ],
+      "title": "Meet Your Mission",
+      "legacy_pages": "03",
+      "production": "pending_regeneration",
+      "legacy_file_reconciliation": "BLOCKED",
+      "independent_review": "BLOCKED",
+      "owner_approval": "pending"
+    },
+    "P04_P05": {
+      "pages": [
+        4,
+        5
+      ],
+      "title": "Mission Preparation & Launch",
+      "legacy_pages": "04–05",
+      "production": "pending_regeneration",
+      "legacy_file_reconciliation": "BLOCKED",
+      "independent_review": "BLOCKED",
+      "owner_approval": "pending"
+    },
+    "P06_P07": {
+      "pages": [
+        6,
+        7
+      ],
+      "title": "Life in Earth Orbit",
+      "legacy_pages": "06–07",
+      "production": "pending_regeneration",
+      "legacy_file_reconciliation": "BLOCKED",
+      "independent_review": "BLOCKED",
+      "owner_approval": "pending"
+    },
+    "P08_P09": {
+      "pages": [
+        8,
+        9
+      ],
+      "title": "The Sun – Our Star",
+      "legacy_pages": "08–09",
+      "production": "pending_regeneration",
+      "legacy_file_reconciliation": "BLOCKED",
+      "independent_review": "BLOCKED",
+      "owner_approval": "pending"
+    },
+    "P10_P11": {
+      "pages": [
+        10,
+        11
+      ],
+      "title": "Exploring the Moon",
+      "legacy_pages": "10–11",
+      "production": "pending_regeneration",
+      "legacy_file_reconciliation": "BLOCKED",
+      "independent_review": "BLOCKED",
+      "owner_approval": "pending"
+    },
+    "P12_P13": {
+      "pages": [
+        12,
+        13
+      ],
+      "title": "Our Solar System",
+      "legacy_pages": null,
+      "production": "pending_regeneration",
+      "legacy_file_reconciliation": "BLOCKED",
+      "independent_review": "BLOCKED",
+      "owner_approval": "pending"
+    },
+    "P14_P15": {
+      "pages": [
+        14,
+        15
+      ],
+      "title": "Mercury – The Swift Planet",
+      "legacy_pages": "12–13",
+      "production": "pending_regeneration",
+      "legacy_file_reconciliation": "BLOCKED",
+      "independent_review": "BLOCKED",
+      "owner_approval": "pending"
+    },
+    "P16_P17": {
+      "pages": [
+        16,
+        17
+      ],
+      "title": "Venus – The Greenhouse World",
+      "legacy_pages": "14–15",
+      "production": "pending_regeneration",
+      "legacy_file_reconciliation": "BLOCKED",
+      "independent_review": "BLOCKED",
+      "owner_approval": "pending"
+    },
+    "P18_P19": {
+      "pages": [
+        18,
+        19
+      ],
+      "title": "Mars – The Red Planet",
+      "legacy_pages": "16–17",
+      "production": "pending_regeneration",
+      "legacy_file_reconciliation": "BLOCKED",
+      "independent_review": "BLOCKED",
+      "owner_approval": "pending"
+    },
+    "P20_P21": {
+      "pages": [
+        20,
+        21
+      ],
+      "title": "Exploring Mars",
+      "legacy_pages": "18–19",
+      "production": "pending_regeneration",
+      "legacy_file_reconciliation": "BLOCKED",
+      "independent_review": "BLOCKED",
+      "owner_approval": "pending"
+    },
+    "P22_P23": {
+      "pages": [
+        22,
+        23
+      ],
+      "title": "Asteroids & Ceres",
+      "legacy_pages": "20–21",
+      "production": "pending_regeneration",
+      "legacy_file_reconciliation": "BLOCKED",
+      "independent_review": "BLOCKED",
+      "owner_approval": "pending"
+    },
+    "P24_P25": {
+      "pages": [
+        24,
+        25
+      ],
+      "title": "Jupiter – The Giant Planet",
+      "legacy_pages": "22–23",
+      "production": "pending_regeneration",
+      "legacy_file_reconciliation": "BLOCKED",
+      "independent_review": "BLOCKED",
+      "owner_approval": "pending"
+    },
+    "P26_P27": {
+      "pages": [
+        26,
+        27
+      ],
+      "title": "Jupiter’s Moons",
+      "legacy_pages": "24–25",
+      "production": "pending_regeneration",
+      "legacy_file_reconciliation": "BLOCKED",
+      "independent_review": "BLOCKED",
+      "owner_approval": "pending"
+    },
+    "P28_P29": {
+      "pages": [
+        28,
+        29
+      ],
+      "title": "Saturn – Lord of the Rings",
+      "legacy_pages": "26–27",
+      "production": "pending_regeneration",
+      "legacy_file_reconciliation": "BLOCKED",
+      "independent_review": "BLOCKED",
+      "owner_approval": "pending"
+    },
+    "P30_P31": {
+      "pages": [
+        30,
+        31
+      ],
+      "title": "Saturn’s Moons",
+      "legacy_pages": "28–29",
+      "production": "pending_regeneration",
+      "legacy_file_reconciliation": "BLOCKED",
+      "independent_review": "BLOCKED",
+      "owner_approval": "pending"
+    },
+    "P32_P33": {
+      "pages": [
+        32,
+        33
+      ],
+      "title": "Uranus & Neptune",
+      "legacy_pages": "30–31",
+      "production": "pending_regeneration",
+      "legacy_file_reconciliation": "BLOCKED",
+      "independent_review": "BLOCKED",
+      "owner_approval": "pending"
+    },
+    "P34_P35": {
+      "pages": [
+        34,
+        35
+      ],
+      "title": "Pluto & the Kuiper Belt",
+      "legacy_pages": "32–33",
+      "production": "pending_regeneration",
+      "legacy_file_reconciliation": "BLOCKED",
+      "independent_review": "BLOCKED",
+      "owner_approval": "pending"
+    },
+    "P36_P37": {
+      "pages": [
+        36,
+        37
+      ],
+      "title": "Comets & Meteors",
+      "legacy_pages": "34–35",
+      "production": "pending_regeneration",
+      "legacy_file_reconciliation": "BLOCKED",
+      "independent_review": "BLOCKED",
+      "owner_approval": "pending"
+    },
+    "P38_P39": {
+      "pages": [
+        38,
+        39
+      ],
+      "title": "Return to Earth",
+      "legacy_pages": "36–37",
+      "production": "pending_regeneration",
+      "legacy_file_reconciliation": "BLOCKED",
+      "independent_review": "BLOCKED",
+      "owner_approval": "pending"
+    },
+    "P40_P41": {
+      "pages": [
+        40,
+        41
+      ],
+      "title": "My Space Explorer Memories",
+      "legacy_pages": "38–39",
+      "production": "pending_regeneration",
+      "legacy_file_reconciliation": "BLOCKED",
+      "independent_review": "BLOCKED",
+      "owner_approval": "pending"
+    },
+    "P42": {
+      "pages": [
+        42
+      ],
+      "title": "Certificate of Solar System Exploration",
+      "legacy_pages": "40",
+      "production": "pending_regeneration",
+      "legacy_file_reconciliation": "BLOCKED",
+      "independent_review": "BLOCKED",
+      "owner_approval": "pending"
+    }
+  }
+}

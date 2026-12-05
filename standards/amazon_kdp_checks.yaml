@@ -1,0 +1,134 @@
+schema_version: 1
+verified_on: "2026-12-05"
+scope: "Amazon KDP paperback"
+units: {length: in, type_size: pt, raster_density: ppi}
+sources:
+  print_options: "https://kdp.amazon.com/en_US/help/topic/G201834180"
+  trim_bleed_margins: "https://kdp.amazon.com/en_US/help/topic/GVBQ3CMEQW3W2VL6"
+  submission: "https://kdp.amazon.com/en_US/help/topic/G201857950"
+  manuscript: "https://kdp.amazon.com/en_US/help/topic/G202145060"
+  cover: "https://kdp.amazon.com/en_US/help/topic/G201953020"
+  cover_template: "https://kdp.amazon.com/cover-templates"
+  barcode: "https://kdp.amazon.com/en_US/help/topic/G5HDYGP4BXLX4RUW"
+  formatting: "https://kdp.amazon.com/en_US/help/topic/G201834260"
+  content: "https://kdp.amazon.com/en_US/help/topic/G200672390"
+validation_contract:
+  required_edition_inputs: [marketplace, language, reading_direction, trim_width, trim_height, ink_paper, interior_bleed, manuscript_page_count, cover_workflow, barcode_mode]
+  required_evidence: "The identified manuscript and cover versions, matching edition settings, and approved requirements."
+  required_check_failure: FAIL
+  recommendation_failure: WARNING
+  unknown_applicable_requirement_or_missing_evidence: BLOCKED
+  unsupported_profile: BLOCKED
+  explicit_not_applicable: "Record the condition and supporting evidence. Do not mask an unknown applicability."
+  unknown_profile_resolution: "Provide dated official evidence for the exact edition. Do not infer the closest trim group."
+  dimensions_comparison: "Use declared inch values. Any numeric tolerance must be documented as measurement precision, never as a KDP allowance."
+  aggregate: "See review_policy.md. Document-only evidence cannot certify visual or physical checks."
+trim:
+  sources: [print_options, trim_bleed_margins, submission]
+  custom_dimension_envelope:
+    width: {min: 4, max: 8.5}
+    height: {min: 6, max: 11.69}
+    use: "Range check only. Eligibility and page limits require edition evidence."
+  large_if_width_greater_than: 6.12
+  large_if_height_greater_than: 9
+  preset_matching: exact_declared_dimensions
+  marketplace_profiles:
+    kdp_com:
+      applicability: "Published kdp.amazon.com table. Confirm the selected market and language support the print option."
+      trim_groups:
+        - sizes: [[5, 8], [5.06, 7.81], [5.25, 8], [5.5, 8.5], [6, 9], [6.14, 9.21], [6.69, 9.61], [7, 10], [7.44, 9.69], [7.5, 9.25], [8, 10]]
+          page_ranges: {black_white: [24, 828], black_cream: [24, 776], black_groundwood: [24, 812], standard_white: [72, 600], premium_white: [24, 828]}
+        - sizes: [[8.25, 6], [8.25, 8.25]]
+          page_ranges: {black_white: [24, 800], black_cream: [24, 750], black_groundwood: [24, 784], standard_white: [72, 600], premium_white: [24, 800]}
+        - sizes: [[8.5, 8.5], [8.5, 11]]
+          page_ranges: {black_white: [24, 590], black_cream: [24, 550], black_groundwood: [24, 578], standard_white: [72, 600], premium_white: [24, 590]}
+        - sizes: [[8.27, 11.69]]
+          page_ranges: {black_white: [24, 780], black_cream: [24, 730], black_groundwood: [24, 764], standard_white: unavailable, premium_white: [24, 590]}
+    kdp_amazon_co_jp:
+      applicability: "Use nominal millimeter trim values from the Japan table. Confirm marketplace, language and paper availability independently."
+      size_unit: mm
+      trim_groups:
+        - sizes: [[103, 182], [105, 173], [112, 174], [127, 188], [128, 182], [148, 210], [152, 218], [152, 227], [182, 257], [182, 206]]
+          page_ranges: {black_white: [24, 828], black_cream: [24, 776], black_groundwood: [24, 812], standard_white: unresolved, premium_white: [24, 828]}
+        - sizes: [[210, 257]]
+          page_ranges: {black_white: [24, 780], black_cream: [24, 730], black_groundwood: [24, 764], standard_white: unresolved, premium_white: [24, 780]}
+        - sizes: [[210, 297]]
+          page_ranges: {black_white: [24, 780], black_cream: [24, 730], black_groundwood: [24, 764], standard_white: unavailable, premium_white: [24, 780]}
+  unresolved_cell: BLOCKED
+  unavailable_cell: FAIL
+ink_paper:
+  sources: [print_options, submission, manuscript]
+  options:
+    black_white: {ink: black, paper: white, spine_per_page: 0.002252}
+    black_cream: {ink: black, paper: cream, spine_per_page: 0.0025}
+    black_groundwood: {ink: black, paper: groundwood, spine_per_page: 0.00235}
+    standard_white: {ink: standard_color, paper: white, spine_per_page: 0.002347}
+    premium_white: {ink: premium_color, paper: white, spine_per_page: 0.002347}
+  standard_color_rtl_or_amazon_jp_requires_edition_confirmation: true
+interior:
+  sources: [trim_bleed_margins, submission, manuscript, formatting]
+  page_count_basis: "Round manuscript_page_count up to even. Verify against KDP's processed count when available."
+  pdf_pages_per_physical_page: 1
+  consistent_page_orientation_required: true
+  bleed:
+    required_if_any_art_reaches_trim: true
+    trim_extension_each_of_top_bottom_outside: 0.125
+    added_at_binding_edge: 0
+    file_size_delta: {width: 0.125, height: 0.25}
+    input_formats: [pdf]
+  no_bleed:
+    file_size_delta: {width: 0, height: 0}
+    input_formats: [pdf, doc, docx, rtf, html, txt]
+  pdf_only_language_codes_as_listed_by_kdp: [ja, he, la, yi]
+  margin_min:
+    basis: "Distance from exported page edges to safe content, inside edge mirrored by page side."
+    outer_edges: {no_bleed: 0.25, bleed: 0.375}
+    outer_edge_names: [top, bottom, outside]
+    inside_by_processed_page_count:
+      - {range: [24, 150], min: 0.375}
+      - {range: [151, 300], min: 0.5}
+      - {range: [301, 500], min: 0.625}
+      - {range: [501, 700], min: 0.75}
+      - {range: [701, 828], min: 0.875}
+  font_size_min: 7
+  pagination:
+    sequential_when_printed: true
+    odd_side: {ltr: right, rtl: left}
+    rtl_language_codes_as_listed_by_kdp: [he, yi, ja]
+    allowed_exceptions: [roman_front_matter, labeled_series_continuation]
+    max_consecutive_blank_pages: {start: 4, middle: 4, end: 10}
+  conversion_limit:
+    value_mb: 650
+    byte_basis: unspecified
+    resolution_if_decimal_and_binary_interpretations_differ: BLOCKED
+pdf_assets:
+  sources: [submission, manuscript, cover]
+  required: {fonts_embedded: true, images_embedded: true, raster_min_effective_ppi: 300, flatten_transparencies: true, encrypted: false, printer_marks: false, comments_and_annotations: false}
+  recommendations: {raster_max_effective_ppi: 600, preferred_pdf_variant: "PDF/X-1a", full_font_embedding: true, black_ink_white_or_cream_gray_background_fill_min_percent: 10}
+  other_kdp_design_guidance: {graphic_line_min_pt: 0.75}
+cover:
+  sources: [submission, cover, cover_template]
+  custom_pdf_page_count: 1
+  bleed_each_edge: 0.125
+  width_formula: "2 * trim_width + processed_page_count * spine_per_page + 2 * bleed_each_edge"
+  height_formula: "trim_height + 2 * bleed_each_edge"
+  face_text_min_inside_trim: 0.125
+  spine_text_min_from_each_fold: 0.0625
+  calculated_dimensions_require_template_confirmation: true
+  studio_spine_text_min_processed_pages: 80
+  official_boundary_note: "KDP gives conflicting wording for 79 pages. KDP's own cover tools explicitly use 80."
+  recommendations: {cover_text_min_pt: 7}
+barcode:
+  sources: [barcode, cover_template]
+  amazon_placed: {clear_template_zone_required: true}
+  supplied:
+    minimum_dimensions: [1.4, 0.8]
+    min_from_spine_and_trim: 0.25
+    raster_ppi: 300
+    required_properties: [sharp, upright, square_to_cover, pure_black, solid_white_background, separate_from_cover_art]
+    encoded_isbn_must_match_if_present: true
+    recommendations: {dimensions: [2, 1.2], vector: true}
+manual_evidence:
+  - "Inspect actual renders for meaningful margins, bleed intent, defects, visual pagination and barcode obstruction."
+  - "Require owner confirmation of AI disclosure, rights, metadata and applicable content policies."
+  - "Verify print-specific qualities on the physical proof when the owner requires one."
