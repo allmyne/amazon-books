@@ -5,3 +5,5 @@ An illustrated interactive journal by Oana Bucur for ages 5–10, published unde
 Assignment 04 reconciled the available materials from both local source archives and the standalone PDF against the active page plan. Use the [import handover](assignment_04_handover.md) for source reconciliation, the [asset inventory](sources/asset_inventory.csv) to locate authentic source bytes and the [pilot specification](spreads/P04_P05/pilot.md) for engine acceptance criteria. The historical design material remains available as legacy reference. All 23 units are scheduled for regeneration.
 
 Assignment 05 implemented and tested the offline production engine using synthetic fixtures. See the [technical handover](assignment_05_handover.md) for verification results and remaining pages 4–5 pilot inputs.
+
+Assignment 06 added repository-local production and review workflows. See the [handover](assignment_06_handover.md) and the [studio workflow guide](../../standards/production_workflow.md). The real pages 4–5 pilot still needs the decisions in its [entry checklist](spreads/P04_P05/pilot.md#assignment-07-entry-checklist).

@@ -1,12 +1,20 @@
 {
-  "assignment": "05",
+  "assignment": "06",
   "production_engine": {
     "status": "implemented_synthetic_validation_complete",
     "handover": "assignment_05_handover.md",
-    "checkpoint_audit": "passed_unstaged",
+    "checkpoint_audit": "passed_committed_c962d2a",
     "pilot_candidate": "pending",
     "independent_review": "not_performed",
     "remaining_inputs": ["exact pilot copy", "crew/cargo scope", "licensed font", "panel geometry", "reviewer and exact-render handoff"]
+  },
+  "production_workflow": {
+    "status": "implemented_synthetic_validation_complete",
+    "checkpoint_audit": "passed_unstaged",
+    "handover": "assignment_06_handover.md",
+    "skills": "../../workflows/skills",
+    "independent_review_context": "verified_on_synthetic_fixture_only",
+    "production_approval": "pending"
   },
   "archive_import": "completed_local_sources",
   "regenerate_all": true,
@@ -79,6 +87,8 @@
       "legacy_pdf": "exact_approval_unverified",
       "copy": "visible_transcription_final_status_unverified",
       "legacy_technical": "inspected_issues_documented",
+      "pilot_readiness": "BLOCKED",
+      "pilot_blockers": "spreads/P04_P05/pilot.md#assignment-07-entry-checklist",
       "source_notes": "spreads/P04_P05/content.md",
       "reference_inventory": "spreads/P04_P05/references/README.md"
     },

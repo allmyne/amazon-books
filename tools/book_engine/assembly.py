@@ -59,7 +59,7 @@ def authorize(manifest, reviewer, approval, where):
     require(dates[0] <= dates[1], "assembly.approval_date", where,
             approval["date"], f"on or after review date {reviewer['date']}", "BLOCKED")
     require(reviewer.get("status") in {"PASS", "WARNING"} and reviewer.get("independent") is True
-            and approval.get("status") == "APPROVED" and reviewer["name"] != approval["name"],
+            and approval.get("status") == "APPROVED" and reviewer["name"].strip().casefold() != approval["name"].strip().casefold(),
             "assembly.approval", where, [reviewer.get("status"), approval.get("status")],
             "independent PASS or WARNING plus separate authorizing owner", "BLOCKED")
     require(approval.get("review_record_sha256") == digest(json_bytes(reviewer)),
@@ -73,6 +73,8 @@ def authorize(manifest, reviewer, approval, where):
 
 
 def assemble(specification, output, *, preview):
+    from .handoff import verify_review
+
     path(output, kind="new")
     sources = Sources()
     spec = sources.json(specification)
@@ -109,7 +111,7 @@ def assemble(specification, output, *, preview):
                     "current technical checks pass")
             require(preview or report["status"] == manifest["validation_status"], "assembly.stale_preflight",
                     directory, manifest["validation_status"], report["status"], "BLOCKED")
-            reports.append((entry, directory, manifest))
+            reports.append((entry, directory, manifest, report["status"]))
             with open_pdf(raw, directory) as unit:
                 entire.insert_pdf(unit)
         valid_pages(actual, profile.pages, specification)
@@ -124,10 +126,15 @@ def assemble(specification, output, *, preview):
                     "BLOCKED")
             require(profile.confirmed_market, "assembly.marketplace", specification,
                     "pending owner confirmation", "confirmed configured marketplace", "BLOCKED")
-            for entry, directory, manifest in reports:
-                reviewer = sources.json(field(entry, "review", directory, str))
+            for entry, directory, manifest, current_preflight in reports:
+                review_path = field(entry, "review", directory, str)
+                reviewer = sources.json(review_path)
                 approval = sources.json(field(entry, "approval", directory, str))
                 authorize(manifest, reviewer, approval, directory)
+                verify_review(sources, manifest, reviewer, review_path, directory,
+                              owner_name=approval["name"], current_preflight=current_preflight)
+                require(not reviewer.get("synthetic") and not approval.get("synthetic"), "assembly.synthetic",
+                        directory, "synthetic record", "production evidence", "BLOCKED")
             metadata = field(spec, "metadata", specification, dict)
             require(all(key in {"title", "author", "subject", "keywords"} and isinstance(value, str)
                         for key, value in metadata.items()), "assembly.metadata", specification,

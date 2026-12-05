@@ -11,7 +11,7 @@ This repository is the shared source of truth for producing illustrated children
 | [books/](books/) | Future book briefs, spread requirements, editable sources and versioned review evidence. |
 | [templates/](templates/) | Reserved for reusable production and review templates. |
 | [tools/](tools/README.md) | Offline production engine, command reference and synthetic tests. |
-| `.agents/skills/` | Reserved for future agent skills. |
+| [workflows/skills/](workflows/skills/) | Repository-local produce-spread, review-spread and review-book instructions. |
 | [ROADMAP.md](ROADMAP.md) | Milestones and pending owner decisions. |
 
 ## Requirements and responsibilities
@@ -21,6 +21,8 @@ Within the root workspace security policy, apply applicable Amazon KDP requireme
 The producer prepares the editable source and actual render. A separate reviewer evaluates that exact render without editing it. Deterministic validation provides technical evidence when available. The human owner approves the reviewed version and authorizes release. See the [review policy](standards/review_policy.md) for outcomes, evidence and reevaluation rules.
 
 ## Production workflow
+
+Use the [studio workflow guide](standards/production_workflow.md) for owner prompts, exact handoffs, independent review and candidate-specific approval.
 
 1. Approve a book brief and its visual references. Verify the intended KDP edition settings.
 2. Define a spread's requirements, produce editable source and illustrations, and export identifiable renders.

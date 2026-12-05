@@ -33,3 +33,16 @@ Test the production engine with a continuous illustrated spread, integrated deco
 ## Readiness
 
 The definitive reference inputs and print acceptance tests are ready for engine design. Before running the pilot with new artwork, confirm the visible copy as the test baseline and settle the crew/cargo interaction scope. Select and record a licensed font candidate as part of pilot design. Establish an authorized independent reviewer and exact-render handoff before the review stage. The choice of final typography, production format and any DOCX package can follow the pilot. No production candidate or independent review exists.
+
+## Assignment 07 entry checklist
+
+Use this checklist to prepare the pilot and record the creative decisions in Assignment 07. Produce and independently review the candidate in Assignment 08.
+
+Use the [producer and reviewer workflow](../../../../standards/production_workflow.md) and bind the actual unit handoff to the inputs above. Record exact versions and clarify the status of recovered neighboring benchmarks. An applicable approved neighbor that is missing or unresolved blocks the affected review.
+
+- [ ] Approve the exact editorial baseline for each side, including checklist wording, countdown order, bubble text, launch message and prompts. Resolve the Earth-orbit versus escape-speed framing and vehicle-specific countdown if the adopted text introduces those claims.
+- [ ] Decide whether crew and cargo appear as artwork, checklist content or writing prompts, and specify any launch-sensation response. The legacy panorama and logbook differ on this scope.
+- [ ] Select the candidate static TrueType family and weights. Record exact files, versions, license and embedding evidence. Confirm print-scale fit, star numeral placement and folio treatment.
+- [ ] Approve panel geometry for the checklist, speech bubble, countdown cards and any writing area. Record the seam, safe rectangles, usable interaction area, and the star's editable numeral box and optical offset.
+- [ ] Authorize the artwork route and any crop, extension or versioned derivative. Confirm the exact approved benchmark and character revisions, neighboring references and source/provenance record. If generation is authorized, confirm how the exact original bytes will enter the checkout.
+- [ ] Before review, appoint a genuinely separate reviewer, verify their access to the exact handoff, and retain the independent and owner records separately.

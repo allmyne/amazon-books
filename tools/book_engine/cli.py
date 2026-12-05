@@ -41,6 +41,11 @@ def parser():
     verify = modes.add_parser("verify-candidate", help="verify exact candidate and preview hashes")
     verify.add_argument("candidate")
     verify.add_argument("--verify-sources", action="store_true")
+    handoff = modes.add_parser("prepare-handoff", help="bind a candidate to independent review inputs")
+    handoff.add_argument("specification")
+    handoff.add_argument("--output", required=True)
+    check = modes.add_parser("verify-handoff", help="verify review inputs and replay PDF previews")
+    check.add_argument("handoff")
     merge = modes.add_parser("assemble", help="assemble a preview or an independently approved interior")
     merge.add_argument("specification")
     merge.add_argument("--output", required=True)
@@ -103,6 +108,12 @@ def dispatch(args):
         from .assembly import load_candidate
         manifest, _ = load_candidate(Sources(), args.candidate, verify_sources=args.verify_sources)
         return dict(status="PASS", candidate_id=manifest["candidate_id"], pdf_sha256=manifest["pdf_sha256"])
+    if command == "prepare-handoff":
+        from .handoff import create
+        return create(args.specification, args.output)
+    if command == "verify-handoff":
+        from .handoff import verify_command
+        return verify_command(args.handoff)
     from .assembly import assemble
     return assemble(args.specification, args.output, preview=args.preview)
 

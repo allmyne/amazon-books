@@ -1,10 +1,11 @@
-"""Assignment 05 acceptance tests using generated artwork and editorial text."""
+"""Acceptance tests using generated artwork and editorial text."""
 
 from copy import deepcopy
 from io import BytesIO
 import os
 from pathlib import Path
 import subprocess
+import re
 import tempfile
 import unittest
 from unittest.mock import patch
@@ -14,7 +15,9 @@ import pymupdf as pdf
 from reportlab.pdfgen.canvas import Canvas
 
 from tools.book_engine.assembly import assemble, authorize, load_candidate
+from tools.book_engine.cli import parser
 from tools.book_engine.configuration import load_profile, run_ruby, yaml
+from tools.book_engine.handoff import create, verify, verify_command, verify_review
 from tools.book_engine.images import inspect, prepare
 from tools.book_engine import workspace
 from tools.book_engine.layout import valid_pages
@@ -285,6 +288,140 @@ class EngineTests(unittest.TestCase):
         self.expect("pagination.duplicate", lambda: assemble(f"{self.prefix}/duplicate.json",
                                                             f"{self.prefix}/duplicate.pdf", preview=True))
 
+    def handoff_request(self, folder, candidate, config, manifest):
+        requirement = folder / "requirements.md"
+        requirement.write_text("# Synthetic requirements\nCheck the supplied geometry fixture.\n")
+        return dict(assignment="06", book="synthetic", unit=manifest["unit"],
+                    producer="Synthetic producer", candidate=candidate, config=config, synthetic=True,
+                    book_requirements=[relative(requirement)], unit_requirements=[relative(requirement)],
+                    adjacent_pages={"not_applicable": "Standalone synthetic exercise"},
+                    visual_references={"not_applicable": "Abstract geometry fixture"},
+                    source_content=[f"{config.rsplit('/', 1)[0]}/content.json"],
+                    unresolved=[], review_output=f"{relative(folder)}/review.json")
+
+    def test_handoff_binds_and_replays_candidate_and_context(self):
+        folder = self.directory / "valid-handoff"
+        folder.mkdir()
+        target = relative(folder)
+        spec = self.handoff_request(folder, f"{self.prefix}/candidate", f"{self.prefix}/book.json", self.baseline)
+        write_json(folder, "request.json", spec)
+        packet_path = f"{target}/handoff.json"
+        summary = create(f"{target}/request.json", packet_path)
+        self.assertEqual(summary, verify_command(packet_path))
+        packet, _ = verify(Sources(), packet_path)
+        self.assertEqual(packet["pdf"]["sha256"], self.baseline["pdf_sha256"])
+        self.assertEqual(len(packet["previews"]), 6)
+        self.assertTrue(packet["synthetic"])
+        (folder / "requirements.md").write_text("Changed applicable requirement")
+        self.expect("handoff.stale", lambda: verify_command(packet_path), "BLOCKED")
+
+    def test_handoff_blocks_missing_inputs_and_failed_preflight(self):
+        folder = self.directory / "blocked-handoff"
+        folder.mkdir()
+        target = relative(folder)
+        spec = self.handoff_request(folder, f"{self.prefix}/candidate", f"{self.prefix}/book.json", self.baseline)
+        for key in ("unit_requirements", "source_content", "adjacent_pages"):
+            with self.subTest(key=key):
+                write_json(folder, "request.json", {name: value for name, value in spec.items() if name != key})
+                self.expect(f"input.{key}", lambda: create(f"{target}/request.json", f"{target}/not-created.json"),
+                            "BLOCKED")
+        write_json(folder, "request.json", {**spec, "source_content": [f"{target}/missing.txt"]})
+        self.expect("input.exists", lambda: create(f"{target}/request.json", f"{target}/not-created.json"), "BLOCKED")
+        failed = folder / "candidate"
+        failed.mkdir()
+        for item in (self.demo / "candidate").iterdir():
+            (failed / item.name).write_bytes(item.read_bytes())
+        manifest = deepcopy(self.baseline)
+        manifest.pop("candidate_id")
+        manifest["validation_status"] = "FAIL"
+        report = {"status": "FAIL", "findings": [{"status": "FAIL", "rule": "synthetic failure"}]}
+        write_json(failed, "preflight.json", report)
+        manifest["artifacts"]["preflight.json"] = digest(json_bytes(report))
+        manifest["candidate_id"] = digest(json_bytes(manifest))
+        write_json(failed, "manifest.json", manifest)
+        write_json(folder, "request.json", {**spec, "candidate": relative(failed)})
+        self.expect("handoff.preflight", lambda: create(f"{target}/request.json", f"{target}/not-created.json"),
+                    "BLOCKED")
+        self.assertFalse((folder / "not-created.json").exists())
+
+    def test_handoff_rejects_preview_replacement_even_with_updated_manifest_hashes(self):
+        folder = self.directory / "forged-preview"
+        folder.mkdir()
+        for item in (self.demo / "candidate").iterdir():
+            (folder / item.name).write_bytes(item.read_bytes())
+        target = relative(folder)
+        preview = "page-002.png"
+        replacement = (folder / "page-003.png").read_bytes()
+        (folder / preview).write_bytes(replacement)
+        manifest = deepcopy(self.baseline)
+        manifest.pop("candidate_id")
+        manifest["artifacts"][preview] = digest(replacement)
+        manifest["candidate_id"] = digest(json_bytes(manifest))
+        write_json(folder, "manifest.json", manifest)
+        spec = self.handoff_request(self.directory, target, f"{self.prefix}/book.json", manifest)
+        write_json(folder, "request.json", spec)
+        load_candidate(Sources(), target, verify_sources=True)
+        self.expect("handoff.preview_derivation",
+                    lambda: create(f"{target}/request.json", f"{target}/not-created.json"))
+
+    def test_workflow_skills_metadata_links_and_documented_commands(self):
+        for name in ("produce-spread", "review-spread", "review-book"):
+            skill = path(f"workflows/skills/{name}/SKILL.md")
+            _, metadata, body = skill.read_text().split("---", 2)
+            result = run_ruby("-rpsych", "-rjson", "-e",
+                              "puts JSON.generate(Psych.safe_load(STDIN.read))",
+                              input=metadata, text=True, check=True)
+            record = workspace.json_object(result.stdout, name)
+            self.assertEqual(record["name"], name)
+            self.assertTrue(record["description"].strip())
+            links = re.findall(r"\]\(([^)#]+)(?:#[^)]*)?\)", body)
+            self.assertIn("../../../AGENTS.md", links)
+            for link in links:
+                resolved = (skill.parent / link).resolve(strict=True)
+                self.assertTrue(resolved.is_relative_to(ROOT))
+        guides = [path(name).read_text() for name in ("standards/production_workflow.md", "tools/README.md")]
+        commands = set(re.findall(r"python3 -B -m tools\.book_engine ([a-z-]+)", "\n".join(guides)))
+        self.assertIn("prepare-handoff", commands)
+        self.assertIn("verify-handoff", commands)
+        with patch("sys.stdout"):
+            for command in commands:
+                with self.assertRaises(SystemExit) as result:
+                    parser().parse_args([command, "--help"])
+                self.assertEqual(result.exception.code, 0)
+
+    def test_review_report_contract_uses_exact_handoff_and_reviewer_context(self):
+        # Isolate report shape checks from the publishing rejection of synthetic evidence.
+        candidate = f"{self.prefix}/candidate"
+        location = f"{self.prefix}/review-test.json"
+        request = dict(candidate=candidate, review_output=location, producer="Synthetic producer",
+                       book="synthetic", unit=self.baseline["unit"])
+        packet = dict(candidate_id=self.baseline["candidate_id"], request=request, synthetic=False)
+        finding = dict(status="PASS", rule="Fixture", location="Pages 2–3", observed="Fixture met",
+                       expected="Fixture evidence", correction="None")
+        review = dict(handoff=f"{self.prefix}/handoff-test.json", handoff_sha256="fixture-digest",
+                      book=request["book"], unit=request["unit"], name="Synthetic reviewer",
+                      status="PASS", review_context="Synthetic separate context",
+                      findings=[dict(finding, category=category)
+                                for category in ("technical", "editorial", "visual", "continuity")])
+        with patch("tools.book_engine.handoff.verify", return_value=(packet, "fixture-digest")):
+            verify_review(Sources(), self.baseline, review, location, candidate,
+                          owner_name="Synthetic owner", current_preflight="PASS")
+            self.expect("assembly.approval_context",
+                        lambda: verify_review(Sources(), self.baseline, review, location, candidate,
+                                              owner_name=" synthetic PRODUCER ", current_preflight="PASS"),
+                        "BLOCKED")
+            for change, rule in [
+                ({"handoff_sha256": "stale"}, "assembly.review_handoff"),
+                ({"name": " synthetic producer "}, "assembly.review_context"),
+                ({"review_context": ""}, "assembly.review_context"),
+                ({"findings": review["findings"][:-1]}, "assembly.review_categories"),
+                ({"status": "WARNING"}, "assembly.review_outcome"),
+            ]:
+                with self.subTest(change=change):
+                    self.expect(rule, lambda: verify_review(Sources(), self.baseline, {**review, **change},
+                                                            location, candidate, owner_name="Synthetic owner",
+                                                            current_preflight="PASS"), "BLOCKED")
+
     def test_complete_unapproved_assembly_is_rejected(self):
         folder = self.directory / "full-unapproved"
         fixture(folder, alternate=True, single=True)
@@ -307,6 +444,48 @@ class EngineTests(unittest.TestCase):
                                              edition_id="test-no-bleed", candidates=candidates))
         self.expect("input.review", lambda: assemble(f"{prefix}/full.json",
                                                      f"{prefix}/publish.pdf", preview=False), "BLOCKED")
+        first, _ = load_candidate(Sources(), candidates[0]["directory"])
+        request = self.handoff_request(folder, candidates[0]["directory"], f"{prefix}/book.json", first)
+        write_json(folder, "request.json", request)
+        handoff = f"{prefix}/handoff.json"
+        summary = create(f"{prefix}/request.json", handoff)
+        tags = {key: first[key] for key in ("candidate_id", "pdf_sha256", "pages")}
+        review = dict(**tags, status="PASS", independent=True, synthetic=True, name="Synthetic reviewer",
+                      date="2026-12-05", handoff=handoff, handoff_sha256=summary["handoff_sha256"],
+                      book=request["book"], unit=request["unit"])
+        approval = dict(**tags, status="APPROVED", synthetic=True, name="Synthetic owner", date="2026-12-05",
+                        review_record_sha256=digest(json_bytes(review)))
+        write_json(folder, "review.json", review)
+        candidates[0]["review"] = f"{prefix}/review.json"
+        assembly = Sources().json(f"{prefix}/full.json")
+        assembly["candidates"] = candidates
+        write_json(folder, "full.json", assembly)
+        publish = lambda: assemble(f"{prefix}/full.json", f"{prefix}/publish.pdf", preview=False)
+        self.expect("input.approval", publish, "BLOCKED")
+        write_json(folder, "approval.json", approval)
+        candidates[0]["approval"] = f"{prefix}/approval.json"
+        write_json(folder, "full.json", assembly)
+        self.expect("assembly.synthetic", publish, "BLOCKED")
+
+        # Rebind every affected digest after substituting the preview. Even
+        # internally matching test records cannot authenticate unrelated pixels.
+        first_folder = ROOT / candidates[0]["directory"]
+        preview_name = "page-001.png"
+        replacement = b"Substituted synthetic preview"
+        (first_folder / preview_name).write_bytes(replacement)
+        first.pop("candidate_id")
+        first["artifacts"][preview_name] = digest(replacement)
+        first["candidate_id"] = digest(json_bytes(first))
+        write_json(first_folder, "manifest.json", first)
+        packet = Sources().json(handoff)
+        packet["candidate_id"] = first["candidate_id"]
+        packet["previews"][f"{candidates[0]['directory']}/{preview_name}"] = digest(replacement)
+        write_json(folder, "handoff.json", packet)
+        review.update(candidate_id=first["candidate_id"], handoff_sha256=digest(json_bytes(packet)))
+        write_json(folder, "review.json", review)
+        approval.update(candidate_id=first["candidate_id"], review_record_sha256=digest(json_bytes(review)))
+        write_json(folder, "approval.json", approval)
+        self.expect("handoff.preview_derivation", publish)
         self.assertFalse((folder / "publish.pdf").exists())
 
     def test_publish_rechecks_pdf_even_when_bundle_digests_match(self):
@@ -346,8 +525,8 @@ class EngineTests(unittest.TestCase):
 
     def test_approval_record_mismatch_dates_and_warning_gates(self):
         tags = {key: self.baseline[key] for key in ("candidate_id", "pdf_sha256", "pages")}
-        review = dict(**tags, status="PASS", independent=True, name="Fixture reviewer", date="2026-12-05")
-        approval = dict(**tags, status="APPROVED", name="Fixture owner", date="2026-12-05",
+        review = dict(**tags, status="PASS", independent=True, synthetic=True, name="Fixture reviewer", date="2026-12-05")
+        approval = dict(**tags, status="APPROVED", synthetic=True, name="Fixture owner", date="2026-12-05",
                         review_record_sha256=digest(json_bytes(review)))
         for updates, rule in [
             ({"pdf_sha256": "wrong"}, "assembly.approval_identity"),
@@ -448,8 +627,8 @@ class EngineTests(unittest.TestCase):
         # In-memory assertions use dummy records only. No real review or
         # approval artifact is created and there is no publication.
         tags = {key: old[key] for key in ("candidate_id", "pdf_sha256", "pages")}
-        review = dict(**tags, status="PASS", independent=True, name="Test reviewer fixture", date="2026-12-05")
-        approval = dict(**tags, status="APPROVED", name="Test owner fixture", date="2026-12-05",
+        review = dict(**tags, status="PASS", independent=True, synthetic=True, name="Test reviewer fixture", date="2026-12-05")
+        approval = dict(**tags, status="APPROVED", synthetic=True, name="Test owner fixture", date="2026-12-05",
                         review_record_sha256=digest(json_bytes(review)))
         authorize(old, review, approval, "test only")
         self.expect("assembly.review_identity", lambda: authorize(changed, review, approval, "test only"),
