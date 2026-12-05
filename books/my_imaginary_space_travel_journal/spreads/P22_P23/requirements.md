@@ -1,10 +1,11 @@
 # 22–23 — Asteroids & Ceres
 
-Format: continuous panoramic spread with separate physical exports.
+Physical pages 22 (left) and 23 (right). One continuous panoramic composition; deliver two physical PDF pages.
 
-- Page 22: left hand.
-- Page 23: right hand.
+**Educational and editorial objective.** The asteroid belt and dwarf planet Ceres.
 
-Educational/editorial focus: The asteroid belt and dwarf planet Ceres.
+**Unit scope.** Spacious asteroid belt, dwarf planet Ceres, Occator deposits and sampling; record a radar distance and what an asteroid might reveal.
 
-Apply the [shared layout rules](../../book_bible/layout_rules.yaml), [reference roles](../../book_bible/references/README.md), and [source index](../../sources/source_index.md). Unit-specific art, approved references and constraints from the originals are pending reconciliation. Independent review and new-production owner approval are pending.
+**Review items.** Verify size and separation generalizations and the implied ease of navigating the belt.
+
+See [content evidence](content.md), [references](references/README.md), [recovered source notes](../../sources/recovered-export/PAGES/P22_P23/recovery.md) and [shared layout rules](../../book_bible/layout_rules.yaml). This unit is scheduled for regeneration; candidate technical review and owner approval remain pending.

@@ -16,6 +16,14 @@ The following restrictions apply to all agents, tasks, skills, scripts and subpr
 - If a task cannot be completed within these boundaries, stop and explain the limitation.
 - Apply these restrictions to all delegated agents.
 
+## Mandatory shell initialization
+
+- Explicitly initialize each shell command in the authorized workspace or a known subdirectory. Prefer a non-login shell where supported.
+- Before any filesystem listing, traversal, read or write, resolve the physical working directory with `pwd -P` or the platform equivalent. Verify that it is the authorized physical workspace root or a descendant at a path-component boundary. If the check fails or the working directory is outside the workspace, stop the operation.
+- Use the workspace path supplied by the session or owner. Never inspect parent directories to discover it.
+- Apply these restrictions to scripts, subprocesses and delegated agents. Any change of working directory must pass the same check before filesystem operations resume.
+- Keep the technical sandbox restrictions in effect. Physical directory verification is an additional precaution.
+
 Normal execution of installed tools is permitted, provided it respects these restrictions on user data.
 
 
@@ -34,6 +42,16 @@ The workspace security policy applies throughout. For publishing requirements, u
 Before creating, revising or reviewing a spread, load all applicable requirements, the approved visual references and relevant adjacent pages. Verify the edition settings and identify the exact revisions. Report missing or conflicting requirements with the affected scope and sources. Treat affected work as blocked until resolved under the review policy. A lower-level instruction cannot waive a mandatory higher-level rule.
 
 Git and the versioned project files are authoritative for requirements, decisions, references and approvals. Use conversation history for context. Record new approved decisions in the appropriate project file before relying on them as requirements. Keep approved content intact and require a fresh independent review and owner approval for changes. Never report that a review or handoff occurred unless it actually occurred.
+
+# Session Initialization and Context Management
+
+At the beginning of each new session:
+
+- Verify shell initialization under the mandatory workspace security policy. Read root AGENTS.md and ROADMAP.md, then run `git status --short --branch`.
+- Read the applicable book configuration and production status. Load the requirements, references and source files relevant to the assignment, including any adjacent pages required by the publishing and review policies.
+- Treat repository files as authoritative over historical conversation content. Recover approved requirements from the repository. Avoid loading unrelated books, spreads and large binary assets.
+
+At the end of each major assignment, update the roadmap and applicable production tracker, record consequential decisions, document blockers and outstanding work, and leave a concise handover. A fresh session must be able to continue from the repository and its current assignment.
 
 # Execution Efficiency and Local Tool Usage
 

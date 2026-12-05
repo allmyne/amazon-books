@@ -1,10 +1,13 @@
 # 04–05 — Mission Preparation & Launch
 
-Format: continuous panoramic spread with separate physical exports.
+Physical pages 4 (left) and 5 (right). One continuous panoramic composition; deliver two physical PDF pages.
 
-- Page 4: left hand.
-- Page 5: right hand.
+**Educational and editorial objective.** Astronaut preparation, mission checklist, crew and cargo planning, countdown and launch.
 
-Educational/editorial focus: Astronaut preparation, mission checklist, crew and cargo planning, countdown and launch.
+**Unit scope.** Source includes astronaut training, equipment, crew and cargo, liftoff and a response to launch sensations. The benchmark shows four checkboxes and the 3–2–1 countdown; the crew/cargo writing prompts are absent.
 
-Apply the [shared layout rules](../../book_bible/layout_rules.yaml), [reference roles](../../book_bible/references/README.md), and [source index](../../sources/source_index.md). Unit-specific art, approved references and constraints from the originals are pending reconciliation. Independent review and new-production owner approval are pending.
+**Visual direction.** Use one continuous scene across the split: hangar interior, child with suit and helmet, optional stuffed dog, checklist clipboard and mission speech bubble on the left; launch tower, lifting rocket, countdown cards, cargo and lift-off message on the right. Plan integrated decorative panels and preserve separation from bleed and gutter.
+
+**Review items.** Legacy page 4 checklist copy and both complete stars exceed active safety bounds. Verify source escape-speed framing versus the intended Earth-orbit mission and the vehicle-specific countdown sequence before any educational additions.
+
+See [content evidence](content.md), [references](references/README.md), [recovered source notes](../../sources/recovered-export/PAGES/P04_P05/recovery.md) and [shared layout rules](../../book_bible/layout_rules.yaml). This unit is scheduled for regeneration; candidate technical review and owner approval remain pending.

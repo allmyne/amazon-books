@@ -31,5 +31,14 @@
   "marketplace": "pending_owner_confirmation",
   "font_family": null,
   "isbn": null,
-  "copyright_year": null
+  "copyright_year": null,
+  "workflow": "hybrid_pilot_only",
+  "legacy_regeneration": "all_units",
+  "cover_in_interior": false,
+  "requirements_sources": [
+    "sources/assignment-02-text-retrieval.txt",
+    "sources/source_index.md",
+    "decisions.md"
+  ],
+  "production_status": "production_status.yaml"
 }

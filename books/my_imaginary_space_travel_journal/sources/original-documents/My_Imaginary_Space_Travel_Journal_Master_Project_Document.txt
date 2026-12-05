@@ -1,0 +1,159 @@
+MASTER PROJECT STANDARD
+MY IMAGINARY SPACE TRAVEL JOURNAL
+
+PROJECT IDENTITY
+Title: My Imaginary Space Travel Journal
+Author: Oana Bucur
+Publisher: Cleverly Beads
+Audience: Children ages 5–10
+Language: US English
+Trim size: 6 × 9 inches
+Interior: Premium Color, full bleed
+Maximum planned length: 40 pages
+No cover is included in this interior document.
+
+HOW TO USE THIS MASTER DOCUMENT
+This document is the single source of truth for the project’s approved structure, visual direction, recurring design elements, and KDP production checks.
+For each new page, provide the page number(s), exact source content/instructions, and whether the request is a single page or a two-page spread. Use the approved page 3 artwork as the visual reference when available, and use the separate page-number badge master asset for numbering.
+Do not silently change the approved page sequence, facts, wording, or chapter scope. If a change is needed, identify it and obtain approval before changing the project plan.
+
+EDITORIAL RULES
+- Preserve the supplied source’s terminology, framing, organization, and level of detail.
+- Do not silently fill gaps with invented facts or activities.
+- Keep scientific facts accurate and appropriate for ages 5–10.
+- Use natural US English and proofread all text.
+- The astronaut’s journey should cover the eight planets in order, while also including the Moon, asteroids/Ceres, selected moons, Pluto/Kuiper Belt, comets/meteors, and return to Earth.
+- Do not depict the astronaut landing on every planet. Use observation, orbit, probes, or spacecraft flybys where landing is not appropriate.
+- The original source includes themes such as microgravity, solar safety, lunar gravity, Mars rover exploration and ancient water, Ceres, Galilean moons, Titan, Enceladus, Pluto/Kuiper Belt, comets/meteors, re-entry, passport/certificate. Preserve these where they belong in the approved structure.
+- The current approved structure does not include a Table of Contents. Create it only after all content and final pagination are approved.
+- Page 3 is a single page, not part of a spread. Page 4 pairs with page 5.
+
+APPROVED PAGE PLAN
+Page 1: Title Page
+Page 2: Copyright
+Page 3: Meet Your Mission
+Pages 4–5: Mission Preparation & Launch
+Pages 6–7: Life in Earth Orbit
+Pages 8–9: The Sun – Our Star
+Pages 10–11: Exploring the Moon
+Pages 12–13: Mercury – The Swift Planet
+Pages 14–15: Venus – The Greenhouse World
+Pages 16–17: Mars – The Red Planet
+Pages 18–19: Exploring Mars
+Pages 20–21: Asteroids & Ceres
+Pages 22–23: Jupiter – The Giant Planet
+Pages 24–25: Jupiter’s Moons
+Pages 26–27: Saturn – Lord of the Rings
+Pages 28–29: Saturn’s Moons
+Pages 30–31: Uranus & Neptune
+Pages 32–33: Pluto & the Kuiper Belt
+Pages 34–35: Comets & Meteors
+Pages 36–37: Return to Earth
+Pages 38–39: My Space Explorer Memories
+Page 40: Certificate of Solar System Exploration
+
+STRUCTURE AND PAGINATION RULES
+- The plan above is the approved 40-page structure.
+- Odd-numbered pages are right-hand pages; even-numbered pages are left-hand pages.
+- Page 3 is the first content page and sits on the right.
+- Page 4 is on the left and pairs with page 5 on the right.
+- Each paired chapter is one continuous two-page visual spread, but KDP receives two separate single-page PDFs.
+- Keep faces, text, page numbers, and essential objects away from the center gutter.
+- Page 40 is currently planned as a single final page. Confirm the physical blank verso/binding implications when assembling the complete print interior; do not silently add or renumber pages.
+
+VISUAL DESIGN SYSTEM
+- Use the approved page 3 as the main visual reference: vibrant blue-and-orange space palette, warm golden accents, polished cartoon/3D children’s-book illustration, expressive child-friendly characters, detailed environments, dimensional panels, and crisp readable typography.
+- Maintain consistent lighting, color treatment, line weight, panel styling, corner radii, visual density, and illustration quality.
+- The pages must feel like one professionally art-directed book, not unrelated AI images or generic worksheets.
+- No black strips, black frames, artificial dark borders, or blank white borders to simulate bleed.
+- Ordinary body text target: 14 pt, as specified by the project owner. Main headings: 22–26 pt. Check legibility at actual print size; reorganize content instead of shrinking type without approval.
+- Avoid large blank drawing areas unless explicitly requested. When source content asks the child to draw, create the illustration instead; use short prompts, choices, checkboxes, and small writing spaces for interaction.
+- Prefer separately typeset editable text over AI-rendered text. If text is embedded in an image, inspect it carefully and regenerate any page with errors.
+
+FIXED PAGE-NUMBER BADGE
+The page number must use the same reusable five-point gold star on every page. Only the numeral changes.
+- Golden-yellow fill, warm gold/orange outline, subtle layered edge, restrained dark-navy shadow, and one bold centered dark-navy numeral.
+- Same silhouette, proportions, physical size, outline thickness, shadow, numeral style, and numeral scale on every page.
+- Target physical width: approximately 0.60 inch (about 180 px at 300 PPI).
+- Do not resize the star for two-digit page numbers; center the numeral optically and preserve consistent padding.
+- Right-hand odd pages: bottom OUTER corner on the right.
+- Left-hand even pages: bottom OUTER corner on the left.
+- Keep the entire badge inside the safe area and away from the gutter.
+- For spreads, place one identical badge at each page’s outer bottom corner; never in the gutter.
+- Reuse the approved badge asset when available. The blank master is a reusable base; the page-3 badge is the visual reference. Do not claim to reuse an asset if it is not available in the working files.
+
+KDP GEOMETRY AND BLEED
+- Finished trim: 6 × 9 inches.
+- Full-bleed single-page PDF: 6.125 × 9.25 inches.
+- Bleed: 0.125 inch (3.175 mm) at top, bottom, and outer edge only.
+- No additional bleed at the inner/gutter edge.
+- Odd/right-hand pages: inner edge left, outer edge right.
+- Even/left-hand pages: inner edge right, outer edge left.
+- Extend background artwork to the PDF edge on bleed sides; no white slivers.
+- The trim line is 0.125 inch inside the PDF edge at top, bottom, and outer edge. Do not print visible trim lines.
+- Keep all essential text, page numbers, checkboxes, faces, and critical objects at least 0.5 inch inside the trim boundary, measured from the trim line.
+- Also respect the inner/gutter margin required by KDP for the final page count and paper type; use the larger margin if KDP requires more than the project’s 0.5-inch baseline.
+- Correct PDF dimensions alone do not prove that safe margins are correct.
+- Never solve margin problems by adding a black band or thick frame; recompose, scale down, or reposition the artwork.
+
+EXPORT AND QUALITY CONTROL
+For each page:
+1. Confirm page number and left/right orientation.
+2. Confirm PDF page dimensions: 6.125 × 9.25 inches for a single full-bleed page.
+3. Confirm bleed coverage on top, bottom, and outer edge.
+4. Check every essential element against the 0.5-inch safe area from the trim line.
+5. Check inner/gutter margin separately against current KDP requirements.
+6. Compare page-number badge design, size, and position with the approved master.
+7. Inspect text for spelling, clipping, overlap, distortion, and print-size legibility.
+8. Confirm at least 300 PPI at final placed size. Disclose upscaling; do not claim native 300 PPI if the source was smaller.
+9. Export a single-page PDF with embedded fonts where applicable and no crop, registration, or printer marks.
+10. Render the exported PDF and inspect the rendered page.
+11. Do not call a page KDP-ready unless geometry, bleed, safe margins, image quality, and content have all been checked.
+
+DELIVERABLES
+Unless requested otherwise:
+- One KDP PDF per page.
+- PNG preview rendered from the exported PDF.
+- For a spread, separate KDP PDFs for the left and right pages, plus an optional combined preview.
+- A short QC report with dimensions, bleed, safe margins, image resolution, and page-number badge consistency.
+
+
+PAGE-BY-PAGE CONTENT PLAN
+1: Title Page — Title, author, publisher, and child-friendly space-travel identity.
+2: Copyright — Copyright and publication information; include independence/non-affiliation disclaimer where relevant.
+3: Meet Your Mission — Introduce the child as mission commander; astronaut name, call sign, spacecraft name, and mission goals.
+4–5: Mission Preparation & Launch — Astronaut preparation, mission checklist, crew/cargo planning, countdown, and launch.
+6–7: Life in Earth Orbit — Earth orbit, microgravity, space-station routine, observations, and life aboard a spacecraft.
+8–9: The Sun – Our Star — Explore the Sun, learn key facts, and include age-appropriate solar-safety information.
+10–11: Exploring the Moon — Lunar exploration, landing, gravity, rover or surface observations, and Moon phases where suitable.
+12–13: Mercury – The Swift Planet — Introduce Mercury and its distinctive environment and orbit.
+14–15: Venus – The Greenhouse World — Introduce Venus and its thick atmosphere and extreme greenhouse conditions.
+16–17: Mars – The Red Planet — Arrive at Mars and introduce its surface, landscape, and exploration.
+18–19: Exploring Mars — Mars rover exploration and the search for evidence of ancient water.
+20–21: Asteroids & Ceres — Explore the asteroid belt and dwarf planet Ceres.
+22–23: Jupiter – The Giant Planet — Introduce Jupiter as a giant planet and explore its atmosphere and features.
+24–25: Jupiter’s Moons — Explore the Galilean moons: Io, Europa, Ganymede, and Callisto.
+26–27: Saturn – Lord of the Rings — Introduce Saturn and its rings.
+28–29: Saturn’s Moons — Explore Titan and Enceladus.
+30–31: Uranus & Neptune — Explore the two ice giants and their distinctive features.
+32–33: Pluto & the Kuiper Belt — Explore Pluto and the distant Kuiper Belt.
+34–35: Comets & Meteors — Explore comets, meteors, and objects encountered in deep space.
+36–37: Return to Earth — Atmospheric re-entry and splashdown/return journey.
+38–39: My Space Explorer Memories — A child-facing reflection and memory section; define exact prompts during page production.
+40: Certificate of Solar System Exploration — A final completion certificate.
+
+REUSABLE NEW-PAGE PROMPT
+Create page [PAGE NUMBER(S)] for My Imaginary Space Travel Journal using this Master Project Document. Follow the approved page plan and the chapter’s content focus. Use the approved page-3 artwork as the visual reference and the fixed gold-star page-number badge master. This is [a single page / the left half / the right half of a two-page spread]. Preserve all supplied facts and wording; do not invent or omit content. Design for children ages 5–10 in US English. Follow the 6 × 9 inch trim, 0.125-inch bleed, and 0.5-inch safe-area rules. Keep the page-number badge identical in size and design and position it at the outer bottom corner. Deliver the KDP PDF, a rendered PNG preview, and a concise quality-control report.
+
+
+10. MAIN CHARACTER CONSISTENCY — FIXED CHARACTER REFERENCE
+The boy astronaut shown on page 3 is the single main character throughout the entire 40-page journal. He must remain recognizably the same child on every page. Do not redesign him, replace him with another child, or create alternate versions with different facial features.
+Permanent visual identity, based on the approved page-3 artwork:
+• Young boy with voluminous, curly brown hair.
+• Large brown eyes and a cheerful, curious, childlike face.
+• White astronaut suit with the same blue and orange accents, patches, and recognizable details as the approved page-3 design.
+• Same apparent age, facial proportions, hairstyle, body proportions, and polished cartoon/3D illustration style.
+• The space helmet and accessories should remain consistent with the page-3 design. The helmet may be worn, held, or placed nearby as the scene requires.
+Allowed variation: facial expression, pose, camera angle, activity, and scene-appropriate equipment may change. The character's identity, face, hair, suit design, and core color scheme must not change.
+For every new page, use the approved page-3 character artwork as the primary visual reference. If that reference image is unavailable in the current working context, ask for it rather than guessing the character's appearance. Do not claim exact visual continuity has been checked unless the reference was actually available and compared.
+Before approving a page, compare the boy with page 3: hair shape/color, face, eyes, apparent age, suit colors and patches, and overall rendering style. Correct any noticeable drift.

@@ -1,6 +1,6 @@
 {
-  "assignment": "02",
-  "archive_import": "BLOCKED",
+  "assignment": "04",
+  "archive_import": "completed_local_sources",
   "regenerate_all": true,
   "hybrid_workflow": "pilot_only",
   "pilot_unit": "P04_P05",
@@ -12,9 +12,15 @@
       "title": "Title Page",
       "legacy_pages": "01",
       "production": "pending_regeneration",
-      "legacy_file_reconciliation": "BLOCKED",
+      "legacy_file_reconciliation": "source_notes_only",
       "independent_review": "BLOCKED",
-      "owner_approval": "pending"
+      "owner_approval": "pending",
+      "legacy_visual": "missing",
+      "legacy_pdf": "unavailable",
+      "copy": "confirmed_identity_layout_pending",
+      "legacy_technical": "no_local_visual",
+      "source_notes": "spreads/P01/content.md",
+      "reference_inventory": "spreads/P01/references/README.md"
     },
     "P02": {
       "pages": [
@@ -23,9 +29,15 @@
       "title": "Copyright",
       "legacy_pages": "02",
       "production": "pending_regeneration",
-      "legacy_file_reconciliation": "BLOCKED",
+      "legacy_file_reconciliation": "source_notes_only",
       "independent_review": "BLOCKED",
-      "owner_approval": "pending"
+      "owner_approval": "pending",
+      "legacy_visual": "missing",
+      "legacy_pdf": "unavailable",
+      "copy": "exact_text_pending",
+      "legacy_technical": "no_local_visual",
+      "source_notes": "spreads/P02/content.md",
+      "reference_inventory": "spreads/P02/references/README.md"
     },
     "P03": {
       "pages": [
@@ -34,9 +46,15 @@
       "title": "Meet Your Mission",
       "legacy_pages": "03",
       "production": "pending_regeneration",
-      "legacy_file_reconciliation": "BLOCKED",
+      "legacy_file_reconciliation": "recovered_partial",
       "independent_review": "BLOCKED",
-      "owner_approval": "pending"
+      "owner_approval": "pending",
+      "legacy_visual": "approved_character_benchmark",
+      "legacy_pdf": "unavailable",
+      "copy": "visible_transcription_final_status_unverified",
+      "legacy_technical": "inspected_issues_documented",
+      "source_notes": "spreads/P03/content.md",
+      "reference_inventory": "spreads/P03/references/README.md"
     },
     "P04_P05": {
       "pages": [
@@ -46,9 +64,15 @@
       "title": "Mission Preparation & Launch",
       "legacy_pages": "04–05",
       "production": "pending_regeneration",
-      "legacy_file_reconciliation": "BLOCKED",
+      "legacy_file_reconciliation": "recovered_partial",
       "independent_review": "BLOCKED",
-      "owner_approval": "pending"
+      "owner_approval": "pending",
+      "legacy_visual": "approved_panoramic_benchmark",
+      "legacy_pdf": "exact_approval_unverified",
+      "copy": "visible_transcription_final_status_unverified",
+      "legacy_technical": "inspected_issues_documented",
+      "source_notes": "spreads/P04_P05/content.md",
+      "reference_inventory": "spreads/P04_P05/references/README.md"
     },
     "P06_P07": {
       "pages": [
@@ -58,9 +82,15 @@
       "title": "Life in Earth Orbit",
       "legacy_pages": "06–07",
       "production": "pending_regeneration",
-      "legacy_file_reconciliation": "BLOCKED",
+      "legacy_file_reconciliation": "recovered_partial",
       "independent_review": "BLOCKED",
-      "owner_approval": "pending"
+      "owner_approval": "pending",
+      "legacy_visual": "historical_visual_approval_reported",
+      "legacy_pdf": "exact_approval_unverified",
+      "copy": "visible_transcription_final_status_unverified",
+      "legacy_technical": "inspected_issues_documented",
+      "source_notes": "spreads/P06_P07/content.md",
+      "reference_inventory": "spreads/P06_P07/references/README.md"
     },
     "P08_P09": {
       "pages": [
@@ -70,9 +100,15 @@
       "title": "The Sun – Our Star",
       "legacy_pages": "08–09",
       "production": "pending_regeneration",
-      "legacy_file_reconciliation": "BLOCKED",
+      "legacy_file_reconciliation": "source_notes_only",
       "independent_review": "BLOCKED",
-      "owner_approval": "pending"
+      "owner_approval": "pending",
+      "legacy_visual": "missing",
+      "legacy_pdf": "unavailable",
+      "copy": "exact_text_pending",
+      "legacy_technical": "no_local_visual",
+      "source_notes": "spreads/P08_P09/content.md",
+      "reference_inventory": "spreads/P08_P09/references/README.md"
     },
     "P10_P11": {
       "pages": [
@@ -82,9 +118,15 @@
       "title": "Exploring the Moon",
       "legacy_pages": "10–11",
       "production": "pending_regeneration",
-      "legacy_file_reconciliation": "BLOCKED",
+      "legacy_file_reconciliation": "source_notes_only",
       "independent_review": "BLOCKED",
-      "owner_approval": "pending"
+      "owner_approval": "pending",
+      "legacy_visual": "missing",
+      "legacy_pdf": "unavailable",
+      "copy": "exact_text_pending",
+      "legacy_technical": "no_local_visual",
+      "source_notes": "spreads/P10_P11/content.md",
+      "reference_inventory": "spreads/P10_P11/references/README.md"
     },
     "P12_P13": {
       "pages": [
@@ -94,9 +136,15 @@
       "title": "Our Solar System",
       "legacy_pages": null,
       "production": "pending_regeneration",
-      "legacy_file_reconciliation": "BLOCKED",
+      "legacy_file_reconciliation": "source_notes_only",
       "independent_review": "BLOCKED",
-      "owner_approval": "pending"
+      "owner_approval": "pending",
+      "legacy_visual": "missing",
+      "legacy_pdf": "unavailable",
+      "copy": "exact_text_pending",
+      "legacy_technical": "no_local_visual",
+      "source_notes": "spreads/P12_P13/content.md",
+      "reference_inventory": "spreads/P12_P13/references/README.md"
     },
     "P14_P15": {
       "pages": [
@@ -106,9 +154,15 @@
       "title": "Mercury – The Swift Planet",
       "legacy_pages": "12–13",
       "production": "pending_regeneration",
-      "legacy_file_reconciliation": "BLOCKED",
+      "legacy_file_reconciliation": "source_notes_only",
       "independent_review": "BLOCKED",
-      "owner_approval": "pending"
+      "owner_approval": "pending",
+      "legacy_visual": "missing",
+      "legacy_pdf": "unavailable",
+      "copy": "exact_text_pending",
+      "legacy_technical": "no_local_visual",
+      "source_notes": "spreads/P14_P15/content.md",
+      "reference_inventory": "spreads/P14_P15/references/README.md"
     },
     "P16_P17": {
       "pages": [
@@ -118,9 +172,15 @@
       "title": "Venus – The Greenhouse World",
       "legacy_pages": "14–15",
       "production": "pending_regeneration",
-      "legacy_file_reconciliation": "BLOCKED",
+      "legacy_file_reconciliation": "source_notes_only",
       "independent_review": "BLOCKED",
-      "owner_approval": "pending"
+      "owner_approval": "pending",
+      "legacy_visual": "missing",
+      "legacy_pdf": "unavailable",
+      "copy": "exact_text_pending",
+      "legacy_technical": "no_local_visual",
+      "source_notes": "spreads/P16_P17/content.md",
+      "reference_inventory": "spreads/P16_P17/references/README.md"
     },
     "P18_P19": {
       "pages": [
@@ -130,9 +190,15 @@
       "title": "Mars – The Red Planet",
       "legacy_pages": "16–17",
       "production": "pending_regeneration",
-      "legacy_file_reconciliation": "BLOCKED",
+      "legacy_file_reconciliation": "source_notes_only",
       "independent_review": "BLOCKED",
-      "owner_approval": "pending"
+      "owner_approval": "pending",
+      "legacy_visual": "missing",
+      "legacy_pdf": "unavailable",
+      "copy": "exact_text_pending",
+      "legacy_technical": "no_local_visual",
+      "source_notes": "spreads/P18_P19/content.md",
+      "reference_inventory": "spreads/P18_P19/references/README.md"
     },
     "P20_P21": {
       "pages": [
@@ -142,9 +208,15 @@
       "title": "Exploring Mars",
       "legacy_pages": "18–19",
       "production": "pending_regeneration",
-      "legacy_file_reconciliation": "BLOCKED",
+      "legacy_file_reconciliation": "source_notes_only",
       "independent_review": "BLOCKED",
-      "owner_approval": "pending"
+      "owner_approval": "pending",
+      "legacy_visual": "missing",
+      "legacy_pdf": "unavailable",
+      "copy": "exact_text_pending",
+      "legacy_technical": "no_local_visual",
+      "source_notes": "spreads/P20_P21/content.md",
+      "reference_inventory": "spreads/P20_P21/references/README.md"
     },
     "P22_P23": {
       "pages": [
@@ -154,9 +226,15 @@
       "title": "Asteroids & Ceres",
       "legacy_pages": "20–21",
       "production": "pending_regeneration",
-      "legacy_file_reconciliation": "BLOCKED",
+      "legacy_file_reconciliation": "source_notes_only",
       "independent_review": "BLOCKED",
-      "owner_approval": "pending"
+      "owner_approval": "pending",
+      "legacy_visual": "missing",
+      "legacy_pdf": "unavailable",
+      "copy": "exact_text_pending",
+      "legacy_technical": "no_local_visual",
+      "source_notes": "spreads/P22_P23/content.md",
+      "reference_inventory": "spreads/P22_P23/references/README.md"
     },
     "P24_P25": {
       "pages": [
@@ -166,9 +244,15 @@
       "title": "Jupiter – The Giant Planet",
       "legacy_pages": "22–23",
       "production": "pending_regeneration",
-      "legacy_file_reconciliation": "BLOCKED",
+      "legacy_file_reconciliation": "source_notes_only",
       "independent_review": "BLOCKED",
-      "owner_approval": "pending"
+      "owner_approval": "pending",
+      "legacy_visual": "missing",
+      "legacy_pdf": "unavailable",
+      "copy": "exact_text_pending",
+      "legacy_technical": "no_local_visual",
+      "source_notes": "spreads/P24_P25/content.md",
+      "reference_inventory": "spreads/P24_P25/references/README.md"
     },
     "P26_P27": {
       "pages": [
@@ -178,9 +262,15 @@
       "title": "Jupiter’s Moons",
       "legacy_pages": "24–25",
       "production": "pending_regeneration",
-      "legacy_file_reconciliation": "BLOCKED",
+      "legacy_file_reconciliation": "source_notes_only",
       "independent_review": "BLOCKED",
-      "owner_approval": "pending"
+      "owner_approval": "pending",
+      "legacy_visual": "missing",
+      "legacy_pdf": "unavailable",
+      "copy": "exact_text_pending",
+      "legacy_technical": "no_local_visual",
+      "source_notes": "spreads/P26_P27/content.md",
+      "reference_inventory": "spreads/P26_P27/references/README.md"
     },
     "P28_P29": {
       "pages": [
@@ -190,9 +280,15 @@
       "title": "Saturn – Lord of the Rings",
       "legacy_pages": "26–27",
       "production": "pending_regeneration",
-      "legacy_file_reconciliation": "BLOCKED",
+      "legacy_file_reconciliation": "source_notes_only",
       "independent_review": "BLOCKED",
-      "owner_approval": "pending"
+      "owner_approval": "pending",
+      "legacy_visual": "missing",
+      "legacy_pdf": "unavailable",
+      "copy": "exact_text_pending",
+      "legacy_technical": "no_local_visual",
+      "source_notes": "spreads/P28_P29/content.md",
+      "reference_inventory": "spreads/P28_P29/references/README.md"
     },
     "P30_P31": {
       "pages": [
@@ -202,9 +298,15 @@
       "title": "Saturn’s Moons",
       "legacy_pages": "28–29",
       "production": "pending_regeneration",
-      "legacy_file_reconciliation": "BLOCKED",
+      "legacy_file_reconciliation": "source_notes_only",
       "independent_review": "BLOCKED",
-      "owner_approval": "pending"
+      "owner_approval": "pending",
+      "legacy_visual": "missing",
+      "legacy_pdf": "unavailable",
+      "copy": "exact_text_pending",
+      "legacy_technical": "no_local_visual",
+      "source_notes": "spreads/P30_P31/content.md",
+      "reference_inventory": "spreads/P30_P31/references/README.md"
     },
     "P32_P33": {
       "pages": [
@@ -214,9 +316,15 @@
       "title": "Uranus & Neptune",
       "legacy_pages": "30–31",
       "production": "pending_regeneration",
-      "legacy_file_reconciliation": "BLOCKED",
+      "legacy_file_reconciliation": "source_notes_only",
       "independent_review": "BLOCKED",
-      "owner_approval": "pending"
+      "owner_approval": "pending",
+      "legacy_visual": "missing",
+      "legacy_pdf": "unavailable",
+      "copy": "exact_text_pending",
+      "legacy_technical": "no_local_visual",
+      "source_notes": "spreads/P32_P33/content.md",
+      "reference_inventory": "spreads/P32_P33/references/README.md"
     },
     "P34_P35": {
       "pages": [
@@ -226,9 +334,15 @@
       "title": "Pluto & the Kuiper Belt",
       "legacy_pages": "32–33",
       "production": "pending_regeneration",
-      "legacy_file_reconciliation": "BLOCKED",
+      "legacy_file_reconciliation": "source_notes_only",
       "independent_review": "BLOCKED",
-      "owner_approval": "pending"
+      "owner_approval": "pending",
+      "legacy_visual": "missing",
+      "legacy_pdf": "unavailable",
+      "copy": "exact_text_pending",
+      "legacy_technical": "no_local_visual",
+      "source_notes": "spreads/P34_P35/content.md",
+      "reference_inventory": "spreads/P34_P35/references/README.md"
     },
     "P36_P37": {
       "pages": [
@@ -238,9 +352,15 @@
       "title": "Comets & Meteors",
       "legacy_pages": "34–35",
       "production": "pending_regeneration",
-      "legacy_file_reconciliation": "BLOCKED",
+      "legacy_file_reconciliation": "source_notes_only",
       "independent_review": "BLOCKED",
-      "owner_approval": "pending"
+      "owner_approval": "pending",
+      "legacy_visual": "missing",
+      "legacy_pdf": "unavailable",
+      "copy": "exact_text_pending",
+      "legacy_technical": "no_local_visual",
+      "source_notes": "spreads/P36_P37/content.md",
+      "reference_inventory": "spreads/P36_P37/references/README.md"
     },
     "P38_P39": {
       "pages": [
@@ -250,9 +370,15 @@
       "title": "Return to Earth",
       "legacy_pages": "36–37",
       "production": "pending_regeneration",
-      "legacy_file_reconciliation": "BLOCKED",
+      "legacy_file_reconciliation": "source_notes_only",
       "independent_review": "BLOCKED",
-      "owner_approval": "pending"
+      "owner_approval": "pending",
+      "legacy_visual": "missing",
+      "legacy_pdf": "unavailable",
+      "copy": "exact_text_pending",
+      "legacy_technical": "no_local_visual",
+      "source_notes": "spreads/P38_P39/content.md",
+      "reference_inventory": "spreads/P38_P39/references/README.md"
     },
     "P40_P41": {
       "pages": [
@@ -262,9 +388,15 @@
       "title": "My Space Explorer Memories",
       "legacy_pages": "38–39",
       "production": "pending_regeneration",
-      "legacy_file_reconciliation": "BLOCKED",
+      "legacy_file_reconciliation": "source_notes_only",
       "independent_review": "BLOCKED",
-      "owner_approval": "pending"
+      "owner_approval": "pending",
+      "legacy_visual": "missing",
+      "legacy_pdf": "unavailable",
+      "copy": "exact_text_pending",
+      "legacy_technical": "no_local_visual",
+      "source_notes": "spreads/P40_P41/content.md",
+      "reference_inventory": "spreads/P40_P41/references/README.md"
     },
     "P42": {
       "pages": [
@@ -273,9 +405,29 @@
       "title": "Certificate of Solar System Exploration",
       "legacy_pages": "40",
       "production": "pending_regeneration",
-      "legacy_file_reconciliation": "BLOCKED",
+      "legacy_file_reconciliation": "source_notes_only",
       "independent_review": "BLOCKED",
-      "owner_approval": "pending"
+      "owner_approval": "pending",
+      "legacy_visual": "missing",
+      "legacy_pdf": "unavailable",
+      "copy": "exact_text_pending",
+      "legacy_technical": "no_local_visual",
+      "source_notes": "spreads/P42/content.md",
+      "reference_inventory": "spreads/P42/references/README.md"
     }
+  },
+  "pilot_readiness": "reference_inputs_ready_pilot_copy_and_review_handoff_pending",
+  "engine_development": "ready_for_geometry_and_pipeline_design",
+  "historical_missing": "sources/source_index.md#missing-materials",
+  "handover": "assignment_04_handover.md",
+  "binary_storage": {
+    "status": "owner_approved",
+    "approved_on": "2026-12-05",
+    "strategy": "ordinary_git_one_exact_copy_per_unique_original",
+    "source_provenance": "sources/asset_inventory.csv",
+    "incoming": "git_ignored",
+    "raw_source_backup": "required_separately_completion_unverified",
+    "git_lfs": "deferred",
+    "reassess": "as_production_artwork_and_revision_history_accumulate"
   }
 }

@@ -1,10 +1,11 @@
 # 34–35 — Pluto & the Kuiper Belt
 
-Format: continuous panoramic spread with separate physical exports.
+Physical pages 34 (left) and 35 (right). One continuous panoramic composition; deliver two physical PDF pages.
 
-- Page 34: left hand.
-- Page 35: right hand.
+**Educational and editorial objective.** Pluto and the distant Kuiper Belt.
 
-Educational/editorial focus: Pluto and the distant Kuiper Belt.
+**Unit scope.** Pluto flyby, Kuiper Belt, Charon and surface features; source questions ask about temperature and the bright heart region.
 
-Apply the [shared layout rules](../../book_bible/layout_rules.yaml), [reference roles](../../book_bible/references/README.md), and [source index](../../sources/source_index.md). Unit-specific art, approved references and constraints from the originals are pending reconciliation. Independent review and new-production owner approval are pending.
+**Review items.** Review Tombaugh Regio versus the nitrogen-rich part of the heart and the classification/placement of the listed dwarf planets. Check target copy for temperature precision.
+
+See [content evidence](content.md), [references](references/README.md), [recovered source notes](../../sources/recovered-export/PAGES/P34_P35/recovery.md) and [shared layout rules](../../book_bible/layout_rules.yaml). This unit is scheduled for regeneration; candidate technical review and owner approval remain pending.

@@ -1,9 +1,11 @@
 # 02 — Copyright
 
-Format: standalone physical page.
+Single physical page 2 (left).
 
-- Page 2: left hand.
+**Educational and editorial objective.** Publication and copyright information, with independence or non-affiliation language where applicable.
 
-Educational/editorial focus: Publication and copyright information, with independence or non-affiliation language where applicable.
+**Unit scope.** Preserve the publication information scope. The source logbook supplies no applicable copyright page.
 
-Apply the [shared layout rules](../../book_bible/layout_rules.yaml), [reference roles](../../book_bible/references/README.md), and [source index](../../sources/source_index.md). Unit-specific art, approved references and constraints from the originals are pending reconciliation. Independent review and new-production owner approval are pending.
+**Review items.** Copyright year, ISBN and final independence wording are pending. Confirm them during front-matter production.
+
+See [content evidence](content.md), [references](references/README.md), [recovered source notes](../../sources/recovered-export/PAGES/P02/recovery.md) and [shared layout rules](../../book_bible/layout_rules.yaml). This unit is scheduled for regeneration; candidate technical review and owner approval remain pending.

@@ -1,0 +1,49 @@
+MY IMAGINARY SPACE TRAVEL JOURNAL
+APPROVED 40-PAGE STRUCTURE
+
+Project identity
+Title: My Imaginary Space Travel Journal
+Author: Oana Bucur
+Publisher / educational brand: Cleverly Beads
+Audience: ages 5–10
+Language: US English
+Trim size: 6 × 9 inches
+Interior: Premium Color, full bleed
+Maximum planned length: 40 pages
+No cover included in this interior file.
+No Table of Contents in the current front matter; create it only after the content and final pagination are locked.
+
+PAGE PLAN
+1. Title Page — Titlul jurnalului, autorul și brandul editorial.
+2. Copyright — Pagina de copyright.
+3. Meet Your Mission — Prezentarea misiunii și a băiatului astronaut.
+4–5. Mission Preparation & Launch — Pregătirea astronautului, echipamentul, verificările, numărătoarea inversă și lansarea.
+6–7. Life in Earth Orbit — Viața pe orbită și experiența în microgravitație.
+8–9. The Sun – Our Star — Soarele, caracteristicile sale și siguranța observației.
+10–11. Exploring the Moon — Explorarea Lunii și experiențe legate de gravitația lunară.
+12–13. Mercury – The Swift Planet — Mercur și caracteristicile planetei.
+14–15. Venus – The Greenhouse World — Venus și atmosfera sa.
+16–17. Mars – The Red Planet — Marte și caracteristicile planetei.
+18–19. Exploring Mars — Explorarea suprafeței lui Marte și roverele.
+20–21. Asteroids & Ceres — Centura de asteroizi și planeta pitică Ceres.
+22–23. Jupiter – The Giant Planet — Jupiter, planeta gigant.
+24–25. Jupiter’s Moons — Lunile lui Jupiter: Io, Europa, Ganymede și Callisto.
+26–27. Saturn – Lord of the Rings — Saturn și sistemul său de inele.
+28–29. Saturn’s Moons — Lunile lui Saturn, inclusiv Titan și Enceladus.
+30–31. Uranus & Neptune — Cei doi giganți de gheață.
+32–33. Pluto & the Kuiper Belt — Pluto și Centura Kuiper.
+34–35. Comets & Meteors — Comete, meteori și spațiul îndepărtat.
+36–37. Return to Earth — Reintrarea în atmosferă și revenirea pe Pământ.
+38–39. My Space Explorer Memories — Amintirile exploratorului spațial.
+40. Certificate of Solar System Exploration — Certificatul final de explorare a Sistemului Solar.
+
+STRUCTURAL / PRODUCTION RULES
+- Page 3 is a single page, not part of a spread.
+- Odd-numbered pages are right-hand pages; even-numbered pages are left-hand pages.
+- Page 4 (left) pairs with page 5 (right); subsequent two-page chapters continue as approved pairs.
+- Every two-page chapter is designed as one continuous panoramic illustration, then split into two separate KDP single-page PDF pages.
+- Keep essential faces, text and important details away from the center gutter.
+- Do not silently change the approved page order, chapter titles, or total page count.
+- Page 40 is currently a single final page; confirm blank-verso / binding implications during final assembly without silently changing page numbering or total count.
+- The astronaut does not land on every planet. Use observation from a spacecraft, probe or orbit for planets where landing is not plausible; reserve surface exploration for suitable destinations such as the Moon and Mars.
+- Include the eight planets in order across the journey, plus the Moon, asteroid belt / Ceres, Jupiter's moons, Saturn's moons, Pluto / Kuiper Belt, comets and meteors.

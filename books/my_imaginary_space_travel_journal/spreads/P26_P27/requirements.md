@@ -1,10 +1,11 @@
 # 26–27 — Jupiter’s Moons
 
-Format: continuous panoramic spread with separate physical exports.
+Physical pages 26 (left) and 27 (right). One continuous panoramic composition; deliver two physical PDF pages.
 
-- Page 26: left hand.
-- Page 27: right hand.
+**Educational and editorial objective.** Io, Europa, Ganymede and Callisto.
 
-Educational/editorial focus: Io, Europa, Ganymede and Callisto.
+**Unit scope.** Four named Galilean moons and representative observations; support a flyby checklist and the source’s robot destination question.
 
-Apply the [shared layout rules](../../book_bible/layout_rules.yaml), [reference roles](../../book_bible/references/README.md), and [source index](../../sources/source_index.md). Unit-specific art, approved references and constraints from the originals are pending reconciliation. Independent review and new-production owner approval are pending.
+**Review items.** Verify moon count and certainty/scale of Europa’s subsurface ocean before adaptation.
+
+See [content evidence](content.md), [references](references/README.md), [recovered source notes](../../sources/recovered-export/PAGES/P26_P27/recovery.md) and [shared layout rules](../../book_bible/layout_rules.yaml). This unit is scheduled for regeneration; candidate technical review and owner approval remain pending.

@@ -7,11 +7,20 @@ bleed_in: {top: 0.125, bottom: 0.125, outer: 0.125, inner: 0}
 essential_content_safe_from_trim_in: 0.5
 essential_content_min_combined_center_exclusion_in: 1
 export: two_single_pdf_pages_per_spread
+geometry_sources: [../../../standards/amazon_kdp_checks.yaml, ../sources/assignment-02-text-retrieval.txt]
+coordinates:
+  units: pt
+  origin: top_left
+  safe_rect_ltr_even: [45, 45, 405, 621]
+  safe_rect_ltr_odd: [36, 45, 396, 621]
+  panoramic_safe_exclusion_x: [405, 477]
+  panorama_split_x: 441
 pdf_size_basis: exact_inches_not_rounded_pixels
 page_badge:
   width_in_approx: 0.60
   placement: {odd: bottom_right_outer, even: bottom_left_outer}
   whole_badge_inside_safe_area: true
   numeral_separate: true
+  numeral_workflow: hybrid_pilot_only
   assets: references/README.md
   exceptions: pending_owner

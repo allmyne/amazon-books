@@ -1,5 +1,17 @@
-# Content evidence
+# Content evidence — Saturn – Lord of the Rings
 
-Legacy master pages 26–27. Source focus: Saturn and its rings.
+Active pages 28–29. Historical 40-page map: 26–27.
 
-Exact approved copy, any source activities and claim verification are pending access to the relevant originals.
+## Exact journal copy
+
+Final or previously approved wording was unavailable in the three supplied files. No replacement wording is proposed here.
+
+## Original educational source
+
+[section 14](../../sources/logbook_source_text.md#source-section-14) from the logbook. These sections preserve the embedded source wording and describe original data, prompts and activities. Icy ring particles, ring plane, gas giant and polar hexagon; use a high flyby and source ring observation.
+
+## Editorial follow-up
+
+Verify the scope and estimates for ring thickness and composition. Review the bathtub analogy.
+
+[Recovery notes](../../sources/recovered-export/PAGES/P28_P29/recovery.md)

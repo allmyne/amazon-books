@@ -1,10 +1,13 @@
 # 06–07 — Life in Earth Orbit
 
-Format: continuous panoramic spread with separate physical exports.
+Physical pages 6 (left) and 7 (right). One continuous panoramic composition; deliver two physical PDF pages.
 
-- Page 6: left hand.
-- Page 7: right hand.
+**Educational and editorial objective.** Earth orbit, microgravity, space station routine, observations and life aboard the spacecraft.
 
-Educational/editorial focus: Earth orbit, microgravity, space station routine, observations and life aboard the spacecraft.
+**Unit scope.** Use the station-routine checklist and orbit observation with a continent/ocean line and sunrise blank as reference. Illustrate the floating meal rather than assuming the historical drawing space is required.
 
-Apply the [shared layout rules](../../book_bible/layout_rules.yaml), [reference roles](../../book_bible/references/README.md), and [source index](../../sources/source_index.md). Unit-specific art, approved references and constraints from the originals are pending reconciliation. Independent review and new-production owner approval are pending.
+**Visual direction.** Historical pages use views inside the spacecraft: floating boy and station-routine clipboard on p6; Earth in the viewport, floating food, child and observation clipboard on p7. Match character and recurring panel design. Continuity should be evaluated on the next true panorama.
+
+**Review items.** Visible “0 gravity (Zero Gravity)” conflicts with the original free-fall explanation. Preserve it as evidence. Verify conditions for the up-to-16 observation, review brand styling for “Velcro,” and obtain editorial approval before replacing copy. Both legacy folios and headings have safety concerns.
+
+See [content evidence](content.md), [references](references/README.md), [recovered source notes](../../sources/recovered-export/PAGES/P06_P07/recovery.md) and [shared layout rules](../../book_bible/layout_rules.yaml). This unit is scheduled for regeneration; candidate technical review and owner approval remain pending.

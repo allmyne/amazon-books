@@ -1,10 +1,11 @@
 # 36–37 — Comets & Meteors
 
-Format: continuous panoramic spread with separate physical exports.
+Physical pages 36 (left) and 37 (right). One continuous panoramic composition; deliver two physical PDF pages.
 
-- Page 36: left hand.
-- Page 37: right hand.
+**Educational and editorial objective.** Comets, meteors and objects encountered in deep space.
 
-Educational/editorial focus: Comets, meteors and objects encountered in deep space.
+**Unit scope.** Comet coma and tails, meteoroid, meteor and meteorite; name a comet and retain the terminology distinction.
 
-Apply the [shared layout rules](../../book_bible/layout_rules.yaml), [reference roles](../../book_bible/references/README.md), and [source index](../../sources/source_index.md). Unit-specific art, approved references and constraints from the originals are pending reconciliation. Independent review and new-production owner approval are pending.
+**Review items.** Review direction and shape differences between dust and ion tails and the wording of atmospheric meteor formation.
+
+See [content evidence](content.md), [references](references/README.md), [recovered source notes](../../sources/recovered-export/PAGES/P36_P37/recovery.md) and [shared layout rules](../../book_bible/layout_rules.yaml). This unit is scheduled for regeneration; candidate technical review and owner approval remain pending.

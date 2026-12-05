@@ -1,10 +1,11 @@
 # 38–39 — Return to Earth
 
-Format: continuous panoramic spread with separate physical exports.
+Physical pages 38 (left) and 39 (right). One continuous panoramic composition; deliver two physical PDF pages.
 
-- Page 38: left hand.
-- Page 39: right hand.
+**Educational and editorial objective.** Atmospheric re-entry and splashdown or return journey.
 
-Educational/editorial focus: Atmospheric re-entry and splashdown or return journey.
+**Unit scope.** Reentry, heat shield, parachutes and splashdown; use source recovery checklist and short return reflections where appropriate.
 
-Apply the [shared layout rules](../../book_bible/layout_rules.yaml), [reference roles](../../book_bible/references/README.md), and [source index](../../sources/source_index.md). Unit-specific art, approved references and constraints from the originals are pending reconciliation. Independent review and new-production owner approval are pending.
+**Review items.** Quantities for entry speed, heating, parachutes and splashdown depend on the vehicle and trajectory. Review NASA recovery wording for fictional framing.
+
+See [content evidence](content.md), [references](references/README.md), [recovered source notes](../../sources/recovered-export/PAGES/P38_P39/recovery.md) and [shared layout rules](../../book_bible/layout_rules.yaml). This unit is scheduled for regeneration; candidate technical review and owner approval remain pending.

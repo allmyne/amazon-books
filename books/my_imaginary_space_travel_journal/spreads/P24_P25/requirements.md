@@ -1,10 +1,11 @@
 # 24–25 — Jupiter – The Giant Planet
 
-Format: continuous panoramic spread with separate physical exports.
+Physical pages 24 (left) and 25 (right). One continuous panoramic composition; deliver two physical PDF pages.
 
-- Page 24: left hand.
-- Page 25: right hand.
+**Educational and editorial objective.** Jupiter as a giant planet, its atmosphere and features.
 
-Educational/editorial focus: Jupiter as a giant planet, its atmosphere and features.
+**Unit scope.** Gas giant and fast rotation, cloud bands, Great Red Spot, magnetic field and auroras; observe from orbit and describe cloud colors.
 
-Apply the [shared layout rules](../../book_bible/layout_rules.yaml), [reference roles](../../book_bible/references/README.md), and [source index](../../sources/source_index.md). Unit-specific art, approved references and constraints from the originals are pending reconciliation. Independent review and new-production owner approval are pending.
+**Review items.** Verify contemporary Great Red Spot size and wind comparisons before using the source figures.
+
+See [content evidence](content.md), [references](references/README.md), [recovered source notes](../../sources/recovered-export/PAGES/P24_P25/recovery.md) and [shared layout rules](../../book_bible/layout_rules.yaml). This unit is scheduled for regeneration; candidate technical review and owner approval remain pending.

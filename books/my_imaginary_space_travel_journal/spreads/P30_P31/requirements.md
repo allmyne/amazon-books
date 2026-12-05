@@ -1,10 +1,11 @@
 # 30–31 — Saturn’s Moons
 
-Format: continuous panoramic spread with separate physical exports.
+Physical pages 30 (left) and 31 (right). One continuous panoramic composition; deliver two physical PDF pages.
 
-- Page 30: left hand.
-- Page 31: right hand.
+**Educational and editorial objective.** Titan and Enceladus.
 
-Educational/editorial focus: Titan and Enceladus.
+**Unit scope.** Titan’s atmosphere and methane cycle, Enceladus’s plumes and ocean; source asks about Titan’s clouds and the relationship between plumes and Saturn’s rings.
 
-Apply the [shared layout rules](../../book_bible/layout_rules.yaml), [reference roles](../../book_bible/references/README.md), and [source index](../../sources/source_index.md). Unit-specific art, approved references and constraints from the originals are pending reconciliation. Independent review and new-production owner approval are pending.
+**Review items.** Verify moon count, Titan’s atmospheric wording and the distinction between Titan’s clouds and haze.
+
+See [content evidence](content.md), [references](references/README.md), [recovered source notes](../../sources/recovered-export/PAGES/P30_P31/recovery.md) and [shared layout rules](../../book_bible/layout_rules.yaml). This unit is scheduled for regeneration; candidate technical review and owner approval remain pending.

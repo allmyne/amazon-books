@@ -4,15 +4,14 @@
 |---|---|---|
 | Workspace and repository scaffold | Established | Root security policy, shared directories and Git rules. |
 | Shared paperback foundation | Established | Official KDP reference, check data, studio and quality rules, independent review policy. |
-| First book definition and source import | Partial | [Space Travel Journal](books/my_imaginary_space_travel_journal/README.md) has confirmed edition settings, a 42-page plan and pilot criteria. Original ZIP and binary transfer, source reconciliation and remaining owner decisions are open. |
-| First spread and review pilot | Specified, awaiting originals and approvals | Create one spread, run documented manual preflight, complete a genuinely independent review and obtain owner approval. |
-| Reusable templates and validation | Pending pilot inputs | Design templates, scripts and any custom skills after first-book requirements are established. Base technical checks on the manifest and verify the review handoff separately. |
-| Complete and release an edition | Pending pilot | Produce and review spreads, validate the assembled files, review KDP Previewer and proof as applicable, and obtain owner release authorization. |
+| First book definition and source import | Reconciled from supplied material | [My Imaginary Space Travel Journal](books/my_imaginary_space_travel_journal/README.md) is the selected book. Edition, 42-page map, sources and legacy findings are recorded. The [handover](books/my_imaginary_space_travel_journal/assignment_04_handover.md) lists gaps by stage. |
+| Production-engine design | Ready to begin | Use the known page geometry and recovered [pages 4–5 inputs and acceptance checks](books/my_imaginary_space_travel_journal/spreads/P04_P05/pilot.md). Design exact geometry, editable type, provenance and preflight first. |
+| First spread and review pilot | Reference inputs ready; copy and handoff pending | Confirm the pilot copy baseline and interaction scope, record candidate font, create one spread, preflight it, complete independent review and obtain owner approval. |
+| Reusable templates and validation | Pending pilot results | Validate the engine and independent handoff on the pilot before standardizing reusable production tooling. |
+| Complete and release an edition | Pending pilot | Produce and review spreads, validate the assembled files in KDP Previewer and proof as applicable, and obtain owner release authorization. |
 
 ## Outstanding decisions
 
-- Choose the first book and approve its brief, visual references and edition settings.
-- Decide who can independently review the pilot and how the team will transfer exact rendered versions and return reports. No automatic handoff exists in this foundation.
-- Choose editable production formats and the approved storage for versioned renders and large source assets. Evaluate Git LFS after measuring asset size, frequency of binary updates and expected clone size.
-- Resolve KDP marketplace and language eligibility, unusual trim and spine boundary cases if relevant to the selected edition. See [the verified KDP standard](standards/amazon_kdp_rules.md).
-- Decide which technical checks to automate and which production checks require a printed proof after the pilot.
+- Confirm the pilot copy and crew/cargo scope. Arrange an authorized independent reviewer and exact-render handoff before review.
+- Keep the raw source packages separately backed up under the approved ordinary Git storage strategy. Reassess storage as production artwork and revision history accumulate. Evaluate editable production formats and the final review package after testing.
+- Confirm KDP marketplace and publication metadata at release and continue editorial review and fact-checking as each affected unit enters production.

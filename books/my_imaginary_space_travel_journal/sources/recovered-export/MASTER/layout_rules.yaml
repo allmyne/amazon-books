@@ -1,0 +1,17 @@
+trim_in: [6, 9]
+single_pdf_page_in: [6.125, 9.25]
+panoramic_canvas_in: [12.25, 9.25]
+raster_targets_px: {single: [1838, 2775], panoramic: [3676, 2775]}
+raster_target_ppi_at_placement: 300
+bleed_in: {top: 0.125, bottom: 0.125, outer: 0.125, inner: 0}
+essential_content_safe_from_trim_in: 0.5
+essential_content_min_combined_center_exclusion_in: 1
+export: two_single_pdf_pages_per_spread
+pdf_size_basis: exact_inches_not_rounded_pixels
+page_badge:
+  width_in_approx: 0.60
+  placement: {odd: bottom_right_outer, even: bottom_left_outer}
+  whole_badge_inside_safe_area: true
+  numeral_separate: true
+  assets: ../REFERENCES/README.md
+  exceptions: pending_owner

@@ -11,7 +11,7 @@ The owner inserted Our Solar System at 12–13. The old sequence remains traceab
 | 06–07 | [Life in Earth Orbit](spreads/P06_P07/requirements.md) | 06–07 | Earth orbit, microgravity, space station routine, observations and life aboard the spacecraft. |
 | 08–09 | [The Sun – Our Star](spreads/P08_P09/requirements.md) | 08–09 | Explore the Sun, key facts and age-appropriate solar safety. |
 | 10–11 | [Exploring the Moon](spreads/P10_P11/requirements.md) | 10–11 | Lunar exploration, landing, gravity, rover or surface observations and Moon phases where suitable. |
-| 12–13 | [Our Solar System](spreads/P12_P13/requirements.md) | New | New bridge spread. Exact wording, activities and illustration requirements are pending source reconciliation. |
+| 12–13 | [Our Solar System](spreads/P12_P13/requirements.md) | New | Bridge spread introducing the Sun and eight planets, with one journal response and a transition to Mercury. See the unit brief for recovered corrections and pending copy. |
 | 14–15 | [Mercury – The Swift Planet](spreads/P14_P15/requirements.md) | 12–13 | Mercury’s distinctive environment and orbit. |
 | 16–17 | [Venus – The Greenhouse World](spreads/P16_P17/requirements.md) | 14–15 | Venus’s thick atmosphere and extreme greenhouse conditions. |
 | 18–19 | [Mars – The Red Planet](spreads/P18_P19/requirements.md) | 16–17 | Arrival at Mars, its surface, landscape and exploration. |

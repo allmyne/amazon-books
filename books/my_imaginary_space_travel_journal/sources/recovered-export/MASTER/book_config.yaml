@@ -1,0 +1,35 @@
+{
+  "title": "My Imaginary Space Travel Journal",
+  "author": "Oana Bucur",
+  "publishing_brand": "Cleverly Beads",
+  "audience_ages": [
+    5,
+    10
+  ],
+  "locale": "en-US",
+  "reading_direction": "ltr",
+  "format": "illustrated interactive educational journal",
+  "interior_pages": 42,
+  "trim_in": [
+    6,
+    9
+  ],
+  "ink_paper": "premium_white",
+  "bleed": "full",
+  "single_pdf_page_in": [
+    6.125,
+    9.25
+  ],
+  "safe_from_trim_in": 0.5,
+  "raster_ppi_target": 300,
+  "body_pt_target": 14,
+  "heading_pt_target": [
+    22,
+    26
+  ],
+  "separate_cover": true,
+  "marketplace": "pending_owner_confirmation",
+  "font_family": null,
+  "isbn": null,
+  "copyright_year": null
+}

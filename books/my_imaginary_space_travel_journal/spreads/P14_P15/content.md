@@ -1,5 +1,17 @@
-# Content evidence
+# Content evidence — Mercury – The Swift Planet
 
-Legacy master pages 12–13. Source focus: Mercury’s distinctive environment and orbit.
+Active pages 14–15. Historical 40-page map: 12–13.
 
-Exact approved copy, any source activities and claim verification are pending access to the relevant originals.
+## Exact journal copy
+
+Final or previously approved wording was unavailable in the three supplied files. No replacement wording is proposed here.
+
+## Original educational source
+
+[section 07](../../sources/logbook_source_text.md#source-section-07) from the logbook. These sections preserve the embedded source wording and describe original data, prompts and activities. Closest and smallest planet, short year, temperature extremes, cratered terrain, polar ice and orbital reconnaissance; compare conditions and ask about craters.
+
+## Editorial follow-up
+
+“Mercury” is reported discussion shorthand; the approved map and original 40-page plan use “Mercury – The Swift Planet.” Confirm displayed title if the proof returns. Review zinc example, comparison with Earth’s Moon and “dark side” phrasing as source claims.
+
+[Recovery notes](../../sources/recovered-export/PAGES/P14_P15/recovery.md)

@@ -1,15 +1,35 @@
-# Pilot specification for pages 4–5
+# Pages 4–5 pilot — Mission Preparation & Launch
 
-Pages 4–5, Mission Preparation & Launch, will test a continuous illustration with integrated decorative panels and a separate, editable typography and interaction layer. Preserve the original preparation, mission checklist, crew and cargo planning, countdown and launch scope. Reconcile exact wording and left/right placement with the original source and art before producing the pilot.
+Test the production engine with a continuous illustrated spread, integrated decorative panels and separately editable lettering and interaction controls. Preserve the book’s visual quality and the physical dimensions. This specification records inputs and acceptance checks. Development, new artwork and rendering follow in later assignments.
 
-| Acceptance area | Evidence to collect |
+## Definitive input inventory
+
+| Purpose | Exact input |
 |---|---|
-| Reference fidelity | Compare actual exports to page 3 astronaut and pages 4–5 composition, including facial identity, costume, immersive lighting and integrated panels. |
-| Panorama | One undistorted panorama with continuous scene across the fold. Review the paired preview and separate page renders. |
-| Typography and interaction | Inspect editable titles, ordinary body type at the book target, exact copy placement, checklists, boxes and writable elements. Compare every string with approved copy. |
-| Number badge | Reuse the same 0.60-in approximate base on both pages, with editable numerals 4 and 5, outer placement and full safety clearance. |
-| Print geometry | Confirm two PDFs/pages at exactly 6.125 × 9.25 in, correct side-dependent bleed, safe bounds and center exclusion per Book Bible. Record raster dimensions, effective PPI and upscaling provenance. |
-| Revision test | Change a sample text asset in the editable layout, regenerate the PDF and confirm the background source digest does not change. Check panel fit and new-render alignment. |
-| Approval | Obtain a version-specific independent review and owner sign-off. Document unresolved generation, placement, typography or export limitations. |
+| Character identity and preceding page | [Original page 3 artwork](../../book_bible/references/character/Meet_Your_Mission_Page03_KDP_Refined_artwork.png), [page 3 requirements](../P03/requirements.md) |
+| Main composition, lighting and panel treatment | [Original pages 4–5 panorama](../../book_bible/references/panoramic-design/Pages_04-05_Panoramic_Master_SafeLayout_Review.png) |
+| Legacy print appearance and split comparison | [Original two-page review PDF](references/legacy-pdfs/Pages_04-05_SafeLayout_Review.pdf), [left PNG](references/artwork/Page_04_SafeLayout_Review_300dpi.png), [right PNG](references/artwork/Page_05_SafeLayout_Review_300dpi.png) |
+| Historical composition review and guide methodology | [Review DOCX](reviews/historical/Pages_04-05_SafeLayout_Review.docx), [left guide](reviews/historical/Page_04_SafeMargin_Guide.png), [right guide](reviews/historical/Page_05_SafeMargin_Guide.png), [measured hazards](../../sources/legacy_asset_report.md#geometry-and-observed-issues) |
+| Number badge source | [Blank PNG](../../book_bible/references/page-number/Page_Number_Badge_Blank_Master.png) and [numbered reference](../../book_bible/references/page-number/Page_Number_Badge_Reference_03.png) |
+| Next page and transition | [Legacy pages 6–7 PDF](../P06_P07/references/legacy-pdfs/06.Pages_06-07_KDP_Final.pdf), [orbit spread requirements](../P06_P07/requirements.md) |
+| Copy, interactions and historical basis | [Transcription and original source links](content.md), [unit scope](requirements.md), [illustration directions and historical prompt link](illustration_prompt.md) |
+| Edition and geometry | [Edition](../../book_config.yaml), [layout rules](../../book_bible/layout_rules.yaml), [type targets](../../book_bible/typography.yaml), [KDP checks](../../../../standards/amazon_kdp_checks.yaml) |
+| Commercial quality and sign-off | [Book style](../../book_bible/style_guide.md), [studio quality](../../../../standards/quality_standards.md), [independent review](../../../../standards/review_policy.md) |
+| Source integrity | [Member SHA-256 and provenance](../../sources/asset_inventory.csv) |
 
-Status **BLOCKED** pending source and benchmark import. No candidate or review exists.
+## Acceptance checks
+
+| Test | Evidence |
+|---|---|
+| Panorama | One undistorted panorama with a coherent transition from hangar to launch. Compare a paired preview and both pages. Record the precise split and inspect a central-band zoom. |
+| Character and commercial quality | Compare the render with page 3 and the original panorama. Check likeness, suit, lighting, scene depth, panel integration, legibility, visual hierarchy and transition to orbit. |
+| Editable typography | Store and inspect the editable titles, ordinary body copy, speech bubble lettering, countdown, interaction components and any writing lines. Compare each string to the accepted baseline. Check the 14 pt and 22–26 pt targets, font version, licensing, glyph fit and embedding. |
+| Checklist and controls | Left-page panel with four item checkboxes and legible labels/icons. Correct order and spacing. Keep all essential panel content in the protected area; maintain readable countdown cards on the right. |
+| Folios and protection | Place editable 4 and 5 on the shared approximately 0.60 in star. Check both complete badge silhouettes, essential artwork, all titles and text against the mirrored safe rectangles and 72 pt center exclusion. Use the current geometry and the historic guides as comparison evidence. |
+| Print geometry and raster | Export two physical portrait PDF pages at exactly 441 × 666 pt. Check side-specific bleed, crop and center behavior, edge artifacts, image placement and embedded type. Record native raster dimensions and effective PPI of placed assets, plus any resampling. |
+| Text-only change | Change a sample string in editable type and re-export. Compare SHA-256 of the master background and compare images away from the amended type area. Record panel fit, unchanged art source and new version identifiers. |
+| Independent evidence and approval | Supply the exact candidate inputs, outputs, neighboring references and technical evidence to a separate reviewer. Obtain and document the independent report and separate owner decision. |
+
+## Readiness
+
+The definitive reference inputs and print acceptance tests are ready for engine design. Before running the pilot with new artwork, confirm the visible copy as the test baseline and settle the crew/cargo interaction scope. Select and record a licensed font candidate as part of pilot design. Establish an authorized independent reviewer and exact-render handoff before the review stage. The choice of final typography, production format and any DOCX package can follow the pilot. No production candidate or independent review exists.

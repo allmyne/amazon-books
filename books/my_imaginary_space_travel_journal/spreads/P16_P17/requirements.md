@@ -1,10 +1,11 @@
 # 16–17 — Venus – The Greenhouse World
 
-Format: continuous panoramic spread with separate physical exports.
+Physical pages 16 (left) and 17 (right). One continuous panoramic composition; deliver two physical PDF pages.
 
-- Page 16: left hand.
-- Page 17: right hand.
+**Educational and editorial objective.** Venus’s thick atmosphere and extreme greenhouse conditions.
 
-Educational/editorial focus: Venus’s thick atmosphere and extreme greenhouse conditions.
+**Unit scope.** Venus is hotter than Mercury. Preserve greenhouse, pressure, backward rotation and orbital radar scope. Source includes a response about passing the time in orbit.
 
-Apply the [shared layout rules](../../book_bible/layout_rules.yaml), [reference roles](../../book_bible/references/README.md), and [source index](../../sources/source_index.md). Unit-specific art, approved references and constraints from the originals are pending reconciliation. Independent review and new-production owner approval are pending.
+**Review items.** Review Venus lightning certainty and distinguish the 243-day rotation period from the solar day.
+
+See [content evidence](content.md), [references](references/README.md), [recovered source notes](../../sources/recovered-export/PAGES/P16_P17/recovery.md) and [shared layout rules](../../book_bible/layout_rules.yaml). This unit is scheduled for regeneration; candidate technical review and owner approval remain pending.

@@ -3,6 +3,13 @@
     28,
     29
   ],
-  "layoutStatus": "pending_original_reference_and_pilot",
-  "editableObjectBounds": null
+  "layoutStatus": "preflight_only_editable_layout_pending",
+  "editableObjectBounds": null,
+  "bookLayoutRules": "../../book_bible/layout_rules.yaml",
+  "referenceInventory": "references/README.md",
+  "pageSides": {
+    "28": "left",
+    "29": "right"
+  },
+  "legacyEvidence": "no local visual"
 }

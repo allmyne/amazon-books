@@ -1,10 +1,11 @@
 # 32–33 — Uranus & Neptune
 
-Format: continuous panoramic spread with separate physical exports.
+Physical pages 32 (left) and 33 (right). One continuous panoramic composition; deliver two physical PDF pages.
 
-- Page 32: left hand.
-- Page 33: right hand.
+**Educational and editorial objective.** The two ice giants and their distinctive features.
 
-Educational/editorial focus: The two ice giants and their distinctive features.
+**Unit scope.** Contrast Uranus’s tilt and rings with Neptune’s winds and Triton; source includes spacecraft observations and a radio-message activity.
 
-Apply the [shared layout rules](../../book_bible/layout_rules.yaml), [reference roles](../../book_bible/references/README.md), and [source index](../../sources/source_index.md). Unit-specific art, approved references and constraints from the originals are pending reconciliation. Independent review and new-production owner approval are pending.
+**Review items.** Review Uranus moon count and color, the absolute claim about solar power, and the approximation for Neptune signal time and relative distance.
+
+See [content evidence](content.md), [references](references/README.md), [recovered source notes](../../sources/recovered-export/PAGES/P32_P33/recovery.md) and [shared layout rules](../../book_bible/layout_rules.yaml). This unit is scheduled for regeneration; candidate technical review and owner approval remain pending.

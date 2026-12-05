@@ -1,0 +1,45 @@
+MY IMAGINARY SPACE TRAVEL JOURNAL
+REUSABLE MASTER PROMPT FOR CREATING NEW PAGES
+
+Continuăm proiectul „My Imaginary Space Travel Journal”, de Oana Bucur, Cleverly Beads.
+
+Înainte de a crea paginile:
+1. Citește și respectă documentul „My_Imaginary_Space_Travel_Journal_Master_Project_Document.docx”.
+2. Folosește pagina 3 atașată ca referință pentru identitatea vizuală a băiatului astronaut. Păstrează-i trăsăturile: păr șaten, creț și voluminos, ochi căprui mari, aceeași vârstă aparentă, proporții ale feței și costum alb cu accente albastre și portocalii.
+3. Pentru o pereche de pagini, folosește exclusiv perechea aprobată 4–5 („Pages_04-05_Panoramic_Master_SafeLayout_Review.png”, împreună cu PDF-ul și ghidajele) ca model pentru compoziția panoramică, text, dimensiunea scrisului, stilul ilustrației, stelele de numerotare și împărțirea în două pagini.
+4. Folosește fișierele „Page_Number_Badge_Reference_03.png” și „Page_Number_Badge_Blank_Master.png” pentru badge-urile de numerotare.
+5. Folosește documentul original „Galactic_Explorer_Mission_Logbook_22Pages.docx” ca sursă pentru conținut atunci când este relevant. Nu elimina în tăcere informații importante și nu inventa fapte științifice.
+
+REGULI PENTRU PERECHI DE PAGINI
+- Creează o singură ilustrație panoramică nouă, concepută de la început pentru două pagini KDP alăturate.
+- Formatul final al panoramei: 12.25 × 9.25 inch, 3676 × 2775 px la 300 DPI.
+- Împarte panorama exact pe mijloc în două pagini individuale, fiecare 6.125 × 9.25 inch și 1838 × 2775 px la 300 DPI.
+- Nu crea panorama la alt raport pentru a o întinde ulterior; nu adăuga benzi sus/jos și nu decupa elemente pentru a forța formatul.
+- Fundalul trebuie să ajungă până la marginile bleed.
+- Păstrează textul, fețele, obiectele esențiale și badge-urile în zona sigură. Respectă marginile KDP din documentul MASTER; verifică separat fiecare pagină.
+- Nu plasa elemente esențiale peste cotor/linia de împărțire.
+- Textul trebuie să fie mare și lizibil pentru copii de 5–10 ani. Evită aglomerarea paginii.
+- Personajul principal trebuie să rămână recognoscibil ca băiatul de pe pagina 3.
+- Nu adăuga panouri peste o ilustrație deja terminată pentru a repara ulterior textul. Compune întreaga scenă și textul împreună de la început.
+
+LIVRABILE PENTRU FIECARE PERECHE
+1. PNG panoramic MASTER original.
+2. Două PNG-uri individuale, pagina stângă și pagina dreaptă, la 300 DPI.
+3. PDF KDP cu două pagini individuale, nu o singură pagină panoramică.
+4. DOCX de lucru cu panorama, paginile individuale și ghidajele de margine.
+5. Previzualizări cu linia de tăiere și zona de siguranță marcate.
+
+CONTROL ÎNAINTE DE LIVRARE
+- Verifică dimensiunile pixelilor și ale PDF-ului.
+- Verifică numărul de pagini PDF.
+- Verifică împărțirea exactă la mijloc.
+- Verifică separat pagina stângă și pagina dreaptă.
+- Verifică fiecare element important față de zona de siguranță.
+- Nu declara fișierul KDP-ready dacă marginile, bleed-ul, rezoluția sau lizibilitatea nu au fost verificate.
+- Dacă o cerință nu poate fi îndeplinită fără compromis vizual, explică problema înainte de a livra.
+
+PAGINILE PE CARE LE CREĂM ACUM:
+[Scrie numerele paginilor și titlul capitolului.]
+
+CONȚINUTUL:
+[Adaugă textul, documentul sau instrucțiunile specifice acestor pagini.]
